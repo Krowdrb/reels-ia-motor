@@ -14,39 +14,38 @@ Este archivo lo mantiene el analista de métricas. Dentro de la Biblia, se cambi
 Con menos datos se anota como «nicho candidato en prueba» y se le dedica 1 de cada 3 videos.
 
 ## Ranking de subnichos y tipos de tema (de los videos de todas las páginas conectadas)
-Actualizado 2026-11-30 00:08 UTC (29 nov 19:08 Bogotá, metricas/2026-11-29.md), últimos 90 días. Sin cambios de veredicto y cero cambios de datos en 24 h (las 64 filas de TikTok y FB, idénticas a ayer): nada se publica desde el 15 nov (343 h) y nada está programado hasta el 31 dic. Vistas = TikTok + Facebook + YouTube; **YouTube sin lectura nueva** (Metricool en null, vidIQ con 0 créditos hasta el 1 dic): valores del 12 nov. Retención = tiempo medio en Facebook / duración (TikTok no da retención, alcance, % completo ni fuentes). «×» = frente a la mediana de «Biblia: historias» con >72 h y YouTube (549, 11 videos; retención 9,7 %).
+Actualizado 2026-12-02 00:08 UTC (1 dic 19:08 Bogotá, metricas/2026-12-01.md), últimos 90 días. **Primera lectura de YouTube desde el 12 nov** (vidIQ, 1 dic); TikTok y FB sin cambios en 24 h; nada publicado desde el 15 nov (391 h) ni programado hasta el 31 dic. Vistas = TikTok + Facebook + YouTube. Retención = tiempo medio en Facebook / duración (TikTok no da retención, alcance, % completo ni fuentes; % completo sin dato en ninguna red). «×» = frente a la mediana de «Biblia: historias» con >72 h (568, 12 videos; retención 9,7 %).
 
 | Subnicho / tipo de tema | Videos (>72 h) | Mediana de vistas | Retención media | Engagement | Veredicto |
 |---|---|---|---|---|---|
-| **Biblia: datos** (total) | 4 (4) | **1.162** | 10,4 % | 3,5 % | **PRIORITARIO (cumple la regla: 2,12×, retención ≥ 9,7 %)**, solo por «personaje + cifra» |
-| · **Personaje famoso + cifra** (Judas, Matusalén, Goliat) | 3 (3) | 1.162 | **11,0 %** | 4,3 % | **Tipo a priorizar** |
-| · Curiosidades generales (biblia-en-5-datos) | 1 (1) | 413 sin YouTube | 8,9 % | **1,0 %** | No se repite |
-| **Biblia: historias** (total) | 12 (12) | 549 | 9,7 % | 4,9 % | Base de comparación |
-| · **Vida de Jesús** | 4 (4) | **832** | 10,3 % | **6,4 %** | **Cumple la regla al límite: 1,52×** → prioritario dentro de historias |
-| · Antiguo Testamento | 6 (6) | 520 | 10,1 % | 4,2 % | 0,95× |
-| · Parábolas | 1 (1) | 549 | 6,9 % | 4,2 % | 1,00× |
-| · Mujeres de la Biblia (maria-de-betania) | 1 (1) | 397 sin YouTube | 8,1 % | 3,8 % | **Candidato en prueba**: 1 publicado + 2 producidos (ester-en-cifras, agar-dios-que-ve); no lleva un 4.º |
-| Desamor (fuera de nicho, solo dato) | 6 (6) | 613 | 12,2 % | 3,9 % | No se produce |
-| IA (fuera de nicho, retirada, solo dato) | 4 (4) | 536 | 6,1 % | 2,4 % | Solo dato |
+| **Biblia: datos** (total) | 4 (4) | **1.282** | 10,4 % | 3,6 % | **PRIORITARIO (cumple la regla: 2,26×, retención ≥ 9,7 %)**, solo por «personaje + cifra» |
+| · **Personaje famoso + cifra** (Judas, Matusalén, Goliat) | 3 (3) | **1.395** | **11,0 %** | 4,5 % | **Tipo a priorizar (2,46×)** |
+| · Curiosidades generales (biblia-en-5-datos) | 1 (1) | 609 | 8,9 % | **1,1 %** | No se repite |
+| **Biblia: historias** (total) | 12 (12) | 568 | 9,7 % | 4,8 % | Base de comparación |
+| · **Vida de Jesús** | 4 (4) | **832** | 10,3 % | **6,5 %** | 1,46×: **ya no cumple la regla** (base 549 → 568); sigue siendo el mejor tipo de historia |
+| · Antiguo Testamento | 6 (6) | 525 | 10,1 % | 4,1 % | 0,92× |
+| · Parábolas | 1 (1) | 557 | 6,9 % | 4,1 % | 0,98× |
+| · Mujeres de la Biblia (maria-de-betania) | 1 (1) | 910 | 8,1 % | 2,5 % | **Candidato en prueba**: 1,60× con 1 video y retención menor; 2 producidos sin publicar (ester-en-cifras, agar-dios-que-ve); no lleva un 4.º |
+| Desamor (fuera de nicho, solo dato) | 6 (6) | 550 | 12,2 % | 3,9 % | No se produce |
+| IA (fuera de nicho, retirada, solo dato) | 4 (4) | 538 | 6,1 % | 2,3 % | Solo dato |
 
 ## Subnicho y tema a priorizar
-- **Subnicho prioritario: «Biblia: datos», tipo «personaje famoso + máximo 3 cifras»** (3 videos de >72 h, 1.162 = 2,12×, retención 11,0 % ≥ 9,7 %). Al menos 1 de cada 2 videos. Nada de curiosidades generales sin personaje.
-- **Dentro de «Biblia: historias»: Vida de Jesús** (832 = 1,52×, 6,4 % de engagement, el mejor del nicho), con personaje famoso nombrado y giro o cifra en la primera frase. En el AT, solo personajes famosos con cifra o giro.
-- **Candidato en prueba (1 de cada 3): «Mujeres de la Biblia».** Tiene sus 3 videos: maria-de-betania (publicado, 397 en TikTok + FB a 295 h, 3,8 s en FB, gancho sin nombre), ester-en-cifras y agar-dios-que-ve, sin publicar. **No se produce un 4.º** hasta que los 3 lleven 72 h publicados.
-- **Prueba SOLO VIDEO de hoy (29 nov), pedida por el dueño: una HISTORIA, probablemente «María y el ángel» (Lucas 1:26–38).** Encaja con la rotación (el último producido, pedro-153-peces del 28 nov, fue un dato). Se clasifica como historia · Vida de Jesús (Adviento); toca «Mujeres de la Biblia», pero no se suma al candidato ni lo cierra. Se reserva para el **7 dic (víspera de la Inmaculada, cuyo evangelio es Lc 1:26–38)** o el 8 dic. La siguiente prueba, si el dueño la pide, es un **dato con personaje famoso aún no producido**; «Jesús en la cruz: 3 horas de tinieblas» (Mc 15:25, 33–39) sigue para después.
-- **Cola lista (14, voz limpia), por publicar a las 19:30 Bogotá, uno por día:** jose-cuatro-suenos **perdió su fecha (29 nov, sin programar)** → va el **domingo 6 dic**; antes, del 1 al 4 dic: matusalen-y-el-diluvio (dato) → pedro-y-judas (Vida de Jesús) → ester-en-cifras (dato + candidato) → agar-dios-que-ve (AT + candidato); después: maría y el ángel (7 dic) → pedro-setenta-veces-siete (dato + Vida de Jesús) → lazaro-cuatro-dias (Vida de Jesús) → moises-en-cifras (dato) → transfiguracion (Vida de Jesús) → jacob-en-cifras (dato) → el-unico-que-se-quedo (Vida de Jesús) → pedro-153-peces (dato + Vida de Jesús) → job-en-cifras (dato); jesus-doce-anos aparte, para el 27 dic. **Ninguno tiene MP4 ni portada .jpg en el contenedor** (en /root/reels-ia-videos solo están los viejos): las pruebas SOLO VIDEO se entregaron al dueño; él los sube o los devuelve a /root/reels-ia-videos para programar. Fuera de las pruebas que pida el dueño, **no se produce otra hasta que haya al menos 2 programados**. Última publicación: 15 nov 16:52 UTC (343 h).
+- **Subnicho prioritario: «Biblia: datos», tipo «personaje famoso + máximo 3 cifras»** (3 videos de >72 h, 1.395 = 2,46×, retención 11,0 % ≥ 9,7 %). Al menos 1 de cada 2 videos. Nada de curiosidades generales sin personaje.
+- **Dentro de «Biblia: historias»: Vida de Jesús** como primera opción (832 = 1,46×, sin el peso extra de la regla desde el 1 dic, pero con el mejor engagement del nicho, 6,5 %, y retención 10,3 %), con personaje famoso nombrado y giro o cifra en la primera frase. En el AT, solo personajes famosos con cifra o giro.
+- **Candidato en prueba (1 de cada 3): «Mujeres de la Biblia».** maria-de-betania (publicada, 910 a 391 h, 513 en YouTube con el título «Maria de Betania», pero 3,8 s en FB = 8,1 %), ester-en-cifras y agar-dios-que-ve, sin publicar. **No se produce un 4.º** hasta que los 3 lleven 72 h publicados.
+- **Cola lista (15, voz limpia), a las 19:30 Bogotá, uno por día:** matusalen-y-el-diluvio **perdió su fecha (1 dic, sin programar)** → 2 dic; pedro-y-judas (Vida de Jesús) 3 dic → ester-en-cifras (dato + candidato) 4 dic → agar-dios-que-ve (AT + candidato) 5 dic → **jose-cuatro-suenos 6 dic** (2.º domingo de Adviento) → **maria-y-el-angel 7 dic** (víspera de la Inmaculada; historia · Vida de Jesús/Adviento, no cuenta para el candidato) → pedro-setenta-veces-siete (dato + Vida de Jesús) → lazaro-cuatro-dias (Vida de Jesús) → moises-en-cifras (dato) → transfiguracion (Vida de Jesús) → jacob-en-cifras (dato) → el-unico-que-se-quedo (Vida de Jesús) → pedro-153-peces (dato + Vida de Jesús) → job-en-cifras (dato); jesus-doce-anos aparte, para el 27 dic. **Ninguno tiene MP4 ni portada .jpg en el contenedor**: las pruebas SOLO VIDEO se entregaron al dueño; él los sube o los deja en /root/reels-ia-videos para programar. Fuera de las pruebas que pida el dueño, **no se produce otra hasta que haya al menos 2 programados**. Si el dueño pide otra prueba, toca un **dato con personaje famoso aún no producido** (la última, maria-y-el-angel, fue historia). Última publicación: 15 nov 16:52 UTC (391 h).
 - **IA (todo): retirada el 2026-11-02 por decisión del dueño.**
 
 ## Estilo por subnicho
-Por decisión del dueño (2026-11-08), **todos los subnichos van en `clawd-papel`** con voz `ef_dora` sin efectos; los demás estilos solo son dato. Comparación en TikTok + FB (YouTube sin lectura), Shorts bíblicos con >72 h (actualizado 2026-11-30 00:08 UTC, sin cambios).
+Por decisión del dueño (2026-11-08), **todos los subnichos van en `clawd-papel`** con voz `ef_dora` sin efectos; los demás estilos solo son dato. Shorts bíblicos con >72 h, con YouTube del 1 dic.
 
-| Estilo | Videos (>72 h) | TikTok + FB | Retención FB | Engagement | Nota |
-|---|---|---|---|---|---|
-| **clawd-papel** (sistema) | 2 (2) | **405** (413 y 397) | 8,5 % | 2,4 % | Iguala el piso de las redes; −2,3 puntos de retención (ganchos sin nombre famoso); YouTube sin medir (títulos = slug); con 2 videos no se puede juzgar; 14 listos sin publicar (20 producidos) |
-| clawd-papel (Jonás, dueño) | 1 (1) | 189 | sin dato (FB 3) | 3,8 % | 394 con YouTube 205† |
-| cinematico (anterior, solo dato) | 7 (7) | 388 | 10,8 % | 5,1 % | Su ventaja (total 1.085) venía de YouTube |
-| otro (dueño) en la Biblia | 5 (5) | 463 | 9,2 % | 5,4 % | Resurrección 1.826 |
-| personajes2d | 1 (1) | 405 | 9,8 % | 0,9 % | Dato |
+| Estilo | Videos (>72 h) | Total (mediana) | TikTok + FB | YouTube | Retención FB | Engagement | Nota |
+|---|---|---|---|---|---|---|---|
+| **clawd-papel** (sistema) | 2 (2) | **760** (609 y 910) | **405** | 355 (196 y 513) | 8,5 % | 1,8 % | Iguala el piso de TikTok + FB; pierde en YouTube y −2,3 puntos de retención (ganchos sin nombre famoso, publicados fuera del flujo); 15 listos sin publicar (21 producidos) |
+| clawd-papel (Jonás, dueño) | 1 (1) | 393 | 189 | 204 | sin dato (FB 3) | 3,8 % | |
+| cinematico (anterior, solo dato) | 7 (7) | 1.087 | 388 | 577 | 10,8 % | 5,2 % | Su ventaja viene de YouTube |
+| otro (dueño) en la Biblia | 5 (5) | 550 | 463 | 56 | 9,2 % | 5,4 % | Resurrección 1.839 |
+| personajes2d | 1 (1) | 578 | 405 | 173 | 9,8 % | 0,9 % | Dato |
 
 ## Historial de cambios
 - 2026-10-31: nicho inicial (IA).
@@ -69,3 +68,4 @@ Por decisión del dueño (2026-11-08), **todos los subnichos van en `clawd-papel
 - 2026-11-27 (27 nov 19:08 Bogotá): sin cambio de prioridad ni de candidato (datos · personaje + cifra 1.162 = 2,12×; Vida de Jesús 832 = 1,52×; base 549, retención 9,7 %; «Mujeres de la Biblia» 1 publicado de 3). `clawd-papel` 405 en TikTok + FB frente a 388 de `cinematico`, retención 8,5 % frente a 10,8 %; único cambio en 24 h: tentaciones FB 132 → 133. Problema principal: distribución (295 h sin publicar, 0 programados hasta el 31 dic, 12 listos sin MP4 en el contenedor, 18 `clawd-papel` producidos y 2 publicados); jose-cuatro-suenos (26 nov, dato de Adviento, 41,4 s) producido y urgente para el 29 nov. **La prueba SOLO VIDEO de hoy, pedida por el dueño, es una HISTORIA · Vida de Jesús: «Jesús en la cruz: 3 horas de tinieblas»** (Mc 15:25, 33–39). YouTube sin lectura (vidIQ 0 créditos hasta el 1 dic).
 - 2026-11-28 (28 nov 19:08 Bogotá): sin datos nuevos en el nicho (solo cambian 2 videos fuera de nicho en TikTok: +1 y +2) ni cambio de prioridad o de candidato (datos · personaje + cifra 1.162 = 2,12×; Vida de Jesús 832 = 1,52×). Se produjo transfiguracion (27 nov, Vida de Jesús, 42,57 s) en lugar de la cruz. Problema principal: distribución (319 h sin publicar, 0 programados hasta el 31 dic, 13 listos sin MP4 en ningún lugar del disco, 19 `clawd-papel` producidos y 2 publicados); jose-cuatro-suenos pierde mañana su fecha (29 nov). YouTube sin lectura.
 - 2026-11-29 (29 nov 19:08 Bogotá): sin cambio de prioridad ni de candidato y cero cambios de datos en 24 h (datos · personaje + cifra 1.162 = 2,12×; Vida de Jesús 832 = 1,52×; «Mujeres de la Biblia» 1 publicado de 3). Se produjo pedro-153-peces (28 nov, dato + Vida de Jesús, 44,47 s, 108 palabras). **jose-cuatro-suenos perdió el 1.er domingo de Adviento** (sin programar a las 19:08); pasa al 6 dic. Problema principal: distribución (343 h sin publicar, 0 programados hasta el 31 dic, 14 listos sin MP4 en el contenedor, 20 `clawd-papel` producidos y 2 publicados). La prueba SOLO VIDEO de hoy, pedida por el dueño, es una historia: «María y el ángel» (Lc 1:26–38), para el 7 dic. YouTube sin lectura (vidIQ 0 créditos hasta el 1 dic).
+- 2026-12-01 (1 dic 19:08 Bogotá): **primera lectura de YouTube en 19 días (vidIQ)**. «Biblia: datos · personaje + cifra» se refuerza: 1.395 = 2,46× (datos 1.282 = 2,26×, retención 11,0 %). **«Vida de Jesús» baja a 1,46× (832 frente a una base de historias que sube de 549 a 568) y deja de cumplir la regla**; sigue como primera opción de historia por su engagement (6,5 %). «Mujeres de la Biblia» sigue en prueba: maria-de-betania 910 (513 en YouTube) con 8,1 % de retención y 1 de 3 publicados. `clawd-papel` del sistema: 760 de mediana total, 405 en TikTok + FB (= piso de las redes) y 355 en YouTube frente a 577 de `cinematico`. Problema principal: distribución (391 h sin publicar, 0 programados hasta el 31 dic, **matusalen-y-el-diluvio perdió el 1 dic**, 15 listos sin MP4 en el contenedor, 21 `clawd-papel` producidos y 2 publicados).
