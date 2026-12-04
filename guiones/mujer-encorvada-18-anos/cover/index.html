@@ -1,0 +1,16 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Portada · Sin ver el cielo</title>
+<style>
+@font-face { font-family: Cinzel; src: url(../fonts/Cinzel-VF.ttf); font-weight: 400 900; }
+html, body { margin: 0; background: #000; overflow: hidden; }
+#c { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+#bg { position: absolute; left: 0; right: 0; top: 200px; height: 580px; background: radial-gradient(ellipse 70% 60% at 50% 50%, rgba(3,4,14,.78), rgba(3,4,14,.45) 60%, rgba(3,4,14,0)); }
+#t { position: absolute; left: 40px; right: 40px; top: 270px; text-align: center; font-family: Cinzel; color: #fbf3e4; text-shadow: 0 0 4px rgba(2,3,12,.95), 0 5px 20px rgba(2,3,12,.9), 0 0 54px rgba(2,3,12,.7); }
+#t .a { font-weight: 900; font-size: 168px; line-height: 1; color: #ffcf6e; white-space: nowrap; }
+#t .b { font-weight: 800; font-size: 112px; line-height: 1.1; margin-top: 10px; white-space: nowrap; }
+</style>
+<script type="importmap">{ "imports": { "three": "/node_modules/three/build/three.module.js", "three/addons/": "/node_modules/three/examples/jsm/" } }</script>
+</head><body><canvas id="c"></canvas><div id="bg"></div>
+<div id="t"><div class="a">18 AÑOS</div><div class="b">MIRANDO<br>EL SUELO</div></div>
+<script type="module" src="cover.js"></script>
+</body></html>
