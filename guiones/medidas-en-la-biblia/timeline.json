@@ -1,0 +1,220 @@
+{
+ "DUR": 41.47,
+ "L": {
+  "l01": {
+   "at": 0.2,
+   "dur": 3.273
+  },
+  "l02": {
+   "at": 3.673,
+   "dur": 2.927
+  },
+  "l03": {
+   "at": 6.9,
+   "dur": 3.085
+  },
+  "l04": {
+   "at": 10.385,
+   "dur": 2.595
+  },
+  "l05": {
+   "at": 13.18,
+   "dur": 2.275
+  },
+  "l06": {
+   "at": 15.855,
+   "dur": 2.68
+  },
+  "l07": {
+   "at": 18.785,
+   "dur": 2.36
+  },
+  "l08": {
+   "at": 21.545,
+   "dur": 3.299
+  },
+  "l09": {
+   "at": 25.044,
+   "dur": 1.851
+  },
+  "l10": {
+   "at": 28.195,
+   "dur": 1.361
+  },
+  "l11": {
+   "at": 29.956,
+   "dur": 2.402
+  },
+  "l12": {
+   "at": 33.658,
+   "dur": 2.744
+  },
+  "l13": {
+   "at": 36.852,
+   "dur": 2.022
+  },
+  "l14": {
+   "at": 39.074,
+   "dur": 1.191
+  }
+ },
+ "HIT": {
+  "l01": 0.2,
+  "l02": 3.673,
+  "l03": 6.9,
+  "l04": 10.385,
+  "l05": 13.18,
+  "l06": 15.855,
+  "l07": 18.785,
+  "l08": 21.545,
+  "l09": 25.044,
+  "l10": 28.195,
+  "l11": 29.956,
+  "l12": 33.658,
+  "l13": 36.852,
+  "l14": 39.074,
+  "titulo_fin": 3.1,
+  "cinco": 13.63,
+  "hierro": 18.785,
+  "nueve": 25.144,
+  "silencio1": 26.895,
+  "abre": 28.345,
+  "silencio2": 32.358,
+  "pequena": 35.108,
+  "escribe": 39.074
+ },
+ "SHOTS": [
+  [
+   "S1",
+   0,
+   "cut"
+  ],
+  [
+   "S2",
+   3.553,
+   "cut"
+  ],
+  [
+   "S3",
+   6.78,
+   "cut"
+  ],
+  [
+   "S4",
+   10.085,
+   "dissolve"
+  ],
+  [
+   "S5",
+   13.06,
+   "cut"
+  ],
+  [
+   "S6",
+   15.555,
+   "dissolve"
+  ],
+  [
+   "S7",
+   18.665,
+   "cut"
+  ],
+  [
+   "S8",
+   21.425,
+   "cut"
+  ],
+  [
+   "S9",
+   24.944,
+   "cut"
+  ],
+  [
+   "S10",
+   27.645,
+   "dissolve"
+  ],
+  [
+   "S11",
+   33.358,
+   "dissolve"
+  ],
+  [
+   "S12",
+   36.552,
+   "dissolve"
+  ]
+ ],
+ "cues": [
+  {
+   "t0": 0.15,
+   "t1": 3.633,
+   "text": "¿Sabías que *lo más santo* de Israel medía *apenas un metro*?"
+  },
+  {
+   "t0": 3.623,
+   "t1": 6.86,
+   "text": "Pero antes, mira dónde estoy: junto al *arca de Noé*."
+  },
+  {
+   "t0": 6.85,
+   "t1": 10.345,
+   "text": "*Trescientos codos*: unos *135 metros*."
+  },
+  {
+   "t0": 10.335,
+   "t1": 13.14,
+   "text": "El *templo de Salomón* medía *sesenta codos*."
+  },
+  {
+   "t0": 13.13,
+   "t1": 15.815,
+   "text": "El arca era *cinco veces* más larga."
+  },
+  {
+   "t0": 15.805,
+   "t1": 18.745,
+   "text": "Esta es la *cama de Og*, el último de los *gigantes*."
+  },
+  {
+   "t0": 18.735,
+   "t1": 21.505,
+   "text": "De *hierro*. Nueve codos: unos *cuatro metros*."
+  },
+  {
+   "t0": 21.495,
+   "t1": 25.004,
+   "text": "La *estatua de oro* de Nabucodonosor: *sesenta codos* de alto."
+  },
+  {
+   "t0": 24.994,
+   "t1": 27.445,
+   "text": "Como un edificio de *nueve pisos*."
+  },
+  {
+   "t0": 28.145,
+   "t1": 29.916,
+   "text": "¿Y el *arca del pacto*?"
+  },
+  {
+   "t0": 29.906,
+   "t1": 32.908,
+   "text": "Dos codos y medio. *Poco más de un metro*."
+  },
+  {
+   "t0": 33.608,
+   "t1": 36.812,
+   "text": "Lo *más grande* que vi no fue lo *más importante*."
+  },
+  {
+   "t0": 36.802,
+   "t1": 39.034,
+   "text": "¿Conocías alguna de estas *medidas*?"
+  },
+  {
+   "t0": 39.024,
+   "t1": 41.47,
+   "text": "Escribe *SÍ* o *NO*."
+  }
+ ]
+}

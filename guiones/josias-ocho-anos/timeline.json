@@ -1,0 +1,227 @@
+{
+ "DUR": 37.41,
+ "TITLE": {
+  "top": "El rey de ocho años",
+  "sub": "2 Reyes 22",
+  "in": 0.1,
+  "out": 3.4
+ },
+ "L": {
+  "l01": {
+   "at": 0.2,
+   "dur": 2.041
+  },
+  "l02": {
+   "at": 2.441,
+   "dur": 2.296
+  },
+  "l03": {
+   "at": 5.037,
+   "dur": 1.337
+  },
+  "l04": {
+   "at": 6.674,
+   "dur": 2.126
+  },
+  "l05": {
+   "at": 9.0,
+   "dur": 2.595
+  },
+  "l06": {
+   "at": 11.995,
+   "dur": 2.446
+  },
+  "l07": {
+   "at": 14.841,
+   "dur": 2.141
+  },
+  "l08": {
+   "at": 18.282,
+   "dur": 2.659
+  },
+  "l09": {
+   "at": 21.041,
+   "dur": 1.916
+  },
+  "l10": {
+   "at": 23.307,
+   "dur": 2.406
+  },
+  "l11": {
+   "at": 27.013,
+   "dur": 2.467
+  },
+  "l12": {
+   "at": 29.58,
+   "dur": 1.468
+  },
+  "l13": {
+   "at": 31.448,
+   "dur": 2.315
+  },
+  "l14": {
+   "at": 34.163,
+   "dur": 2.044
+  }
+ },
+ "HIT": {
+  "l01": 0.2,
+  "l02": 2.441,
+  "l03": 5.037,
+  "l04": 6.674,
+  "l05": 9.0,
+  "l06": 11.995,
+  "l07": 14.841,
+  "l08": 18.282,
+  "l09": 21.041,
+  "l10": 23.307,
+  "l11": 27.013,
+  "l12": 29.58,
+  "l13": 31.448,
+  "l14": 34.163,
+  "no": 6.037,
+  "apaga": 13.545,
+  "recto": 16.041,
+  "s1": 16.982,
+  "libro": 21.591,
+  "rasga": 24.657,
+  "s2": 25.713,
+  "lee": 29.68,
+  "corazon": 32.698,
+  "pregunta": 34.163
+ },
+ "SHOTS": [
+  [
+   "S1",
+   0,
+   "cut"
+  ],
+  [
+   "S2",
+   4.887,
+   "cut"
+  ],
+  [
+   "S3",
+   6.424,
+   "dissolve"
+  ],
+  [
+   "S4",
+   8.8,
+   "cut"
+  ],
+  [
+   "S5",
+   11.695,
+   "dissolve"
+  ],
+  [
+   "S6",
+   14.641,
+   "cut"
+  ],
+  [
+   "S7",
+   18.132,
+   "cut"
+  ],
+  [
+   "S8",
+   20.941,
+   "cut"
+  ],
+  [
+   "S9",
+   23.057,
+   "dissolve"
+  ],
+  [
+   "S10",
+   26.893,
+   "cut"
+  ],
+  [
+   "S11",
+   29.46,
+   "cut"
+  ],
+  [
+   "S12",
+   32.398,
+   "dissolve"
+  ]
+ ],
+ "cues": [
+  {
+   "t0": 0.15,
+   "t1": 2.381,
+   "text": "El rey *Josías* tiene *ocho años*."
+  },
+  {
+   "t0": 2.391,
+   "t1": 4.977,
+   "text": "Estoy junto a *su trono*, en Jerusalén."
+  },
+  {
+   "t0": 4.987,
+   "t1": 6.614,
+   "text": "¿Fue *el más joven*? No."
+  },
+  {
+   "t0": 6.624,
+   "t1": 8.94,
+   "text": "Un niño, *Joás*, empezó a los *siete*."
+  },
+  {
+   "t0": 8.95,
+   "t1": 11.935,
+   "text": "Lo habían *escondido* seis años en el *templo*."
+  },
+  {
+   "t0": 11.945,
+   "t1": 14.781,
+   "text": "*Manasés* empezó a los *doce*, e hizo lo malo."
+  },
+  {
+   "t0": 14.791,
+   "t1": 17.532,
+   "text": "Pero el niño de ocho *hizo lo recto*."
+  },
+  {
+   "t0": 18.232,
+   "t1": 20.981,
+   "text": "Ya tiene *veintiséis*. Manda reparar el *templo*,"
+  },
+  {
+   "t0": 20.991,
+   "t1": 23.247,
+   "text": "y allí hallan el *libro de la Ley*."
+  },
+  {
+   "t0": 23.257,
+   "t1": 26.263,
+   "text": "Se lo leen… y el rey *rasga sus vestidos*."
+  },
+  {
+   "t0": 26.963,
+   "t1": 29.52,
+   "text": "Reúne a *todo el pueblo*, del menor al mayor,"
+  },
+  {
+   "t0": 29.53,
+   "t1": 31.388,
+   "text": "y lo lee *en voz alta*."
+  },
+  {
+   "t0": 31.398,
+   "t1": 34.103,
+   "text": "Dios no miró su edad. Miró *su corazón*."
+  },
+  {
+   "t0": 34.113,
+   "t1": 37.41,
+   "text": "¿A *qué edad* empezaste tú a *escucharlo*?"
+  }
+ ]
+}

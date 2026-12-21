@@ -1,0 +1,100 @@
+[
+ {
+  "id": "l01",
+  "text": "El rey Josías tiene ocho años.",
+  "voice": "ef_dora",
+  "speed": 1.0,
+  "lang": "es-419"
+ },
+ {
+  "id": "l02",
+  "text": "Estoy junto a su trono, en Jerusalén.",
+  "voice": "ef_dora",
+  "speed": 1.0,
+  "lang": "es-419"
+ },
+ {
+  "id": "l03",
+  "text": "¿Fue el más joven? No.",
+  "voice": "ef_dora",
+  "speed": 1.0,
+  "lang": "es-419"
+ },
+ {
+  "id": "l04",
+  "text": "Un niño, Joás, empezó a los siete.",
+  "voice": "ef_dora",
+  "speed": 1.0,
+  "lang": "es-419"
+ },
+ {
+  "id": "l05",
+  "text": "Lo habían escondido seis años en el templo.",
+  "voice": "ef_dora",
+  "speed": 1.0,
+  "lang": "es-419"
+ },
+ {
+  "id": "l06",
+  "text": "Manasés empezó a los doce, e hizo lo malo.",
+  "voice": "ef_dora",
+  "speed": 1.0,
+  "lang": "es-419"
+ },
+ {
+  "id": "l07",
+  "text": "Pero el niño de ocho hizo lo recto.",
+  "voice": "ef_dora",
+  "speed": 1.0,
+  "lang": "es-419"
+ },
+ {
+  "id": "l08",
+  "text": "Ya tiene veintiséis. Manda reparar el templo,",
+  "voice": "ef_dora",
+  "speed": 1.0,
+  "lang": "es-419"
+ },
+ {
+  "id": "l09",
+  "text": "y allí hallan el libro de la Ley.",
+  "voice": "ef_dora",
+  "speed": 1.0,
+  "lang": "es-419"
+ },
+ {
+  "id": "l10",
+  "text": "Se lo leen… y el rey rasga sus vestidos.",
+  "voice": "ef_dora",
+  "speed": 1.0,
+  "lang": "es-419"
+ },
+ {
+  "id": "l11",
+  "text": "Reúne a todo el pueblo, del menor al mayor,",
+  "voice": "ef_dora",
+  "speed": 1.0,
+  "lang": "es-419"
+ },
+ {
+  "id": "l12",
+  "text": "y lo lee en voz alta.",
+  "voice": "ef_dora",
+  "speed": 1.0,
+  "lang": "es-419"
+ },
+ {
+  "id": "l13",
+  "text": "Dios no miró su edad. Miró su corazón.",
+  "voice": "ef_dora",
+  "speed": 1.0,
+  "lang": "es-419"
+ },
+ {
+  "id": "l14",
+  "text": "¿A qué edad empezaste tú a escucharlo?",
+  "voice": "ef_dora",
+  "speed": 1.0,
+  "lang": "es-419"
+ }
+]

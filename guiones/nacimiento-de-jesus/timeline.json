@@ -1,0 +1,232 @@
+{
+ "DUR": 40.36,
+ "L": {
+  "l01": {
+   "at": 0.2,
+   "dur": 2.486
+  },
+  "l02": {
+   "at": 2.986,
+   "dur": 1.766
+  },
+  "l03": {
+   "at": 4.902,
+   "dur": 2.523
+  },
+  "l04": {
+   "at": 7.775,
+   "dur": 1.547
+  },
+  "l05": {
+   "at": 10.622,
+   "dur": 1.766
+  },
+  "l06": {
+   "at": 12.788,
+   "dur": 2.958
+  },
+  "l07": {
+   "at": 16.146,
+   "dur": 2.446
+  },
+  "l08": {
+   "at": 18.842,
+   "dur": 2.872
+  },
+  "l09": {
+   "at": 22.064,
+   "dur": 1.698
+  },
+  "l10": {
+   "at": 23.962,
+   "dur": 1.829
+  },
+  "l11": {
+   "at": 27.091,
+   "dur": 2.574
+  },
+  "l12": {
+   "at": 30.065,
+   "dur": 2.147
+  },
+  "l13": {
+   "at": 32.612,
+   "dur": 1.574
+  },
+  "l14": {
+   "at": 34.386,
+   "dur": 2.127
+  },
+  "l15": {
+   "at": 36.863,
+   "dur": 2.193
+  }
+ },
+ "HIT": {
+  "l01": 0.2,
+  "l02": 2.986,
+  "l03": 4.902,
+  "l04": 7.775,
+  "l05": 10.622,
+  "l06": 12.788,
+  "l07": 16.146,
+  "l08": 18.842,
+  "l09": 22.064,
+  "l10": 23.962,
+  "l11": 27.091,
+  "l12": 30.065,
+  "l13": 32.612,
+  "l14": 34.386,
+  "l15": 36.863,
+  "sil1": 9.322,
+  "apaga": 9.422,
+  "luz": 10.872,
+  "acuesta": 14.338,
+  "gloria": 18.942,
+  "salvador": 25.012,
+  "sil2": 25.791,
+  "cielo": 27.041,
+  "hallan": 31.015,
+  "abre": 34.536,
+  "fin": 39.056
+ },
+ "SHOTS": [
+  [
+   "P1",
+   0,
+   "cut"
+  ],
+  [
+   "P2",
+   2.886,
+   "dissolve"
+  ],
+  [
+   "P3",
+   7.525,
+   "dissolve"
+  ],
+  [
+   "P4",
+   10.202,
+   "cut"
+  ],
+  [
+   "P5",
+   12.588,
+   "dissolve"
+  ],
+  [
+   "P6",
+   15.846,
+   "dissolve"
+  ],
+  [
+   "P7",
+   21.914,
+   "cut"
+  ],
+  [
+   "P8",
+   26.591,
+   "cut"
+  ],
+  [
+   "P9",
+   29.715,
+   "cut"
+  ],
+  [
+   "P10",
+   30.815,
+   "cut"
+  ],
+  [
+   "P11",
+   32.362,
+   "dissolve"
+  ],
+  [
+   "P12",
+   36.563,
+   "dissolve"
+  ]
+ ],
+ "cues": [
+  {
+   "t0": 0.15,
+   "t1": 2.946,
+   "text": "*María* y *José* llegan a *Belén*… y *no hay lugar*."
+  },
+  {
+   "t0": 2.936,
+   "t1": 4.862,
+   "text": "*César* mandó hacer un *censo*."
+  },
+  {
+   "t0": 4.852,
+   "t1": 7.735,
+   "text": "Vienen desde *Nazaret*, y yo camino con ellos."
+  },
+  {
+   "t0": 7.725,
+   "t1": 9.872,
+   "text": "En el mesón *no hay sitio*."
+  },
+  {
+   "t0": 10.572,
+   "t1": 12.748,
+   "text": "Y esta noche, *nace Jesús*."
+  },
+  {
+   "t0": 12.738,
+   "t1": 16.106,
+   "text": "María lo envuelve en *pañales* y lo acuesta en un *pesebre*."
+  },
+  {
+   "t0": 16.096,
+   "t1": 18.802,
+   "text": "Afuera, unos *pastores* cuidan sus ovejas."
+  },
+  {
+   "t0": 18.792,
+   "t1": 22.024,
+   "text": "De pronto, la *gloria del Señor* los rodea de *luz*."
+  },
+  {
+   "t0": 22.014,
+   "t1": 23.922,
+   "text": "El ángel les dice: *no teman*."
+  },
+  {
+   "t0": 23.912,
+   "t1": 26.341,
+   "text": "Hoy les ha nacido un *Salvador*."
+  },
+  {
+   "t0": 27.041,
+   "t1": 30.025,
+   "text": "Y una *multitud del cielo* alaba: *¡gloria a Dios!*"
+  },
+  {
+   "t0": 30.015,
+   "t1": 32.572,
+   "text": "Los pastores corren… y *lo encuentran*."
+  },
+  {
+   "t0": 32.562,
+   "t1": 34.346,
+   "text": "No hubo lugar en el *mesón*."
+  },
+  {
+   "t0": 34.336,
+   "t1": 36.823,
+   "text": "Esta noche puede haberlo *en tu casa*."
+  },
+  {
+   "t0": 36.813,
+   "t1": 40.56,
+   "text": "Si le abres la puerta, escribe *AMÉN*."
+  }
+ ]
+}

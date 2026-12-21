@@ -3,6 +3,14 @@
 ## Nicho vigente: historias y datos de la Biblia (desde 2026-11-02)
 Alternar historias y datos, todos en estilo clawd-papel (obligatorio desde 2026-11-08). Cada tema debe poder citarse con libro, capítulo y versículo.
 
+### Pedidos por el dueño (21 dic 2026), van primero
+- (preparado, falta render) Las medidas en la Biblia (Génesis 6:15) · 21 dic
+- (preparado, falta render) Josías reinó a los 8 años… ¿y los demás? (2 Reyes 22:1) · 22 dic
+- (ya hecho: gedeon-300) Gedeón venció con solo 300 (Jueces 7) · 23 dic
+- (preparado, falta render) El nacimiento de Jesús (Lucas 2) · 24 dic
+- 40 años comiendo maná (Éxodo 16:35) · dato
+- Sara fue madre a los 90 (Génesis 17:17; 21:1–7) · dato (distinta de abraham-tres-visitantes)
+
 ### Historias
 - David y Goliat: lo que casi nadie nota del relato (1 Samuel 17)
 - (publicado 2026-11-05) Daniel en el foso de los leones (Daniel 6)
@@ -41,6 +49,10 @@ Alternar historias y datos, todos en estilo clawd-papel (obligatorio desde 2026-
 - David: siete hermanos pasaron… y Dios eligió al que nadie llamó (1 Samuel 16:1–13; 16:7, 10–13) (investigación 2026-12-09: TikTok «Nadie lo llamó… pero Dios lo estaba esperando» 121,6K, 163,9×, 25 nov; AT con el personaje más famoso + giro de gracia; cifras: 7 hijos pasan delante de Samuel (16:10), «queda aún el menor» (16:11); luz = «Jehová mira el corazón» (16:7) y el aceite (16:13); sin Goliat, sin «octavo hijo» ni 1 Cr 2:15; Clawd en la fila de los hermanos; título «¿Por qué Dios eligió al hijo que su padre ni llamó?»)
 - Jesús escribió dos veces en la tierra… y se fueron uno a uno (Juan 8:1–11; 8:6, 8–9, 11) (investigación 2026-12-09: «Jesús solo escribió una vez… en el polvo» 141,3K en un canal de 450 subs, 944 vistas/h, 3 dic; Vida de Jesús + gesto que el texto anota; cifras: 2 veces se inclina, «uno a uno, comenzando desde los más viejos» (8:9); luz = «Ni yo te condeno; vete, y no peques más» (8:11); Clawd NO dice qué escribió, nada de Jer 17:13; piedras sin lanzar, sobrio con el adulterio; no cuenta como 4.º del candidato «Mujeres»)
 - Eliseo: tres veces le dijeron «quédate»… y tres veces dijo «no te dejaré» (2 Reyes 2:1–14; 2:2, 4, 6, 9, 11, 13) (investigación 2026-12-01: 105,8K, 34×, 9 % de engagement; investigación 2026-12-09: serie de Elías en Instagram 122,8×; cifras: 3 veces, «doble porción» (2:9); luz = el carro de fuego (2:11) y el manto (2:13); a ≥ 1 semana de elias-doce-cantaros y transfiguracion)
+- Los magos volvieron por otro camino (Mateo 2:1–12; 2:3, 8, 10–12) (investigación 2026-12-21: Reyes, publicar el 6 ene; historia, distinta del dato «¿Cuántos magos había?», que va el 5 ene; sin outlier directo; luz = la estrella y la casa (2:9–11), giro = el sueño (2:12); no decir «tres magos» ni ponerlos en el pesebre; título «¿Por qué los magos volvieron por otro camino?»)
+- El Bautismo de Jesús: Juan no quería bautizarlo (Mateo 3:13–17; Marcos 1:9–11) (investigación 2026-12-21: Vida de Jesús, publicar el 10 ene, Bautismo del Señor, evangelio Mc 1:7–11; sin outlier directo; oscuridad = Juan se resiste (Mt 3:14), luz = los cielos abiertos y la voz; sin debatir la forma del bautismo; a ≥ 1 semana de transfiguracion; título «¿Por qué Juan no quería bautizar a Jesús?»)
+- Simeón: esperó hasta tenerlo en brazos (Lucas 2:22–35; 2:24, 26, 28–30) (investigación 2026-12-21: Navidad, publicar el 29 dic; sin outlier directo; luz = «han visto mis ojos tu salvación» (2:30); el texto no da su edad; no juntarlo con Ana, que es otro tema; título «¿A quién esperaba Simeón antes de morir?»)
+- Ebenezer: la piedra de «hasta aquí nos ayudó» (1 Samuel 7:2–12) (investigación 2026-12-21: fin de año, publicar el 31 dic; sin outlier directo; cifras: 20 años (7:2), una piedra (7:12); batalla fuera de cuadro; sin promesas de prosperidad; título «¿Por qué Samuel le puso nombre a una piedra?»)
 
 ### Datos y curiosidades
 - (hecho 2026-11-14, prueba SOLO VIDEO, no publicado) 5 datos de la Biblia que casi nadie sabe (idiomas, autores, capítulo más largo y más corto, años de escritura)
@@ -75,6 +87,7 @@ Alternar historias y datos, todos en estilo clawd-papel (obligatorio desde 2026-
 - Naamán: siete veces en un río que despreciaba (2 Reyes 5:1–14; 5:2–3, 5, 10, 12, 14) (investigación 2026-12-05: 126,3K, 94,4× en TikTok, 26 nov; investigación 2026-12-01: 8,4× y 13× en dos canales de YouTube; máx. 3 cifras: 10 talentos de plata y 6.000 piezas de oro que no sirvieron, 7 veces; luz = «como la carne de un niño» (5:14); Giezi solo en la descripción)
 - Los lienzos y el sudario: lo que Pedro vio en la tumba vacía (Juan 20:1–10; 20:2, 4–8) (investigación 2026-12-09: «¿Quién vistió a Jesús después de resucitar?» 690,1K, 25×, 603 vistas/h a 3 semanas; Vida de Jesús + objeto + cifra: 2 discípulos corriendo, el primer día de la semana, el sudario «enrollado en un lugar aparte» (20:7); luz = «vio, y creyó» (20:8); sin Sábana Santa ni la leyenda de la «servilleta doblada»; «el otro discípulo», sin discutir quién era; a ≥ 1 semana de pedro-y-judas y pedro-153-peces; vale también para Semana Santa 2027; título «¿Por qué el sudario de Jesús estaba enrollado aparte?»)
 - Gedeón: 32.000 hombres… y Dios le dejó 300 (Jueces 7:2–8, 16–21) (investigación 2026-12-09: «Dios le quitó 31,700 soldados a Gedeón… a propósito» 35,1K, 11×, 0:48; otro canal 6,6×; personaje famoso + cifra que se resta: 32.000 → 10.000 (7:3) → 300 (7:6); razón del texto, 7:2; luz = 300 cántaros rotos y 300 antorchas a la vez (7:16, 20), ideal para papel iluminado; la batalla fuera de cuadro; título «¿Por qué Dios le quitó 31.700 soldados a Gedeón?»)
+- Noé y el primer día del año: la tierra seca… y él no salió (Génesis 8:13–16) (investigación 2026-12-21: Año Nuevo, publicar el 1 ene; personaje famoso + cifra; sin outlier directo; cifras: año 601, día primero del mes primero, día 27 del segundo mes; aclarar que no es nuestro 1 de enero; sin medidas del arca ni la puerta cerrada; título «¿Por qué Noé no salió del arca si la tierra ya estaba seca?»)
 
 ## Archivado: IA (retirado el 2026-11-02, no usar)
 Nicho: cómo usar IA (sobre todo Claude) para ganar dinero, conseguir clientes y trabajar mejor, sin saber programar. Público: creadores y emprendedores de Latinoamérica.
