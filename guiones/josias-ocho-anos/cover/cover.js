@@ -12,7 +12,7 @@ renderer.setPixelRatio(SSAA); renderer.setSize(W, H, false);
 renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.VSMShadowMap;
 renderer.toneMapping = THREE.NoToneMapping; renderer.outputColorSpace = THREE.LinearSRGBColorSpace;
 const pipe = new Pipe(renderer, W, H, SSAA);
-await Promise.all([document.fonts.load('900 40px Cinzel', 'REY'), document.fonts.load('800 40px Cinzel', 'AÑOS')]);
+await Promise.all([document.fonts.load('900 40px Cinzel', 'NIÑO REY'), document.fonts.load('800 40px Cinzel', 'EL')]);
 
 const S = stage({ light: [-.02, -.01, -.1], lightR: .13, lightCol: '#ffd890', key: 1.15, keyCol: '#ffe8c8', amb: .34, ambCol: '#7a80b0', floor: .25 }), lay = o => S.add(mk(S.U, o)), G = -.062, X = -.024;
 S.add(skyPanel({ w: .4, h: .4, z: -.2, stops: [[0, '#ffe0a0'], [.6, '#ffd48a'], [1, '#e8a860']] }));

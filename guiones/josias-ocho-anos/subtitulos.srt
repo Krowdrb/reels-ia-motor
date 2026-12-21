@@ -1,56 +1,56 @@
 1
-00:00:00,150 --> 00:00:02,381
-El rey Josías tiene ocho años.
+00:00:00,150 --> 00:00:04,108
+Josías fue rey a los ocho años. ¿Y sabes quién empezó más joven?
 
 2
-00:00:02,391 --> 00:00:04,977
+00:00:04,118 --> 00:00:06,704
 Estoy junto a su trono, en Jerusalén.
 
 3
-00:00:04,987 --> 00:00:06,614
-¿Fue el más joven? No.
+00:00:06,714 --> 00:00:08,501
+Él no fue el más joven.
 
 4
-00:00:06,624 --> 00:00:08,940
+00:00:08,511 --> 00:00:10,827
 Un niño, Joás, empezó a los siete.
 
 5
-00:00:08,950 --> 00:00:11,935
+00:00:10,837 --> 00:00:13,822
 Lo habían escondido seis años en el templo.
 
 6
-00:00:11,945 --> 00:00:14,781
+00:00:13,832 --> 00:00:16,668
 Manasés empezó a los doce, e hizo lo malo.
 
 7
-00:00:14,791 --> 00:00:17,532
+00:00:16,678 --> 00:00:19,419
 Pero el niño de ocho hizo lo recto.
 
 8
-00:00:18,232 --> 00:00:20,981
+00:00:20,119 --> 00:00:22,868
 Ya tiene veintiséis. Manda reparar el templo,
 
 9
-00:00:20,991 --> 00:00:23,247
+00:00:22,878 --> 00:00:25,134
 y allí hallan el libro de la Ley.
 
 10
-00:00:23,257 --> 00:00:26,263
+00:00:25,144 --> 00:00:28,150
 Se lo leen… y el rey rasga sus vestidos.
 
 11
-00:00:26,963 --> 00:00:29,520
+00:00:28,850 --> 00:00:31,407
 Reúne a todo el pueblo, del menor al mayor,
 
 12
-00:00:29,530 --> 00:00:31,388
+00:00:31,417 --> 00:00:33,275
 y lo lee en voz alta.
 
 13
-00:00:31,398 --> 00:00:34,103
+00:00:33,285 --> 00:00:35,990
 Dios no miró su edad. Miró su corazón.
 
 14
-00:00:34,113 --> 00:00:37,410
+00:00:36,000 --> 00:00:39,290
 ¿A qué edad empezaste tú a escucharlo?
 

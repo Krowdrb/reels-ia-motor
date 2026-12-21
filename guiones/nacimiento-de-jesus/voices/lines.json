@@ -1,14 +1,15 @@
 [
  {
   "id": "l01",
-  "text": "María y José llegan a Belén… y no hay lugar.",
+  "text": "¿Sabes por qué a Jesús lo acostaron en un pesebre?",
   "voice": "ef_dora",
   "speed": 1.0,
-  "lang": "es-419"
+  "lang": "es-419",
+  "rate": "-12%"
  },
  {
   "id": "l02",
-  "text": "César mandó hacer un censo.",
+  "text": "María y José van a Belén, por un censo.",
   "voice": "ef_dora",
   "speed": 1.0,
   "lang": "es-419"
@@ -32,7 +33,8 @@
   "text": "Y esta noche, nace Jesús.",
   "voice": "ef_dora",
   "speed": 1.0,
-  "lang": "es-419"
+  "lang": "es-419",
+  "rate": "-26%"
  },
  {
   "id": "l06",
@@ -67,7 +69,8 @@
   "text": "Hoy les ha nacido un Salvador.",
   "voice": "ef_dora",
   "speed": 1.0,
-  "lang": "es-419"
+  "lang": "es-419",
+  "rate": "-26%"
  },
  {
   "id": "l11",
@@ -95,7 +98,8 @@
   "text": "Esta noche puede haberlo en tu casa.",
   "voice": "ef_dora",
   "speed": 1.0,
-  "lang": "es-419"
+  "lang": "es-419",
+  "rate": "-26%"
  },
  {
   "id": "l15",

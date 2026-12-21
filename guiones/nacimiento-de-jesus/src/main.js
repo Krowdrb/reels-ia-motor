@@ -35,7 +35,7 @@ window.render = t => {
   let g, mixB = 0;
   if (i > 0 && p.in.type !== 'cut' && tl < p.in.dur) { draw(i - 1, t, pipe.rtA); g = draw(i, t, pipe.rtB); mixB = ss(tl / p.in.dur); gc([i - 1, i]); }
   else { g = draw(i, t, pipe.rtA); gc([i]); }
-  pipe.final({ ...g, mixB, fade: (g.fade ?? 1) * ss(clamp(t / .4)) * (1 - ss(seg(t, TL.DUR - .6, TL.DUR))) });
+  pipe.final({ ...g, mixB, fade: (g.fade ?? 1) * (1 - ss(seg(t, TL.DUR - .6, TL.DUR))) });
   let c = null, a = 0, k = 1;
   for (const q of TL.cues) if (t >= q.t0 && t < q.t1) { c = q; a = Math.min(ss(seg(t, q.t0, q.t0 + .14)), 1 - ss(seg(t, q.t1 - .16, q.t1))); k = .9 + .1 * back(seg(t, q.t0, q.t0 + .26)); }
   const txt = c ? c.text : '';

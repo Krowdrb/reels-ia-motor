@@ -2,11 +2,12 @@
 import json, os
 HERE = os.path.dirname(os.path.abspath(__file__)); F = os.path.dirname(HERE)
 dur = json.load(open(os.path.join(F, 'voices', 'dur.json'), encoding='utf-8'))
+ref = json.load(open(os.path.join(F, 'voices', 'dur_ref.json'), encoding='utf-8')); k = lambda i: dur[i] / ref[i]   # moments inside a line scale with the real voice
 # (id, pause after, subtitle with *keywords*)
 SCRIPT = [
-    ('l01', 0.2, 'El rey *Josías* tiene *ocho años*.'),
+    ('l01', 0.2, '*Josías* fue rey a los *ocho años*. ¿Y sabes *quién empezó más joven*?'),
     ('l02', 0.3, 'Estoy junto a *su trono*, en Jerusalén.'),
-    ('l03', 0.3, '¿Fue *el más joven*? No.'),
+    ('l03', 0.3, 'Él *no* fue el más joven.'),
     ('l04', 0.2, 'Un niño, *Joás*, empezó a los *siete*.'),
     ('l05', 0.4, 'Lo habían *escondido* seis años en el *templo*.'),
     ('l06', 0.4, '*Manasés* empezó a los *doce*, e hizo lo malo.'),
@@ -25,8 +26,8 @@ for i, p, s in SCRIPT:
 DUR = round(t, 2)
 e = lambda i: H[i] + dur[i]
 TITLE = {'top': 'El rey de ocho años', 'sub': '2 Reyes 22', 'in': .1, 'out': 3.4}
-H.update(no=round(H['l03'] + 1.0, 3), apaga=round(H['l06'] + 1.55, 3), recto=round(H['l07'] + 1.2, 3), s1=round(e('l07'), 3), libro=round(H['l09'] + .55, 3),
-         rasga=round(H['l10'] + 1.35, 3), s2=round(e('l10'), 3), lee=round(H['l12'] + .1, 3), corazon=round(H['l13'] + 1.25, 3), pregunta=H['l14'])
+H.update(no=round(H['l03'] + .35 * k('l03'), 3), apaga=round(H['l06'] + 1.55 * k('l06'), 3), recto=round(H['l07'] + 1.2 * k('l07'), 3), s1=round(e('l07'), 3), libro=round(H['l09'] + .55 * k('l09'), 3),
+         rasga=round(H['l10'] + 1.35 * k('l10'), 3), s2=round(e('l10'), 3), lee=round(H['l12'] + .1 * k('l12'), 3), corazon=round(H['l13'] + 1.25 * k('l13'), 3), pregunta=H['l14'])
 SHOTS = [['S1', 0, 'cut'], ['S2', H['l03'] - .15, 'cut'], ['S3', H['l04'] - .25, 'dissolve'], ['S4', H['l05'] - .2, 'cut'],
          ['S5', H['l06'] - .3, 'dissolve'], ['S6', H['l07'] - .2, 'cut'], ['S7', H['l08'] - .15, 'cut'], ['S8', H['l09'] - .1, 'cut'],
          ['S9', H['l10'] - .25, 'dissolve'], ['S10', H['l11'] - .12, 'cut'], ['S11', H['l12'] - .12, 'cut'], ['S12', H['corazon'] - .3, 'dissolve']]

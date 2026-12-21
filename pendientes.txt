@@ -1,3 +1,8 @@
-# Reels listos para renderizar en la laptop (3-renderizar-lote.bat), en orden.
+# Reels para renderizar en la laptop (3-renderizar-lote.bat), en orden.
 # Una carpeta de guiones/ por línea. La tarea en la nube agrega aquí cada película nueva
 # y programa en Metricool las que ya aparezcan en reels-ia-videos.
+# «rehacer» = el MP4 ya existe pero hay una versión mejorada: se vuelve a renderizar y se reemplaza,
+# y luego se actualiza el post que ya está programado en Metricool (no se crea otro).
+josias-ocho-anos rehacer
+gedeon-300 rehacer
+nacimiento-de-jesus rehacer
