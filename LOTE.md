@@ -1,13 +1,13 @@
 # Lote 21 dic 2026 – 12 ene 2027 (un reel por día)
 
-Estado al 2026-12-21 08:50 Bogotá: 0 de 23 días programados. Bloqueo: la sesión en la nube no tiene acceso al PC del dueño y el render solo se hace ahí.
+Estado al 2026-12-21 14:25 Bogotá: 4 de 23 días programados (21–24 dic). Render en la laptop con 3-renderizar-lote.bat (D:/reels); la nube prepara y programa.
 
 | Día | Slug | Hora (mejor TikTok) | Estado |
 |---|---|---|---|
-| 21 dic | medidas-en-la-biblia | 18:00 | listo para renderizar |
-| 22 dic | josias-ocho-anos | 10:00 (o 18:00) | listo para renderizar |
-| 23 dic | gedeon-300 | 10:00 (o 18:00) | listo; ya se renderizó el 10 dic y el MP4 se entregó en el chat |
-| 24 dic | nacimiento-de-jesus | 10:00 (o 18:00) | listo para renderizar |
+| 21 dic | medidas-en-la-biblia | 18:00 | programado en Metricool |
+| 22 dic | josias-ocho-anos | 10:00 | programado en Metricool |
+| 23 dic | gedeon-300 | 10:00 | programado en Metricool |
+| 24 dic | nacimiento-de-jesus | 18:00 | programado en Metricool |
 | 25 dic en adelante | 40 años de maná; Sara a los 90; luego temas.md | — | por hacer (propuesta en investigacion/2026-12-21.md) |
 
 Si un día pasa sin video, su película pasa al siguiente día libre; nacimiento-de-jesus se queda en el 24.

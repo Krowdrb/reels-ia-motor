@@ -49,3 +49,7 @@
 | 2026-12-21 | medidas-en-la-biblia | Biblia: datos · Génesis 6:15; 1 Reyes 6:2; Deuteronomio 3:11; Daniel 3:1; Éxodo 25:10 · estilo clawd-papel · Las medidas en la Biblia (41,5 s, 12 planos; sin renderizar) | no publicado: falta el render en el PC del dueño |
 | 2026-12-21 | josias-ocho-anos | Biblia: datos · 2 Reyes 22:1–13; 23:1–3; 11:2–4, 21; 21:1–2 · estilo clawd-papel · Josías reinó a los 8 años (37,4 s, 12 planos; sin renderizar) | no publicado: falta el render en el PC del dueño |
 | 2026-12-21 | nacimiento-de-jesus | Biblia: historias · Vida de Jesús · Lucas 2:1–20 · estilo clawd-papel · El nacimiento de Jesús (40,4 s, 12 planos; sin renderizar) | no publicado: falta el render en el PC del dueño |
+| 2026-12-21 | medidas-en-la-biblia | Biblia: datos | Génesis 6:15; 1 Reyes 6:2; Deuteronomio 3:11; Daniel 3:1; Éxodo 25:10 | clawd-papel | render en laptop | facebook, tiktok, youtube | programado 21 dic 2026 18:00 Bogotá |
+| 2026-12-21 | josias-ocho-anos | Biblia: datos | 2 Reyes 22–23 | clawd-papel | render en laptop | facebook, tiktok, youtube | programado 22 dic 2026 10:00 Bogotá |
+| 2026-12-21 | gedeon-300 | Biblia: historias | Jueces 7 | clawd-papel | render en laptop | facebook, tiktok, youtube | programado 23 dic 2026 10:00 Bogotá |
+| 2026-12-21 | nacimiento-de-jesus | Biblia: historias | Lucas 2:1–20 | clawd-papel | render en laptop | facebook, tiktok, youtube | programado 24 dic 2026 18:00 Bogotá |
