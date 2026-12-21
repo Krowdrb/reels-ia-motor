@@ -8,7 +8,7 @@ Alternar historias y datos, todos en estilo clawd-3d (obligatorio desde 2026-12-
 - (preparado, falta render) Josías reinó a los 8 años… ¿y los demás? (2 Reyes 22:1) · 22 dic
 - (ya hecho: gedeon-300) Gedeón venció con solo 300 (Jueces 7) · 23 dic
 - (preparado, falta render) El nacimiento de Jesús (Lucas 2) · 24 dic
-- (preparado en 3D, falta render) Noé: un año y diez días en el arca (Génesis 7–8) · dato · para el 25 dic
+- (programado 25 dic 2026) Noé: un año y diez días en el arca (Génesis 7–8) · dato · para el 25 dic
 - (en 3D, reemplaza la versión en papel del 24 dic solo si se renderiza a tiempo) El nacimiento de Jesús (Lucas 2:1–20)
 - 40 años comiendo maná (Éxodo 16:35) · dato
 - Sara fue madre a los 90 (Génesis 17:17; 21:1–7) · dato (distinta de abraham-tres-visitantes)
