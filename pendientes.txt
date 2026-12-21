@@ -1,0 +1,7 @@
+# Reels listos para renderizar en la laptop (3-renderizar-lote.bat), en orden.
+# Una carpeta de guiones/ por línea. La tarea en la nube agrega aquí cada película nueva
+# y programa en Metricool las que ya aparezcan en reels-ia-videos.
+medidas-en-la-biblia
+josias-ocho-anos
+gedeon-300
+nacimiento-de-jesus
