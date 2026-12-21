@@ -3,10 +3,10 @@
 **Nicho vigente:** historias y datos de la Biblia, animados y contados con respeto y fidelidad al texto.
 **Público:** creyentes y curiosos de Latinoamérica (católicos y evangélicos), de 18 a 55 años.
 **Desde:** 2026-11-02, por **decisión del dueño** («cambia el nicho a datos o historias de la Biblia, ya no consejos de IA»). Esta decisión manda sobre la regla de 1,5x. La IA queda **retirada**: no se hacen más videos de IA salvo que el dueño lo pida.
-**Subnichos dentro del vigente:** (a) historias bíblicas narradas y (b) datos y curiosidades bíblicas, **ambos en estilo `clawd-papel`** (ver «Estilo obligatorio»). Se alternan y se comparan con métricas.
+**Subnichos dentro del vigente:** (a) historias bíblicas narradas y (b) datos y curiosidades bíblicas, **ambos en estilo `clawd-3d`** (ver «Estilo obligatorio»). Se alternan y se comparan con métricas.
 
-## Estilo obligatorio (decisión del dueño, 2026-11-08): `clawd-papel`
-**Todos los videos, historias Y datos, se hacen en estilo `clawd-papel`:** Clawd narra en primera persona desde dentro de la escena, en papel recortado iluminado con lemo-opuscar (plantilla de la skill); el título va solo al inicio; en pantalla, solo animación + subtítulos de la narración, con las palabras clave en dorado; voz Kokoro `ef_dora` `es-419`, limpia, sin efectos. **Prohibidos:** motion graphics, textos o títulos en pantalla fuera del inicial, tarjetas, contadores, iconos, globos, CTA gráfico, y los estilos `cinematico`, motion, personajes2d y 3d. Las cifras van en la voz, en los subtítulos y en la descripción. Solo el dueño puede cambiar esto. (Esto reemplaza la decisión del 2026-11-04, que pedía `cinematico`; tentaciones-de-jesus y gigantes-de-la-biblia son los últimos `cinematico`.)
+## Estilo obligatorio (decisión del dueño, 2026-12-21): `clawd-3d`
+**Todos los videos, historias Y datos, todos los días, se hacen en 3D (estilo `clawd-3d`):** Clawd dentro de una escena 3D de cine hecha con three.js sobre lemo-opuscar. Se parte siempre de `plantilla-3d/` y se sigue `plantilla-3d/GUIA-3D.md`; el modelo aprobado es `guiones/noe-un-ano-en-el-arca`. El título va solo al inicio; en pantalla, solo la escena y los subtítulos con palabras clave en dorado. Voz: Camila (es-PE-CamilaNeural), que pone la laptop con `laptop/voz.py`; `ef_dora` queda solo como respaldo. **Prohibidos:** motion graphics, tarjetas, contadores, iconos, globos, CTA gráfico, caras realistas y los estilos `cinematico`, motion y personajes2d. `clawd-papel` queda retirado: se publican los 4 ya programados (21–24 dic) y no se hacen más. Solo el dueño puede cambiar esto. (Reemplaza la decisión del 2026-11-08.)
 
 Este archivo lo mantiene el analista de métricas. Dentro de la Biblia, se cambia de subnicho o se abre un candidato (p. ej. «personajes de la Biblia», «versículos para tu día», «profecías explicadas») solo con evidencia:
 - el nicho candidato tiene al menos 3 videos propios con más de 72 h publicados, y
@@ -38,7 +38,7 @@ Actualizado 2026-12-21 13:23 UTC (08:23 Bogotá, metricas/2026-12-21.md), últim
 - **IA (todo): retirada el 2026-11-02 por decisión del dueño.**
 
 ## Estilo por subnicho
-Por decisión del dueño (2026-11-08), **todos los subnichos van en `clawd-papel`** con voz `ef_dora` sin efectos; los demás estilos solo son dato. Shorts bíblicos con >72 h, con YouTube del 10 dic (vidIQ; reutilizado el 21 dic).
+Por decisión del dueño (2026-12-21), **todos los subnichos van en `clawd-3d`** con la voz de Camila sin efectos; los demás estilos solo son dato. Shorts bíblicos con >72 h, con YouTube del 10 dic (vidIQ; reutilizado el 21 dic).
 
 | Estilo | Videos (>72 h) | Total (mediana) | TikTok + FB | YouTube | Retención FB | Engagement | Nota |
 |---|---|---|---|---|---|---|---|
@@ -54,6 +54,7 @@ Por decisión del dueño (2026-11-08), **todos los subnichos van en `clawd-papel
 - 2026-11-02 (tarde): **cambio de nicho por decisión del dueño** a «historias y datos de la Biblia»; IA retirada. Apoyo: fe con el mejor engagement (5,3 % frente a ~2,5 %) y Resurrección 1.398 a 32 h.
 - 2026-11-03/06: se abren como candidatos «Vida de Jesús» (Resurrección 3,65× el AT) y «Biblia: datos» (dinero 1.002 a 24 h = 1,86×).
 - 2026-11-08: estilo obligatorio `clawd-papel` por decisión del dueño (reemplaza a `cinematico`).
+- 2026-12-21: estilo obligatorio `clawd-3d` y voz de Camila por decisión del dueño (reemplaza a `clawd-papel`).
 - 2026-11-10: **«Vida de Jesús» cumple la regla** dentro de historias (3 videos, 1,94×, retención 9,8 % ≥ 9,6 %); con tentaciones a 72 h baja a 1,52× (13 nov), sigue cumpliendo al límite.
 - 2026-11-14: **«Biblia: datos» cumple la regla y pasa a subnicho prioritario** (3 videos, 1.154 = 2,11×, retención 11,1 % ≥ 9,9 %). Se abre «Mujeres de la Biblia» como candidato en prueba.
 - 2026-11-16/17: se precisa el tipo en datos: «personaje famoso + máximo 3 cifras» (biblia-en-5-datos, curiosidades generales, 1,0 % de engagement). Primeros `clawd-papel` del sistema publicados el 15 nov, fuera del flujo y con el slug como título de YouTube.

@@ -54,3 +54,5 @@
 | 2026-12-21 | gedeon-300 | Biblia: historias | Jueces 7 | clawd-papel | render en laptop | facebook, tiktok, youtube | programado 23 dic 2026 10:00 Bogotá |
 | 2026-12-21 | nacimiento-de-jesus | Biblia: historias | Lucas 2:1–20 | clawd-papel | render en laptop | facebook, tiktok, youtube | programado 24 dic 2026 18:00 Bogotá |
 | 2026-12-21 | josias-ocho-anos | versión mejorada: voz Camila, gancho con pregunta, arranque sin negro, portada nueva | mismo post, 22 dic 2026 10:00 Bogotá |
+| 2026-12-21 | gedeon-300 | versión mejorada: voz Camila, gancho con pregunta, arranque sin negro, portada nueva | mismo post, 23 dic 2026 10:00 Bogotá |
+| 2026-12-21 | nacimiento-de-jesus | versión mejorada: voz Camila, gancho con pregunta, arranque sin negro, portada nueva | mismo post, 24 dic 2026 18:00 Bogotá |

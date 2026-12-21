@@ -1,6 +1,6 @@
 # Lote 21 dic 2026 – 12 ene 2027 (un reel por día)
 
-Estado al 2026-12-21 14:25 Bogotá: 4 de 23 días programados (21–24 dic). Render en la laptop con 3-renderizar-lote.bat (D:/reels); la nube prepara y programa.
+Estado al 2026-12-21 17:15 Bogotá: 4 de 23 días programados (21–24 dic); Josías, Gedeón y el nacimiento, ya con Camila. Desde el 25 dic, todo en 3D. Render en la laptop con 3-renderizar-lote.bat (D:/reels); la nube prepara y programa.
 
 | Día | Slug | Hora (mejor TikTok) | Estado |
 |---|---|---|---|
@@ -8,7 +8,8 @@ Estado al 2026-12-21 14:25 Bogotá: 4 de 23 días programados (21–24 dic). Ren
 | 22 dic | josias-ocho-anos | 10:00 | programado en Metricool |
 | 23 dic | gedeon-300 | 10:00 | programado en Metricool |
 | 24 dic | nacimiento-de-jesus | 18:00 | programado en Metricool |
-| 25 dic en adelante | 40 años de maná; Sara a los 90; luego temas.md | — | por hacer (propuesta en investigacion/2026-12-21.md) |
+| 25 dic | noe-un-ano-en-el-arca (3D) | por programar | en pendientes.txt, falta render |
+| 26 dic en adelante (3D) | 40 años de maná; Sara a los 90; luego temas.md | — | por hacer (propuesta en investigacion/2026-12-21.md) |
 
 Si un día pasa sin video, su película pasa al siguiente día libre; nacimiento-de-jesus se queda en el 24.
 

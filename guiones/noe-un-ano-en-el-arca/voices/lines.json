@@ -1,0 +1,54 @@
+[
+ {
+  "id": "l1",
+  "text": "Llovió cuarenta días. ¿Pero sabes cuánto tiempo estuvo Noé dentro del arca?",
+  "voice": "ef_dora",
+  "speed": 0.95,
+  "lang": "es-419",
+  "rate": "-12%"
+ },
+ {
+  "id": "l2",
+  "text": "Las aguas cubrieron la tierra ciento cincuenta días.",
+  "voice": "ef_dora",
+  "speed": 0.95,
+  "lang": "es-419"
+ },
+ {
+  "id": "l3",
+  "text": "Noé esperó, y soltó una paloma.",
+  "voice": "ef_dora",
+  "speed": 0.95,
+  "lang": "es-419"
+ },
+ {
+  "id": "l4",
+  "text": "Y volvió con una hoja de olivo.",
+  "voice": "ef_dora",
+  "speed": 0.95,
+  "lang": "es-419"
+ },
+ {
+  "id": "l5",
+  "text": "Pero no salió, hasta que Dios le dijo: sal.",
+  "voice": "ef_dora",
+  "speed": 0.95,
+  "lang": "es-419",
+  "rate": "-24%"
+ },
+ {
+  "id": "l6",
+  "text": "Un año y diez días.",
+  "voice": "ef_dora",
+  "speed": 0.95,
+  "lang": "es-419",
+  "rate": "-26%"
+ },
+ {
+  "id": "l7",
+  "text": "¿Cuánto llevas esperando tú?",
+  "voice": "ef_dora",
+  "speed": 0.95,
+  "lang": "es-419"
+ }
+]

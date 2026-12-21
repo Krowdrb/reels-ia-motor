@@ -1,0 +1,48 @@
+// ESCENARIO: el arca de Noé (casco, casa, ventana con Noé, farol, puerta-puente)
+import {T,W,H,V3,S,cam,cl,sm,mix,rnd,seed,hgt,U,sea,wood,stone,M,nb,fb,terrain,mixc,TIERRA,clawd,setC,cLight,fig,sheep,walk,palm,torch,house,dove,wings,hemi,key,fill,boltG,mBolt,mkBolt,TL,nz,lk,io,wing,bez,fly,light,mood,title,finish} from './kit3d.js';
+const hullT=wood(16,2048,1024,[142,88,50]),houseT=wood(8,1024,512,[158,104,62]),roofT=wood(12,1024,512,[104,66,42],true),deckT=wood(10,1024,512,[150,110,74]);
+const mHull=M(hullT,5),mHouse=M(houseT,4),mRoof=M(roofT,5),mDeck=M(deckT),mBeam=M({color:'#5d3820'}),mDark=M({color:'#2c1a10'});
+export const ark=new T.Group();S.add(ark);const add=(m,sh=true)=>{m.castShadow=m.receiveShadow=sh;ark.add(m);return m};
+const Lh=10,Bh=2.1,hw=u=>Bh*Math.pow(Math.max(1-Math.pow(Math.abs(u),4),0),.5),top=u=>2.5+1.25*Math.pow(Math.abs(u),3.2),hp=(u,v,s)=>{const y=mix(-1.9,top(u),v);return new V3(Lh*u*(.88+.12*v),y,s*hw(u)*(.42+.58*Math.pow(v,.55)))};
+{const nu=90,nv=20;for(const s of[1,-1]){const p=[],uv=[],ix=[];for(let j=0;j<=nv;j++)for(let i=0;i<=nu;i++){const u=Math.sin((i/nu-.5)*Math.PI),v=j/nv,q=hp(u,v,s);p.push(q.x,q.y,q.z);uv.push(i/nu*2.4,v)}
+ for(let j=0;j<nv;j++)for(let i=0;i<nu;i++){const a=j*(nu+1)+i,b=a+1,c=a+nu+1,d=c+1;s>0?ix.push(a,b,c,b,d,c):ix.push(a,c,b,b,c,d)}
+ const g=new T.BufferGeometry();g.setAttribute('position',new T.Float32BufferAttribute(p,3));g.setAttribute('uv',new T.Float32BufferAttribute(uv,2));g.setIndex(ix);g.computeVertexNormals();add(new T.Mesh(g,mHull));}
+ const p=[],uv=[],ix=[];for(let i=0;i<=60;i++){const u=Math.sin((i/60-.5)*Math.PI);for(const s of[1,-1]){const q=hp(u,.93,s);p.push(q.x,q.y,q.z);uv.push(q.x*.12,q.z*.25)}if(i<60){const a=i*2;ix.push(a,a+2,a+1,a+1,a+2,a+3)}}
+ const g=new T.BufferGeometry();g.setAttribute('position',new T.Float32BufferAttribute(p,3));g.setAttribute('uv',new T.Float32BufferAttribute(uv,2));g.setIndex(ix);g.computeVertexNormals();add(new T.Mesh(g,mDeck));}
+for(const s of[1,-1]){for(const[v,r]of[[1,.13],[.74,.085],[.48,.085]]){const pts=[];for(let i=0;i<=50;i++){const q=hp(Math.sin((i/50-.5)*Math.PI)*.999,v,s);q.z+=s*.04;pts.push(q)}add(new T.Mesh(new T.TubeGeometry(new T.CatmullRomCurve3(pts),120,r,6),mBeam));}
+ for(let k=-7;k<=7;k++){const u=k/8.2,pts=[];for(let i=0;i<=10;i++){const q=hp(u,.05+i/10*.95,s);q.z+=s*.05;pts.push(q)}add(new T.Mesh(new T.TubeGeometry(new T.CatmullRomCurve3(pts),14,.075,5),mBeam));}}
+for(const s of[1,-1]){const pts=[];for(let i=0;i<=10;i++){const q=hp(s,i/10*1.12,1);q.z=0;pts.push(q)}add(new T.Mesh(new T.TubeGeometry(new T.CatmullRomCurve3(pts),16,.2,7),mBeam));}
+// casa y techo
+export const HL=6.3,HW=1.42,y0=2.2,y1=4.35;
+function box(w,h,d,m,x,y,z,rep){const g=new T.BoxGeometry(w,h,d);if(rep){const u=g.attributes.uv;for(let i=0;i<u.count;i++)u.setXY(i,u.getX(i)*rep[0],u.getY(i)*rep[1])}const o=new T.Mesh(g,m);o.position.set(x,y,z);return add(o)}
+export const WX=2.2,WY=3.42,ww=.62,wh2=.56; // ventana grande
+export const zf=HW;box(HL+WX-ww,y1-y0,.12,mHouse,(-HL+WX-ww)/2,(y0+y1)/2,zf,[2.6,1]);box(HL-WX-ww,y1-y0,.12,mHouse,(HL+WX+ww)/2,(y0+y1)/2,zf,[1.1,1]);
+box(2*ww,WY-wh2-y0,.12,mHouse,WX,(y0+WY-wh2)/2,zf,[.4,.35]);box(2*ww,y1-WY-wh2,.12,mHouse,WX,(y1+WY+wh2)/2,zf,[.4,.25]);
+box(HL*2,y1-y0,.12,mHouse,0,(y0+y1)/2,-zf,[4,1]);for(const s of[1,-1])box(.12,y1-y0,HW*2,mHouse,s*HL,(y0+y1)/2,0,[1,1]);
+for(const[w,h,x,y]of[[2*ww+.36,.16,WX,WY+wh2+.06],[2*ww+.5,.18,WX,WY-wh2-.07],[.15,2*wh2+.1,WX-ww-.06,WY],[.15,2*wh2+.1,WX+ww+.06,WY]])box(w,h,.3,mBeam,x,y,zf+.06);
+for(let x=-6.1;x<=6.2;x+=1.36)if(Math.abs(x-WX)>.95)box(.13,y1-y0,.13,mBeam,x,(y0+y1)/2,zf+.1);
+export const mGl=new T.MeshBasicMaterial({color:new T.Color(2.4,1.05,.32)});const small=[];for(const x of[-5.4,-4.06,-2.7,-1.34,0,4.75])small.push([x,3.6]);
+for(const[x,y]of small){const o=new T.Mesh(new T.PlaneGeometry(.42,.40),mGl);o.position.set(x,y,zf+.075);ark.add(o);box(.54,.08,.14,mBeam,x,y+.24,zf+.08);box(.54,.08,.14,mBeam,x,y-.24,zf+.08);box(.05,.44,.1,mBeam,x,y,zf+.08)}
+{const rise=1.25,ov=.55,sl=Math.hypot(HW+ov,rise),an=Math.atan2(rise,HW+ov);for(const s of[1,-1]){const g=new T.BoxGeometry(HL*2+1.3,.13,sl);const u=g.attributes.uv;for(let i=0;i<u.count;i++)u.setXY(i,u.getX(i)*3.6,u.getY(i));const o=new T.Mesh(g,mRoof);o.position.set(0,y1+rise/2-.12,s*(HW+ov)/2);o.rotation.x=s*an;add(o)}
+ box(HL*2+1.4,.2,.26,mBeam,0,y1+rise-.05,0);const sh=new T.Shape();sh.moveTo(-HW,0);sh.lineTo(HW,0);sh.lineTo(0,rise*HW/(HW+ov)+.1);sh.closePath();for(const s of[1,-1]){const o=new T.Mesh(new T.ShapeGeometry(sh),mHouse);o.rotation.y=Math.PI/2;o.position.set(s*(HL+.02),y1,0);add(o)}}
+// interior, Noé en silueta y farol
+{const c=document.createElement('canvas');c.width=c.height=256;const x=c.getContext('2d'),g=x.createRadialGradient(178,70,6,150,110,190);g.addColorStop(0,'#ffe9b0');g.addColorStop(.25,'#f0a040');g.addColorStop(.65,'#8a3e10');g.addColorStop(1,'#2c1004');x.fillStyle=g;x.fillRect(0,0,256,256);for(let i=0;i<9;i++){x.fillStyle='rgba(30,10,2,.35)';x.fillRect(0,i*30,256,3)}
+ const tx=new T.CanvasTexture(c);tx.colorSpace=T.SRGBColorSpace;const o=new T.Mesh(new T.PlaneGeometry(2.4,2),new T.MeshBasicMaterial({map:tx}));o.material.color.setScalar(1.35);o.position.set(WX,WY,zf-.95);ark.add(o);}
+export const noe=new T.Group();ark.add(noe);{const c=document.createElement('canvas');c.width=640;c.height=720;const x=c.getContext('2d');
+ const P=new Path2D('M40 720 C44 560 60 470 128 410 C150 388 160 372 158 340 C140 300 134 240 150 190 C168 128 226 92 286 100 C340 106 378 142 388 190 C392 206 396 216 400 226 C404 240 418 256 424 268 C428 278 414 284 410 288 C412 298 410 304 406 310 C410 318 408 326 402 330 C404 352 410 380 402 412 C396 440 384 462 366 478 C372 500 380 520 392 540 C420 520 446 494 462 462 C468 440 478 412 492 392 C500 382 512 388 510 402 C506 424 500 444 498 462 C510 470 514 486 508 502 C494 548 462 590 424 620 C404 640 396 680 398 720 Z');
+ const g=x.createLinearGradient(80,0,470,0);g.addColorStop(0,'#0b0503');g.addColorStop(.55,'#1d0d05');g.addColorStop(1,'#4a230c');x.fillStyle=g;x.fill(P);x.save();x.clip(P);
+ x.strokeStyle='rgba(255,176,84,.95)';x.lineWidth=13;x.shadowColor='#ff9a3c';x.shadowBlur=22;x.stroke(new Path2D('M286 100 C340 106 378 142 388 190 C392 206 396 216 400 226 C404 240 418 256 424 268 C428 278 414 284 410 288 C412 298 410 304 406 310 C410 318 408 326 402 330 C404 352 410 380 402 412 C396 440 384 462 366 478'));x.lineWidth=9;x.stroke(new Path2D('M392 540 C420 520 446 494 462 462 C468 440 478 412 492 392 C500 382 512 388 510 402 C506 424 500 444 498 462 C510 470 514 486 508 502'));
+ x.shadowBlur=0;x.restore();
+ const BB=new Path2D('M352 300 C372 306 392 312 410 308 C414 330 428 372 424 420 C420 470 402 520 380 556 C362 530 340 490 330 440 C322 396 330 340 352 300 Z');const bg=x.createLinearGradient(320,0,430,0);bg.addColorStop(0,'#1c0e07');bg.addColorStop(.6,'#4b3322');bg.addColorStop(1,'#c98f52');x.fillStyle=bg;x.fill(BB);x.save();x.clip(BB);
+ for(let i=0;i<46;i++){const f=i/45,sx=350+f*62,ex=352+f*54;x.strokeStyle=i%2?'rgba(20,9,4,.5)':`rgba(255,196,124,${.08+f*.34})`;x.lineWidth=1.6;x.beginPath();x.moveTo(sx,300);x.bezierCurveTo(sx-14+f*22,370+rnd()*20,sx+8+rnd()*12,440,mix(ex,381,.55),556);x.stroke()}
+ x.strokeStyle='rgba(255,182,92,.9)';x.lineWidth=7;x.shadowColor='#ff9a3c';x.shadowBlur=16;x.stroke(new Path2D('M410 308 C414 330 428 372 424 420 C420 470 402 520 380 556'));x.restore();
+ x.save();x.clip(P);x.strokeStyle='rgba(120,58,22,.35)';x.lineWidth=6;for(const d of['M200 440 C190 520 180 620 190 720','M270 500 C262 560 262 640 270 720','M366 190 C330 176 306 200 300 256 C298 300 306 340 326 380'])x.stroke(new Path2D(d));x.restore();
+ const tx=new T.CanvasTexture(c);tx.colorSpace=T.SRGBColorSpace;const o=new T.Mesh(new T.PlaneGeometry(1.02,1.1475),new T.MeshBasicMaterial({map:tx,transparent:true,alphaTest:.02}));noe.add(o);noe.position.set(WX-.20,WY-.06,zf-.34);}
+export const farol=new T.Group();ark.add(farol);{const f=new T.Mesh(new T.SphereGeometry(.05,10,8),new T.MeshBasicMaterial({color:new T.Color(16,8,2.4)}));f.scale.y=1.5;const a=new T.Mesh(new T.CylinderGeometry(.09,.09,.02,10),mDark),b=a.clone();a.position.y=.12;b.position.y=-.1;farol.add(f,a,b);for(let i=0;i<4;i++){const s=new T.Mesh(new T.CylinderGeometry(.008,.008,.22,5),mDark);s.position.set(.075*Math.cos(i*1.57),.01,.075*Math.sin(i*1.57));farol.add(s)}const c=new T.Mesh(new T.CylinderGeometry(.008,.008,.3,5),mDark);c.position.y=.27;farol.add(c);farol.position.set(WX+.34,WY+.18,zf-.18);}
+export const lamp=new T.PointLight('#ff9a3c',9,16,1.7);lamp.position.set(WX+.30,WY+.12,zf+.22);ark.add(lamp);export const lampIn=new T.PointLight('#ffb060',2.2,4,1.6);lampIn.position.set(WX+.3,WY+.1,zf-.12);ark.add(lampIn);
+export const lampOut=new T.PointLight('#ff8a30',5,9,1.8);lampOut.position.set(-3.2,3.3,zf+1.1);ark.add(lampOut);
+export const DX=4.6;const door=new T.Group();ark.add(door);door.position.set(DX,.98,1.83);door.rotation.x=.17;
+export const pd=new T.Mesh(new T.BoxGeometry(1.75,1.95,.1),mHouse),hole=new T.Mesh(new T.PlaneGeometry(1.6,1.8),new T.MeshBasicMaterial({color:new T.Color(1.5,.62,.17)}));hole.position.z=.07;pd.position.z=.05;door.add(pd,hole);
+for(const[w,h,x,y]of[[2.05,.17,0,1.03],[2.05,.17,0,-1.03],[.17,2.1,-.95,0],[.17,2.1,.95,0]]){const o=new T.Mesh(new T.BoxGeometry(w,h,.26),mBeam);o.position.set(x,y,.1);o.castShadow=true;door.add(o)}
+export const ramp=new T.Mesh(new T.BoxGeometry(1.6,.12,4.4),mDeck);ramp.position.set(DX,-.78,3.85);ramp.rotation.x=.36;ramp.castShadow=ramp.receiveShadow=true;ark.add(ramp);
+export const doorL=new T.PointLight('#ff9a48',7,10,1.7);doorL.position.set(DX,1.2,3);ark.add(doorL);

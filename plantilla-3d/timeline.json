@@ -1,0 +1,138 @@
+{
+ "DUR": 21.36,
+ "L": {
+  "l1": {
+   "at": 0.15,
+   "dur": 4.203
+  },
+  "l2": {
+   "at": 4.703,
+   "dur": 3.115
+  },
+  "l3": {
+   "at": 8.268,
+   "dur": 1.985
+  },
+  "l4": {
+   "at": 10.753,
+   "dur": 1.889
+  },
+  "l5": {
+   "at": 13.092,
+   "dur": 2.637
+  },
+  "l6": {
+   "at": 16.379,
+   "dur": 1.643
+  },
+  "l7": {
+   "at": 18.622,
+   "dur": 1.834
+  }
+ },
+ "subs": [
+  {
+   "a": 0.12,
+   "b": 1.381,
+   "lines": [
+    "Llovió *cuarenta días*."
+   ]
+  },
+  {
+   "a": 1.381,
+   "b": 2.726,
+   "lines": [
+    "¿Pero sabes",
+    "*cuánto tiempo*"
+   ]
+  },
+  {
+   "a": 2.726,
+   "b": 4.633,
+   "lines": [
+    "estuvo *Noé*",
+    "dentro del arca?"
+   ]
+  },
+  {
+   "a": 4.673,
+   "b": 6.293,
+   "lines": [
+    "Las aguas cubrieron",
+    "la tierra"
+   ]
+  },
+  {
+   "a": 6.293,
+   "b": 8.178,
+   "lines": [
+    "*ciento cincuenta días*."
+   ]
+  },
+  {
+   "a": 8.238,
+   "b": 8.953,
+   "lines": [
+    "Noé *esperó*…"
+   ]
+  },
+  {
+   "a": 8.953,
+   "b": 10.653,
+   "lines": [
+    "y soltó *una paloma*."
+   ]
+  },
+  {
+   "a": 10.723,
+   "b": 11.479,
+   "lines": [
+    "Y volvió con"
+   ]
+  },
+  {
+   "a": 11.479,
+   "b": 13.002,
+   "lines": [
+    "una *hoja de olivo*."
+   ]
+  },
+  {
+   "a": 13.062,
+   "b": 14.011,
+   "lines": [
+    "Pero *no salió*…"
+   ]
+  },
+  {
+   "a": 14.011,
+   "b": 16.249,
+   "lines": [
+    "hasta que *Dios*",
+    "le dijo: *sal*."
+   ]
+  },
+  {
+   "a": 16.349,
+   "b": 18.502,
+   "lines": [
+    "*Un año*",
+    "*y diez días*."
+   ]
+  },
+  {
+   "a": 18.592,
+   "b": 19.289,
+   "lines": [
+    "¿Cuánto llevas"
+   ]
+  },
+  {
+   "a": 19.289,
+   "b": 21.176,
+   "lines": [
+    "*esperando tú*?"
+   ]
+  }
+ ]
+}
