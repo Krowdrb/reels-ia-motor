@@ -1,0 +1,69 @@
+[
+ {
+  "id": "l1",
+  "text": "La primera cuna de Jesús fue un comedero de animales. ¿Sabes por qué?",
+  "voice": "ef_dora",
+  "speed": 0.95,
+  "lang": "es-419",
+  "rate": "-12%"
+ },
+ {
+  "id": "l2",
+  "text": "María y José llegan a Belén por un censo.",
+  "voice": "ef_dora",
+  "speed": 0.95,
+  "lang": "es-419"
+ },
+ {
+  "id": "l3",
+  "text": "Pero en el mesón no hay lugar para ellos.",
+  "voice": "ef_dora",
+  "speed": 0.95,
+  "lang": "es-419",
+  "rate": "-26%"
+ },
+ {
+  "id": "l4",
+  "text": "Esa noche nace Jesús. María lo envuelve en pañales y lo acuesta en el pesebre.",
+  "voice": "ef_dora",
+  "speed": 0.95,
+  "lang": "es-419"
+ },
+ {
+  "id": "l5",
+  "text": "Cerca, la gloria del Señor rodea de luz a unos pastores.",
+  "voice": "ef_dora",
+  "speed": 0.95,
+  "lang": "es-419"
+ },
+ {
+  "id": "l6",
+  "text": "No teman: hoy les ha nacido un Salvador.",
+  "voice": "ef_dora",
+  "speed": 0.95,
+  "lang": "es-419",
+  "rate": "-26%"
+ },
+ {
+  "id": "l7",
+  "text": "Corren, y lo encuentran.",
+  "voice": "ef_dora",
+  "speed": 0.95,
+  "lang": "es-419"
+ },
+ {
+  "id": "l8",
+  "text": "En el mesón no hubo lugar. ¿Y en tu casa?",
+  "voice": "ef_dora",
+  "speed": 0.95,
+  "lang": "es-419",
+  "rate": "-26%"
+ },
+ {
+  "id": "l9",
+  "text": "Si esta noche le abres la puerta, escribe amén.",
+  "voice": "ef_dora",
+  "speed": 0.95,
+  "lang": "es-419"
+ }
+]

@@ -1,0 +1,195 @@
+{
+ "DUR": 31.14,
+ "L": {
+  "l1": {
+   "at": 0.15,
+   "dur": 3.96
+  },
+  "l2": {
+   "at": 4.51,
+   "dur": 2.659
+  },
+  "l3": {
+   "at": 7.569,
+   "dur": 2.266
+  },
+  "l4": {
+   "at": 10.585,
+   "dur": 4.536
+  },
+  "l5": {
+   "at": 15.671,
+   "dur": 3.491
+  },
+  "l6": {
+   "at": 19.612,
+   "dur": 2.287
+  },
+  "l7": {
+   "at": 22.549,
+   "dur": 1.429
+  },
+  "l8": {
+   "at": 24.528,
+   "dur": 2.339
+  },
+  "l9": {
+   "at": 27.417,
+   "dur": 2.873
+  }
+ },
+ "subs": [
+  {
+   "a": 0.12,
+   "b": 1.546,
+   "lines": [
+    "La *primera cuna*",
+    "de Jesús"
+   ]
+  },
+  {
+   "a": 1.546,
+   "b": 3.05,
+   "lines": [
+    "fue un *comedero*",
+    "de animales."
+   ]
+  },
+  {
+   "a": 3.05,
+   "b": 4.43,
+   "lines": [
+    "¿Sabes *por qué*?"
+   ]
+  },
+  {
+   "a": 4.48,
+   "b": 5.437,
+   "lines": [
+    "*María y José*"
+   ]
+  },
+  {
+   "a": 5.437,
+   "b": 7.489,
+   "lines": [
+    "llegan a *Belén*",
+    "por un censo."
+   ]
+  },
+  {
+   "a": 7.539,
+   "b": 8.491,
+   "lines": [
+    "Pero en el mesón"
+   ]
+  },
+  {
+   "a": 8.491,
+   "b": 10.435,
+   "lines": [
+    "*no hay lugar*",
+    "para ellos."
+   ]
+  },
+  {
+   "a": 10.555,
+   "b": 11.961,
+   "lines": [
+    "Esa noche",
+    "*nace Jesús*."
+   ]
+  },
+  {
+   "a": 11.961,
+   "b": 13.458,
+   "lines": [
+    "María lo envuelve",
+    "en pañales"
+   ]
+  },
+  {
+   "a": 13.458,
+   "b": 15.561,
+   "lines": [
+    "y lo acuesta",
+    "en *el pesebre*."
+   ]
+  },
+  {
+   "a": 15.641,
+   "b": 17.247,
+   "lines": [
+    "Cerca, *la gloria",
+    "del Señor*"
+   ]
+  },
+  {
+   "a": 17.247,
+   "b": 19.522,
+   "lines": [
+    "rodea de luz",
+    "a unos *pastores*."
+   ]
+  },
+  {
+   "a": 19.582,
+   "b": 20.199,
+   "lines": [
+    "*No teman*:"
+   ]
+  },
+  {
+   "a": 20.199,
+   "b": 22.419,
+   "lines": [
+    "hoy les ha nacido",
+    "*un Salvador*."
+   ]
+  },
+  {
+   "a": 22.519,
+   "b": 23.033,
+   "lines": [
+    "*Corren*…"
+   ]
+  },
+  {
+   "a": 23.033,
+   "b": 24.418,
+   "lines": [
+    "y *lo encuentran*."
+   ]
+  },
+  {
+   "a": 24.498,
+   "b": 25.901,
+   "lines": [
+    "En el mesón",
+    "*no hubo lugar*."
+   ]
+  },
+  {
+   "a": 25.901,
+   "b": 27.307,
+   "lines": [
+    "¿Y en *tu casa*?"
+   ]
+  },
+  {
+   "a": 27.387,
+   "b": 29.168,
+   "lines": [
+    "Si esta noche",
+    "le *abres la puerta*,"
+   ]
+  },
+  {
+   "a": 29.168,
+   "b": 30.97,
+   "lines": [
+    "escribe *amén*."
+   ]
+  }
+ ]
+}
