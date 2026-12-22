@@ -1,0 +1,68 @@
+[
+ {
+  "id": "l1",
+  "text": "Israel comió maná cuarenta años. ¿Sabes qué pasaba si lo guardabas?",
+  "voice": "ef_dora",
+  "speed": 0.95,
+  "lang": "es-419",
+  "rate": "-12%"
+ },
+ {
+  "id": "l2",
+  "text": "En el desierto no había pan, y el pueblo tenía hambre.",
+  "voice": "ef_dora",
+  "speed": 0.95,
+  "lang": "es-419"
+ },
+ {
+  "id": "l3",
+  "text": "Una mañana, cuando se levantó el rocío, el suelo quedó cubierto.",
+  "voice": "ef_dora",
+  "speed": 0.95,
+  "lang": "es-419"
+ },
+ {
+  "id": "l4",
+  "text": "Preguntaron: ¿qué es esto? Y lo llamaron maná.",
+  "voice": "ef_dora",
+  "speed": 0.95,
+  "lang": "es-419"
+ },
+ {
+  "id": "l5",
+  "text": "Cada uno recogía lo de un día, y a nadie le faltaba.",
+  "voice": "ef_dora",
+  "speed": 0.95,
+  "lang": "es-419"
+ },
+ {
+  "id": "l6",
+  "text": "Pero si lo guardaban, amanecía con gusanos.",
+  "voice": "ef_dora",
+  "speed": 0.95,
+  "lang": "es-419",
+  "rate": "-26%"
+ },
+ {
+  "id": "l7",
+  "text": "Solo el sexto día recogían el doble, para descansar el séptimo.",
+  "voice": "ef_dora",
+  "speed": 0.95,
+  "lang": "es-419"
+ },
+ {
+  "id": "l8",
+  "text": "Dios les enseñaba a confiar, un día a la vez.",
+  "voice": "ef_dora",
+  "speed": 0.95,
+  "lang": "es-419",
+  "rate": "-26%"
+ },
+ {
+  "id": "l9",
+  "text": "¿Qué te preocupa hoy de mañana?",
+  "voice": "ef_dora",
+  "speed": 0.95,
+  "lang": "es-419"
+ }
+]

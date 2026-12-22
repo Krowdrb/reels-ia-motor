@@ -1,0 +1,190 @@
+{
+ "DUR": 32.71,
+ "L": {
+  "l1": {
+   "at": 0.15,
+   "dur": 4.238
+  },
+  "l2": {
+   "at": 4.788,
+   "dur": 3.065
+  },
+  "l3": {
+   "at": 8.353,
+   "dur": 3.79
+  },
+  "l4": {
+   "at": 12.593,
+   "dur": 2.537
+  },
+  "l5": {
+   "at": 15.58,
+   "dur": 3.022
+  },
+  "l6": {
+   "at": 19.052,
+   "dur": 2.629
+  },
+  "l7": {
+   "at": 22.381,
+   "dur": 3.79
+  },
+  "l8": {
+   "at": 26.671,
+   "dur": 2.657
+  },
+  "l9": {
+   "at": 29.978,
+   "dur": 1.833
+  }
+ },
+ "subs": [
+  {
+   "a": 0.12,
+   "b": 1.349,
+   "lines": [
+    "Israel comió *maná*"
+   ]
+  },
+  {
+   "a": 1.349,
+   "b": 2.239,
+   "lines": [
+    "*cuarenta años*."
+   ]
+  },
+  {
+   "a": 2.239,
+   "b": 4.708,
+   "lines": [
+    "¿Sabes *qué pasaba*",
+    "si lo guardabas?"
+   ]
+  },
+  {
+   "a": 4.758,
+   "b": 6.352,
+   "lines": [
+    "En el *desierto*",
+    "no había pan,"
+   ]
+  },
+  {
+   "a": 6.352,
+   "b": 8.253,
+   "lines": [
+    "y el pueblo",
+    "tenía *hambre*."
+   ]
+  },
+  {
+   "a": 8.323,
+   "b": 10.521,
+   "lines": [
+    "Una mañana, cuando",
+    "se levantó *el rocío*,"
+   ]
+  },
+  {
+   "a": 10.521,
+   "b": 12.503,
+   "lines": [
+    "el suelo quedó",
+    "*cubierto*."
+   ]
+  },
+  {
+   "a": 12.563,
+   "b": 13.958,
+   "lines": [
+    "Preguntaron:",
+    "*¿qué es esto?*"
+   ]
+  },
+  {
+   "a": 13.958,
+   "b": 15.49,
+   "lines": [
+    "Y lo llamaron",
+    "*maná*."
+   ]
+  },
+  {
+   "a": 15.55,
+   "b": 17.242,
+   "lines": [
+    "Cada uno recogía",
+    "lo de *un día*,"
+   ]
+  },
+  {
+   "a": 17.242,
+   "b": 18.962,
+   "lines": [
+    "y *a nadie*",
+    "le faltaba."
+   ]
+  },
+  {
+   "a": 19.022,
+   "b": 20.284,
+   "lines": [
+    "Pero si *lo guardaban*,"
+   ]
+  },
+  {
+   "a": 20.284,
+   "b": 22.241,
+   "lines": [
+    "amanecía con",
+    "*gusanos*."
+   ]
+  },
+  {
+   "a": 22.351,
+   "b": 24.473,
+   "lines": [
+    "Solo el *sexto día*",
+    "recogían *el doble*,"
+   ]
+  },
+  {
+   "a": 24.473,
+   "b": 26.571,
+   "lines": [
+    "para descansar",
+    "*el séptimo*."
+   ]
+  },
+  {
+   "a": 26.641,
+   "b": 28.102,
+   "lines": [
+    "*Dios* les enseñaba",
+    "a *confiar*,"
+   ]
+  },
+  {
+   "a": 28.102,
+   "b": 29.848,
+   "lines": [
+    "*un día*",
+    "a la vez."
+   ]
+  },
+  {
+   "a": 29.948,
+   "b": 30.773,
+   "lines": [
+    "¿Qué te preocupa"
+   ]
+  },
+  {
+   "a": 30.773,
+   "b": 32.531,
+   "lines": [
+    "*hoy* de *mañana*?"
+   ]
+  }
+ ]
+}
