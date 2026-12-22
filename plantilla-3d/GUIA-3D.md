@@ -2,7 +2,7 @@
 Decisión del dueño: **todos los reels, todos los días, en 3D**, con Clawd dentro de la escena. Modelo aprobado: el arca de Noé (esta misma plantilla).
 
 ## Cómo hacer una película nueva
-1. Copia `plantilla-3d/` a `lemo-opuscar/films/SLUG/` (sin esta guía ni `ejemplo-aldea.js`).
+1. Copia `plantilla-3d/` a `lemo-opuscar/films/SLUG/` (sin esta guía, `ejemplo-aldea.js` ni `herramientas/`).
 2. Escribe `TREATMENT.md`, `voices/lines.json`, `SCRIPT` de `tools/timeline.py`, `src/shots.js`, `mix.py`, `cover/cover.js`, `descripcion.txt` y `CREDITS`. Borra las voces de Noé. `src/arca.js` solo se queda si sale el arca; si no, bórralo y crea el decorado de esta historia (p. ej. `src/set.js`).
 3. **No cambies `src/kit3d.js`** salvo para añadir una pieza que sirva a otras historias; en ese caso, actualiza también la de `plantilla-3d/`.
 4. Voz de respaldo con Kokoro (`ef_dora`, `es-419`, speed .95) y `python tools/timeline.py`. La laptop pone después la voz de Camila.
@@ -17,6 +17,10 @@ Decisión del dueño: **todos los reels, todos los días, en 3D**, con Clawd den
 - **Personajes:** `fig({h,c1,c2,staff,beard})`, `sheep(sc)`, `walk(g,t,x,z,y)`; `dove` + `fly(puntos,q,t)` + `wing(t,aleteo)` (ocúltala si no sale: `dove.visible=false`).
 - **Clawd:** `setC({p, ry, s, aL, aR, walk, st, blink, rz, rx})`. `ry=0` mira a +z; `aL/aR` levantan los brazos; `st` .55 y `walk: t*13` para caminar; `cLight` es una luz cálida para que destaque.
 - **Decorado:** `house(w,h,d,{door,light,doorX,color})`, `palm(s)`, `torch(I)` (llama a `.userData.tick(t)` en cada cuadro), `wood(...)`, `stone(...)`, `M({...})`, `mkBolt(pos,semilla)`. El resto se construye con geometrías de three.js (`T`).
+- **Aldea y desierto (22 dic):** `tent(ancho,fondo,alto,{map:cloth(base,raya)})`, `manger`, `cradle`, `baby` (envuelto, sin rostro), `kneel({lean})` (el torso se inclina con `.userData.up.rotation.x`), `hold(fig,1)` (brazos que sostienen algo), `jar`, `basket`, `straw`, `oak`.
+- **Luz y aire:** `glow`, `beam` (haz del cielo; ponlo donde no atraviese un techo), `motes` (chispas o polvo), `mist` (neblina baja). La intensidad va en `.material.uniforms.k.value` o en `.userData.tick(t,k)`.
+- **Multitudes:** `copies(pieza,[[x,y,z,giro,escala],…])` repite tiendas, gente u ovejas casi sin coste; `grains` hace granos sueltos (sube `.count` para que se extiendan). `setOf(...)` agrupa un decorado para encenderlo o apagarlo entero.
+- **Encuadre:** `cam.setViewOffset(W,H,0,OY,W,H)` con `OY` de 150 a 235 sube la escena y deja libre la zona de subtítulos.
 - **Cierre de cada cuadro:** `finish(t,{ex,rain,ray,fade})` y después `title(t,TÍTULO,REFERENCIA,hasta)`. `ex` = exposición (0,8 de día · 1–1,9 de noche o tormenta); `ray` = rayos de sol.
 - **Azar:** solo `seed(n)` y `rnd()`. Nada de `Math.random` ni `Date`: tres procesos dibujan los cuadros por separado y deben coincidir. Todo depende solo de `t`.
 `ejemplo-aldea.js` muestra casas, palmeras, antorchas, personas y ovejas de noche, de día y al atardecer.
@@ -35,6 +39,14 @@ Decisión del dueño: **todos los reels, todos los días, en 3D**, con Clawd den
 - Clawd escondido o en sombra al inicio: usa `cLight` y revisa el cuadro 0.
 - Figuras cortadas: el cuadro es vertical; aleja la cámara o usa `fov` 46–52.
 - Personaje flotando: apóyalo en la función de altura del terreno.
+
+- Clawd cortado en los bordes: con `fov` 42–48 la cámara va a 9–12 unidades y Clawd a menos de ±1,3 en x.
+- Un plano hereda giros del anterior (el render usa tres procesos y saldrían saltos): reinicia rotación y posición en cada cuadro y pasa `repetible.mjs`.
+- Personaje de pie que atraviesa el techo de la tienda: el alero queda al 52 % de la altura; siéntalo con `kneel` o sube la tienda.
+
+## Herramientas (`plantilla-3d/herramientas/`)
+`mix.py` = `mix_inicio.py` + la música de la película + `mix_final.py` (la voz queda siempre unos 9 dB por encima). `hoja.sh SLUG t1 t2…` y `hoja-planos.sh SLUG` hacen hojas de fotogramas; `voz-118.sh SLUG` prueba la voz 18 % más larga; `repetible.mjs` (cópialo a la raíz de lemo-opuscar) comprueba que cada cuadro sale igual sin importar el orden; `mezcla-y-portada.sh SLUG`; `guardar.sh SLUG "mensaje"` guarda y agrega a pendientes.txt.
+Películas de referencia: `nacimiento-de-jesus-3d` (noche, interior, gloria), `mana-cuarenta-anos` (multitud, desierto), `sara-madre-a-los-90` (campamento).
 
 ## Revisión en la nube (sin tarjeta gráfica, solo fotogramas)
 `LEMO_ANGLE=swiftshader node core/render/still.mjs films/SLUG 0 3.6 6.5 … --size 1080x1920 --out films/SLUG/out` y lo mismo con `films/SLUG/cover 0`. Siempre a 1080x1920. Mira el cuadro 0, uno por plano, los dos lados de cada corte y el último. El MP4 final solo se hace en la laptop.

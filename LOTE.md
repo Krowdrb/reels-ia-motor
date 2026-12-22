@@ -1,5 +1,7 @@
 # Lote 21 dic 2026 – 12 ene 2027 (un reel por día)
 
+Estado al 2026-12-22 (mañana): 22–25 dic programados; preparadas en 3D y pendientes de render: nacimiento-de-jesus-3d (reemplazo del 24), mana-cuarenta-anos (26) y sara-madre-a-los-90 (27). Faltan por preparar 16 días: 28 dic – 12 ene.
+
 Estado al 2026-12-21 17:30 Bogotá: 5 de 23 días programados (21–25 dic); Josías, Gedeón y el nacimiento, ya con Camila. Desde el 25 dic, todo en 3D. Render en la laptop con 3-renderizar-lote.bat (D:/reels); la nube prepara y programa.
 
 | Día | Slug | Hora (mejor TikTok) | Estado |
@@ -9,7 +11,9 @@ Estado al 2026-12-21 17:30 Bogotá: 5 de 23 días programados (21–25 dic); Jos
 | 23 dic | gedeon-300 | 10:00 | programado en Metricool |
 | 24 dic | nacimiento-de-jesus | 18:00 | programado en Metricool |
 | 25 dic | noe-un-ano-en-el-arca (3D) | 10:00 | programado en Metricool |
-| 26 dic en adelante (3D) | 40 años de maná; Sara a los 90; luego temas.md | — | por hacer (propuesta en investigacion/2026-12-21.md) |
+| 26 dic | mana-cuarenta-anos (3D) | — | preparado, falta render |
+| 27 dic | sara-madre-a-los-90 (3D) | — | preparado, falta render |
+| 28 dic en adelante (3D) | temas.md (Simeón 29 dic, Ebenezer 31 dic, magos 5–6 ene, Bautismo 10 ene) | — | por hacer (propuesta en investigacion/2026-12-21.md) |
 
 Si un día pasa sin video, su película pasa al siguiente día libre; nacimiento-de-jesus se queda en el 24.
 

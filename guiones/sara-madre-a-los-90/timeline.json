@@ -1,0 +1,191 @@
+{
+ "DUR": 30.85,
+ "L": {
+  "l1": {
+   "at": 0.15,
+   "dur": 5.45
+  },
+  "l2": {
+   "at": 6.0,
+   "dur": 3.442
+  },
+  "l3": {
+   "at": 9.892,
+   "dur": 2.492
+  },
+  "l4": {
+   "at": 12.834,
+   "dur": 2.304
+  },
+  "l5": {
+   "at": 15.888,
+   "dur": 2.141
+  },
+  "l6": {
+   "at": 18.579,
+   "dur": 2.894
+  },
+  "l7": {
+   "at": 21.973,
+   "dur": 2.531
+  },
+  "l8": {
+   "at": 25.004,
+   "dur": 2.254
+  },
+  "l9": {
+   "at": 27.908,
+   "dur": 2.041
+  }
+ },
+ "subs": [
+  {
+   "a": 0.12,
+   "b": 1.7,
+   "lines": [
+    "*Sara* tenía",
+    "*noventa años*"
+   ]
+  },
+  {
+   "a": 1.7,
+   "b": 3.063,
+   "lines": [
+    "y todavía",
+    "no era *madre*."
+   ]
+  },
+  {
+   "a": 3.063,
+   "b": 5.92,
+   "lines": [
+    "¿Sabes *por qué*",
+    "su hijo se llamó *risa*?"
+   ]
+  },
+  {
+   "a": 5.97,
+   "b": 7.863,
+   "lines": [
+    "*Dios* le prometió",
+    "un hijo a *Abraham*."
+   ]
+  },
+  {
+   "a": 7.863,
+   "b": 8.689,
+   "lines": [
+    "Él se postró…"
+   ]
+  },
+  {
+   "a": 8.689,
+   "b": 9.802,
+   "lines": [
+    "y *se rio*."
+   ]
+  },
+  {
+   "a": 9.862,
+   "b": 11.158,
+   "lines": [
+    "*Sara* lo oyó",
+    "en la tienda,"
+   ]
+  },
+  {
+   "a": 11.158,
+   "b": 12.744,
+   "lines": [
+    "y también *se rio*."
+   ]
+  },
+  {
+   "a": 12.804,
+   "b": 13.541,
+   "lines": [
+    "Para ellos,"
+   ]
+  },
+  {
+   "a": 13.541,
+   "b": 15.738,
+   "lines": [
+    "ya era",
+    "*demasiado tarde*."
+   ]
+  },
+  {
+   "a": 15.858,
+   "b": 16.928,
+   "lines": [
+    "Pero *Dios cumplió*"
+   ]
+  },
+  {
+   "a": 16.928,
+   "b": 18.469,
+   "lines": [
+    "lo que había dicho."
+   ]
+  },
+  {
+   "a": 18.549,
+   "b": 19.649,
+   "lines": [
+    "*Al año siguiente*,"
+   ]
+  },
+  {
+   "a": 19.649,
+   "b": 21.873,
+   "lines": [
+    "Sara tenía a *su hijo*",
+    "en brazos."
+   ]
+  },
+  {
+   "a": 21.943,
+   "b": 23.082,
+   "lines": [
+    "Lo llamaron *Isaac*,"
+   ]
+  },
+  {
+   "a": 23.082,
+   "b": 24.904,
+   "lines": [
+    "que significa: *él ríe*."
+   ]
+  },
+  {
+   "a": 24.974,
+   "b": 25.785,
+   "lines": [
+    "Y *Sara* dijo:"
+   ]
+  },
+  {
+   "a": 25.785,
+   "b": 27.778,
+   "lines": [
+    "Dios me ha",
+    "*hecho reír*."
+   ]
+  },
+  {
+   "a": 27.878,
+   "b": 28.735,
+   "lines": [
+    "¿Qué *promesa*"
+   ]
+  },
+  {
+   "a": 28.735,
+   "b": 30.669,
+   "lines": [
+    "sigues esperando *tú*?"
+   ]
+  }
+ ]
+}
