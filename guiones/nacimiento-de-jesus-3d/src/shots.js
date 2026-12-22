@@ -9,7 +9,7 @@ const run=(g,t,x,z,ry,f=9,th=D.thD)=>{g.position.set(x,th(x,z)+.10*Math.abs(Math
 export function shots(t){let n=0;while(n<9&&t>=C[n+1])n++;const s=t-C[n],k=cl(s/(C[n+1]-C[n])),bk=((t+1.3)%2.9)<.12?.12:1;
  const cur=sets[n];for(const g of[D.refugio,D.camino,D.meson,D.campo])g.visible=g===cur;clawd.visible=true;cLight.intensity=0;U.t.value=t+4;U.ct.value=t*1.5+8;U.ship.value=0;cam.up.set(0,1,0);cam.setViewOffset(W,H,0,OY[n],W,H);let ex=1.6,ray=0;const fk=1+.08*nz(t*3,2);
  mood(n==1?'atardecer':'noche',n==1?{sun:[.42,.10,-.9]}:{sun:[-.25,.52,-.8]});
- if(cur===D.refugio){ // pesebre, niño y luces
+ D.maria.userData.up.rotation.x=.30;D.jose.rotation.z=0;D.nino.rotation.set(0,0,0);D.mC2.rotation.x=0;if(cur===D.refugio){ // pesebre, niño y luces
   const nac=n>=4,born=n==3?sm(.35,1.0,k):1;D.nino.visible=n==4||n==8;D.maria.visible=D.jose.visible=n>=3;D.testigos.ado.forEach(g=>g.visible=n==8);D.testigos.ovA.forEach(g=>g.visible=n!=4);
   D.farol.rotation.z=.07*Math.sin(t*1.7);D.lamp.intensity=(n==0?6.5:n==3?2.2:3.6)*fk;D.luzN.intensity=n==0?3.2*fk:n==3?16*born:n==4?mix(3.5,6,sm(.2,.9,k)):7.5;D.brillo.material.uniforms.k.value=n==0?.32:n==3?2.6*born:n==4?.42:.6;
   light('#5a70a8','#2a2230',n==0?.85:.62,'#a9bcf0',1.5,new V3(9,11,-9),'#7f95cc',n==0?.55:.35,new V3(-8,6,14))}
