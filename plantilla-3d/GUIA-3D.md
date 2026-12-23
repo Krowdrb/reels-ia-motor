@@ -18,6 +18,7 @@ Decisión del dueño: **todos los reels, todos los días, en 3D**, con Clawd den
 - **Clawd:** `setC({p, ry, s, aL, aR, walk, st, blink, rz, rx})`. `ry=0` mira a +z; `aL/aR` levantan los brazos; `st` .55 y `walk: t*13` para caminar; `cLight` es una luz cálida para que destaque.
 - **Decorado:** `house(w,h,d,{door,light,doorX,color})`, `palm(s)`, `torch(I)` (llama a `.userData.tick(t)` en cada cuadro), `wood(...)`, `stone(...)`, `M({...})`, `mkBolt(pos,semilla)`. El resto se construye con geometrías de three.js (`T`).
 - **Aldea y desierto (22 dic):** `tent(ancho,fondo,alto,{map:cloth(base,raya)})`, `manger`, `cradle`, `baby` (envuelto, sin rostro), `kneel({lean})` (el torso se inclina con `.userData.up.rotation.x`), `hold(fig,1)` (brazos que sostienen algo), `jar`, `basket`, `straw`, `oak`.
+- **Más piezas (22 dic, noche):** `sleeper` (persona dormida), `carry(fig,baby)` (bebé en brazos), `column(alto,radio)` (templo o palacio).
 - **Luz y aire:** `glow`, `beam` (haz del cielo; ponlo donde no atraviese un techo), `motes` (chispas o polvo), `mist` (neblina baja). La intensidad va en `.material.uniforms.k.value` o en `.userData.tick(t,k)`.
 - **Multitudes:** `copies(pieza,[[x,y,z,giro,escala],…])` repite tiendas, gente u ovejas casi sin coste; `grains` hace granos sueltos (sube `.count` para que se extiendan). `setOf(...)` agrupa un decorado para encenderlo o apagarlo entero.
 - **Encuadre:** `cam.setViewOffset(W,H,0,OY,W,H)` con `OY` de 150 a 235 sube la escena y deja libre la zona de subtítulos.
@@ -46,7 +47,7 @@ Decisión del dueño: **todos los reels, todos los días, en 3D**, con Clawd den
 
 ## Herramientas (`plantilla-3d/herramientas/`)
 `mix.py` = `mix_inicio.py` + la música de la película + `mix_final.py` (la voz queda siempre unos 9 dB por encima). `hoja.sh SLUG t1 t2…` y `hoja-planos.sh SLUG` hacen hojas de fotogramas; `voz-118.sh SLUG` prueba la voz 18 % más larga; `repetible.mjs` (cópialo a la raíz de lemo-opuscar) comprueba que cada cuadro sale igual sin importar el orden; `mezcla-y-portada.sh SLUG`; `guardar.sh SLUG "mensaje"` guarda y agrega a pendientes.txt.
-Películas de referencia: `nacimiento-de-jesus-3d` (noche, interior, gloria), `mana-cuarenta-anos` (multitud, desierto), `sara-madre-a-los-90` (campamento).
+Películas de referencia: `nacimiento-de-jesus-3d` (noche, interior, gloria), `mana-cuarenta-anos` (multitud, desierto), `sara-madre-a-los-90` (campamento), `jose-cuatro-suenos-3d` (cuarto, pueblo, huellas, Egipto), `simeon-en-brazos` (templo, azotea, escalinata), `setenta-veces-siete-3d` (salón, lago, calle, cárcel).
 
 ## Revisión en la nube (sin tarjeta gráfica, solo fotogramas)
 `LEMO_ANGLE=swiftshader node core/render/still.mjs films/SLUG 0 3.6 6.5 … --size 1080x1920 --out films/SLUG/out` y lo mismo con `films/SLUG/cover 0`. Siempre a 1080x1920. Mira el cuadro 0, uno por plano, los dos lados de cada corte y el último. El MP4 final solo se hace en la laptop.

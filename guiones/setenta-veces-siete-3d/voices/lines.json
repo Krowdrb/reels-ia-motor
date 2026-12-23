@@ -1,0 +1,69 @@
+[
+ {
+  "id": "l1",
+  "text": "Un hombre debía diez mil talentos, y el rey se lo perdonó todo. ¿Sabes qué hizo al salir?",
+  "voice": "ef_dora",
+  "speed": 0.95,
+  "lang": "es-419",
+  "rate": "-12%"
+ },
+ {
+  "id": "l2",
+  "text": "Pedro le preguntó a Jesús: ¿perdono hasta siete veces?",
+  "voice": "ef_dora",
+  "speed": 0.95,
+  "lang": "es-419"
+ },
+ {
+  "id": "l3",
+  "text": "Y él le respondió: hasta setenta veces siete.",
+  "voice": "ef_dora",
+  "speed": 0.95,
+  "lang": "es-419",
+  "rate": "-26%"
+ },
+ {
+  "id": "l4",
+  "text": "Y contó esta historia. El siervo no podía pagar, y de rodillas pidió paciencia.",
+  "voice": "ef_dora",
+  "speed": 0.95,
+  "lang": "es-419"
+ },
+ {
+  "id": "l5",
+  "text": "El rey tuvo compasión, y le perdonó toda la deuda.",
+  "voice": "ef_dora",
+  "speed": 0.95,
+  "lang": "es-419",
+  "rate": "-26%"
+ },
+ {
+  "id": "l6",
+  "text": "Pero al salir, encontró a uno que le debía cien monedas.",
+  "voice": "ef_dora",
+  "speed": 0.95,
+  "lang": "es-419"
+ },
+ {
+  "id": "l7",
+  "text": "Y lo mandó a la cárcel.",
+  "voice": "ef_dora",
+  "speed": 0.95,
+  "lang": "es-419",
+  "rate": "-26%"
+ },
+ {
+  "id": "l8",
+  "text": "El rey le dijo: ¿no debías perdonar, como yo te perdoné?",
+  "voice": "ef_dora",
+  "speed": 0.95,
+  "lang": "es-419"
+ },
+ {
+  "id": "l9",
+  "text": "¿A quién te falta perdonar?",
+  "voice": "ef_dora",
+  "speed": 0.95,
+  "lang": "es-419"
+ }
+]

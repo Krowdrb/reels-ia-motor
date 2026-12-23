@@ -9,7 +9,7 @@ export const OY=[195,185,190,175,185,170,185,185,190,190,195];const X=D,sets=[X.
 const c0=[-.55,2.15,9.7],l0=[-.02,1.25,-.2];
 export function shots(t){let n=0;while(n<10&&t>=C[n+1])n++;const s=t-C[n],k=cl(s/(C[n+1]-C[n])),e=io(k),bk=((t+1.4)%2.9)<.12?.12:1,cur=sets[n];
  for(const g of[X.cuarto,X.pueblo,X.desierto,X.egipto])g.visible=g===cur;cLight.intensity=0;U.t.value=t+4;U.ct.value=t*1.4+5;U.ship.value=0;cam.up.set(0,1,0);cam.setViewOffset(W,H,0,OY[n],W,H);let ex=1,ray=0;
- {const a=n==8?26:13,c=key.shadow.camera;if(c.right!=a){Object.assign(c,{left:-a,right:a});c.updateProjectionMatrix()}}
+ for(const g of[X.joseP,X.mariaP,X.ninoG,X.joseD,X.mariaD,X.joseE,X.mariaE,X.ninoE])g.rotation.set(0,0,0);{const a=n==8?26:13,c=key.shadow.camera;if(c.right!=a){Object.assign(c,{left:-a,right:a});c.updateProjectionMatrix()}}
  const luz=(x,y,z,i)=>{cLight.position.set(x,y,z);cLight.intensity=i},pon=(g,x,z,r,y=0)=>{g.visible=true;g.position.set(x,y,z);g.rotation.set(0,r,0);return g},cw=(x,y,z,o)=>setC({p:new V3(x,y+(o.dy||0),z),blink:bk,...o});
  const noche=(sun=[-.3,.5,-.8])=>{mood('noche',{sun});light('#6078b4','#2a2230',.78,'#b4c4f4',1.75,new V3(-9,15,9),'#8fa2d4',.5,new V3(9,6,13))};
  if(cur===X.cuarto){for(const g of[X.joseT,X.ninoT,X.mariaT,X.tablaT,X.dorm])g.visible=false;X.luzV.intensity=5*(1+.08*nz(t*3,1));X.dorm.userData.up.scale.y=1+.035*Math.sin((n==10?t-DUR:t)*1.7);
