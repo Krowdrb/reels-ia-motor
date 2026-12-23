@@ -9,9 +9,9 @@ Alternar historias y datos, todos en estilo clawd-3d (obligatorio desde 2026-12-
 - (ya hecho: gedeon-300) Gedeón venció con solo 300 (Jueces 7) · 23 dic
 - (preparado, falta render) El nacimiento de Jesús (Lucas 2) · 24 dic
 - (programado 25 dic 2026) Noé: un año y diez días en el arca (Génesis 7–8) · dato · para el 25 dic
-- (preparado en 3D el 22 dic, falta render: nacimiento-de-jesus-3d; reemplaza la versión en papel del 24 dic solo si llega a tiempo) El nacimiento de Jesús (Lucas 2:1–20)
-- (preparado en 3D el 22 dic, falta render: mana-cuarenta-anos) 40 años comiendo maná (Éxodo 16:35) · dato
-- (preparado en 3D el 22 dic, falta render: sara-madre-a-los-90) Sara fue madre a los 90 (Génesis 17:17; 21:1–7) · dato (distinta de abraham-tres-visitantes)
+- (programado 24 dic 2026: nacimiento-de-jesus-3d) El nacimiento de Jesús (Lucas 2:1–20)
+- (programado 26 dic 2026: mana-cuarenta-anos) 40 años comiendo maná (Éxodo 16:35) · dato
+- (programado 27 dic 2026: sara-madre-a-los-90) Sara fue madre a los 90 (Génesis 17:17; 21:1–7) · dato (distinta de abraham-tres-visitantes)
 
 ### Historias
 - David y Goliat: lo que casi nadie nota del relato (1 Samuel 17)

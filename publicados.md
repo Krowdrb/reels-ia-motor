@@ -57,3 +57,6 @@
 | 2026-12-21 | gedeon-300 | versión mejorada: voz Camila, gancho con pregunta, arranque sin negro, portada nueva | mismo post, 23 dic 2026 10:00 Bogotá |
 | 2026-12-21 | nacimiento-de-jesus | versión mejorada: voz Camila, gancho con pregunta, arranque sin negro, portada nueva | mismo post, 24 dic 2026 18:00 Bogotá |
 | 2026-12-21 | noe-un-ano-en-el-arca | Biblia: datos | Génesis 7–8 | clawd-3d | render en laptop | facebook, tiktok, youtube | programado 25 dic 2026 10:00 Bogotá |
+| 2026-12-22 | nacimiento-de-jesus-3d | Biblia: historias | Lucas 2:1–20 | clawd-3d | reemplaza la versión en papel, mismo post | facebook, tiktok, youtube | programado 24 dic 2026 18:00 Bogotá |
+| 2026-12-22 | mana-cuarenta-anos | Biblia: datos | Éxodo 16 | clawd-3d | render en laptop | facebook, tiktok, youtube | programado 26 dic 2026 10:00 Bogotá |
+| 2026-12-22 | sara-madre-a-los-90 | Biblia: datos | Génesis 17:17; 21:1–7 | clawd-3d | render en laptop | facebook, tiktok, youtube | programado 27 dic 2026 10:00 Bogotá |
