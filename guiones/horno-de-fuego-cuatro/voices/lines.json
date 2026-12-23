@@ -1,0 +1,75 @@
+[
+ {
+  "id": "l1",
+  "text": "Echaron a tres hombres a este horno. ¿Por qué el rey contó cuatro?",
+  "voice": "ef_dora",
+  "speed": 0.95,
+  "lang": "es-419",
+  "rate": "-12%"
+ },
+ {
+  "id": "l2",
+  "text": "Nabucodonosor hizo una estatua de oro de veintisiete metros.",
+  "voice": "ef_dora",
+  "speed": 0.95,
+  "lang": "es-419"
+ },
+ {
+  "id": "l3",
+  "text": "Cuando sonaba la música, todos se arrodillaban.",
+  "voice": "ef_dora",
+  "speed": 0.95,
+  "lang": "es-419"
+ },
+ {
+  "id": "l4",
+  "text": "Todos, menos tres.",
+  "voice": "ef_dora",
+  "speed": 0.95,
+  "lang": "es-419",
+  "rate": "-26%"
+ },
+ {
+  "id": "l5",
+  "text": "Le dijeron al rey: nuestro Dios puede librarnos. Y si no, tampoco la adoraremos.",
+  "voice": "ef_dora",
+  "speed": 0.95,
+  "lang": "es-419"
+ },
+ {
+  "id": "l6",
+  "text": "Calentaron el horno siete veces más, y los echaron atados.",
+  "voice": "ef_dora",
+  "speed": 0.95,
+  "lang": "es-419"
+ },
+ {
+  "id": "l7",
+  "text": "Pero el rey se levantó, asustado: veo cuatro, sueltos, en medio del fuego.",
+  "voice": "ef_dora",
+  "speed": 0.95,
+  "lang": "es-419"
+ },
+ {
+  "id": "l8",
+  "text": "Y ninguno se quemaba.",
+  "voice": "ef_dora",
+  "speed": 0.95,
+  "lang": "es-419",
+  "rate": "-26%"
+ },
+ {
+  "id": "l9",
+  "text": "Salieron, y ni siquiera olían a humo.",
+  "voice": "ef_dora",
+  "speed": 0.95,
+  "lang": "es-419"
+ },
+ {
+  "id": "l10",
+  "text": "¿Qué fuego estás cruzando tú?",
+  "voice": "ef_dora",
+  "speed": 0.95,
+  "lang": "es-419"
+ }
+]
