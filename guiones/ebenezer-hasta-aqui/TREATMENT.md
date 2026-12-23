@@ -1,0 +1,8 @@
+# Ebenezer: «hasta aquí» — Tratamiento 3D
+**Fuente:** 1 Samuel 7:2–12 (y 4:1–2 en la descripción). **Subnicho:** Biblia: historias. **Fecha:** 31 dic (balance del año).
+**Estructuras pensadas:** (a) la batalla en orden; (b) empezar por la piedra y preguntar su nombre; (c) contada por alguien del pueblo. **Elegida: b.**
+**Gancho (yt-script, hookscore):** **«Israel lloró 20 años. ¿Sabes qué nombre le puso Samuel a esta piedra?» 55 (elegido)** · «Samuel levantó una piedra después de 20 años de tristeza…» 51 · «…Y un día, Samuel le puso nombre…» 42 · «Una piedra guarda la respuesta…» 39 · «Israel esperó 20 años… y todo cambió con un trueno» 39. Se responde en l8 y l9.
+**Arco:** tristeza gris → oración → amenaza de noche → trueno → la piedra en oro. **Bucle:** el último encuadre es el primero.
+**Planos:** 1 la piedra, Samuel y el pueblo; la cámara se aleja · 2 gente de rodillas bajo un cielo gris que se aclara · 3 Mizpa: Samuel derrama agua (7:6) · 4 el ejército aparece en la loma con antorchas; Clawd se asusta · 5 Samuel clama junto al altar; **silencio** · 6 **clímax 1:** el cielo truena · 7 el ejército se parte y huye, sale el sol · 8 levantan la piedra · 9 **clímax 2:** la piedra a contraluz · 10 como el 1. Clawd está en todos.
+**Fidelidad:** «lloró» resume «lamentaba en pos de Jehová» (7:2). El sacrificio del cordero (7:9) se sugiere solo con el altar encendido. La persecución (7:11) queda fuera de cuadro. El tamaño de la piedra y los dos ayudantes son elección de imagen: el texto solo dice que Samuel la tomó y la puso. A Dios se le representa con luz y trueno. Sin promesas para el año nuevo.
+**Portada:** «HASTA AQUÍ».

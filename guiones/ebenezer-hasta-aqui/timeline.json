@@ -1,0 +1,192 @@
+{
+ "DUR": 33.19,
+ "L": {
+  "l1": {
+   "at": 0.15,
+   "dur": 4.451
+  },
+  "l2": {
+   "at": 5.051,
+   "dur": 2.926
+  },
+  "l3": {
+   "at": 8.427,
+   "dur": 2.533
+  },
+  "l4": {
+   "at": 11.41,
+   "dur": 3.192
+  },
+  "l5": {
+   "at": 15.102,
+   "dur": 2.81
+  },
+  "l6": {
+   "at": 18.662,
+   "dur": 1.164
+  },
+  "l7": {
+   "at": 20.576,
+   "dur": 1.994
+  },
+  "l8": {
+   "at": 23.02,
+   "dur": 3.427
+  },
+  "l9": {
+   "at": 26.897,
+   "dur": 2.358
+  },
+  "l10": {
+   "at": 29.905,
+   "dur": 2.382
+  }
+ },
+ "subs": [
+  {
+   "a": 0.12,
+   "b": 1.633,
+   "lines": [
+    "Israel lloró",
+    "*veinte años*."
+   ]
+  },
+  {
+   "a": 1.633,
+   "b": 3.503,
+   "lines": [
+    "¿Sabes qué nombre",
+    "le puso *Samuel*"
+   ]
+  },
+  {
+   "a": 3.503,
+   "b": 4.961,
+   "lines": [
+    "a *esta piedra*?"
+   ]
+  },
+  {
+   "a": 5.021,
+   "b": 6.835,
+   "lines": [
+    "El pueblo se había",
+    "*alejado de Dios*,"
+   ]
+  },
+  {
+   "a": 6.835,
+   "b": 8.337,
+   "lines": [
+    "y quería *volver*."
+   ]
+  },
+  {
+   "a": 8.397,
+   "b": 9.917,
+   "lines": [
+    "Samuel los reunió",
+    "en *Mizpa*,"
+   ]
+  },
+  {
+   "a": 9.917,
+   "b": 11.32,
+   "lines": [
+    "y *oraron juntos*."
+   ]
+  },
+  {
+   "a": 11.38,
+   "b": 13.295,
+   "lines": [
+    "Entonces llegó",
+    "el *ejército enemigo*."
+   ]
+  },
+  {
+   "a": 13.295,
+   "b": 15.002,
+   "lines": [
+    "Y tuvieron *miedo*."
+   ]
+  },
+  {
+   "a": 15.072,
+   "b": 16.421,
+   "lines": [
+    "Samuel no dejó",
+    "de *orar*."
+   ]
+  },
+  {
+   "a": 16.421,
+   "b": 18.512,
+   "lines": [
+    "*Clamó a Dios*",
+    "por ellos."
+   ]
+  },
+  {
+   "a": 18.632,
+   "b": 20.426,
+   "lines": [
+    "Y el cielo *tronó*."
+   ]
+  },
+  {
+   "a": 20.546,
+   "b": 22.93,
+   "lines": [
+    "El enemigo",
+    "se *confundió*, y huyó."
+   ]
+  },
+  {
+   "a": 22.99,
+   "b": 25.046,
+   "lines": [
+    "Entonces Samuel",
+    "levantó *una piedra*,"
+   ]
+  },
+  {
+   "a": 25.046,
+   "b": 26.807,
+   "lines": [
+    "y la llamó",
+    "*Ebenezer*."
+   ]
+  },
+  {
+   "a": 26.867,
+   "b": 27.527,
+   "lines": [
+    "Significa:"
+   ]
+  },
+  {
+   "a": 27.527,
+   "b": 29.775,
+   "lines": [
+    "*hasta aquí*",
+    "nos ayudó *Dios*."
+   ]
+  },
+  {
+   "a": 29.875,
+   "b": 31.447,
+   "lines": [
+    "¿Hasta dónde",
+    "te ayudó *a ti*"
+   ]
+  },
+  {
+   "a": 31.447,
+   "b": 33.007,
+   "lines": [
+    "*este año*?"
+   ]
+  }
+ ]
+}
