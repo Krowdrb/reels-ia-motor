@@ -1,5 +1,7 @@
 # Lote 21 dic 2026 – 12 ene 2027 (un reel por día)
 
+Estado al 2026-12-23 09:00: programado hasta el 27 dic. Preparadas y pendientes de render: 6 películas, del 28 dic al 2 ene. Faltan por preparar 10 días: 3 – 12 ene.
+
 Estado al 2026-12-22 22:00: programado todo hasta el 27 dic; el 24 ya lleva la versión 3D. Preparadas y pendientes de render: jose-cuatro-suenos-3d (28), simeon-en-brazos (29) y setenta-veces-siete-3d (30). Faltan por preparar 13 días: 31 dic – 12 ene.
 
 Estado al 2026-12-21 17:30 Bogotá: 5 de 23 días programados (21–25 dic); Josías, Gedeón y el nacimiento, ya con Camila. Desde el 25 dic, todo en 3D. Render en la laptop con 3-renderizar-lote.bat (D:/reels); la nube prepara y programa.
@@ -16,7 +18,10 @@ Estado al 2026-12-21 17:30 Bogotá: 5 de 23 días programados (21–25 dic); Jos
 | 28 dic | jose-cuatro-suenos-3d (3D) | — | preparado, falta render |
 | 29 dic | simeon-en-brazos (3D) | — | preparado, falta render |
 | 30 dic | setenta-veces-siete-3d (3D) | — | preparado, falta render |
-| 31 dic en adelante (3D) | temas.md (Ebenezer 31 dic, magos 5–6 ene, Bautismo 10 ene) | — | por hacer (propuesta en investigacion/2026-12-21.md) |
+| 31 dic | ebenezer-hasta-aqui (3D) | — | preparado, falta render |
+| 1 ene | naaman-siete-veces (3D) | — | preparado, falta render |
+| 2 ene | horno-de-fuego-cuatro (3D) | — | preparado, falta render |
+| 3 ene en adelante (3D) | propuesta: 3 dato · 4 historia · 5 ¿cuántos magos había? · 6 los magos volvieron por otro camino · 7 dato · 8 historia · 9 dato · 10 Bautismo de Jesús · 11 dato · 12 historia. Candidatos: Caná (6 tinajas), David y los siete hermanos, Elías y los 12 cántaros, Lea, Josué y el sol | — | por hacer |
 
 Si un día pasa sin video, su película pasa al siguiente día libre; nacimiento-de-jesus se queda en el 24.
 
