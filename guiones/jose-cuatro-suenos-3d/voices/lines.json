@@ -1,0 +1,69 @@
+[
+ {
+  "id": "l1",
+  "text": "José tuvo cuatro sueños, y la Biblia no guarda ni una palabra suya. ¿Sabes qué hizo?",
+  "voice": "ef_dora",
+  "speed": 0.95,
+  "lang": "es-419",
+  "rate": "-12%"
+ },
+ {
+  "id": "l2",
+  "text": "Primero: no temas recibir a María. Y la recibió.",
+  "voice": "ef_dora",
+  "speed": 0.95,
+  "lang": "es-419"
+ },
+ {
+  "id": "l3",
+  "text": "Segundo: huye a Egipto, porque Herodes busca al niño.",
+  "voice": "ef_dora",
+  "speed": 0.95,
+  "lang": "es-419"
+ },
+ {
+  "id": "l4",
+  "text": "Se levantó, y se fue de noche.",
+  "voice": "ef_dora",
+  "speed": 0.95,
+  "lang": "es-419",
+  "rate": "-26%"
+ },
+ {
+  "id": "l5",
+  "text": "Tercero: vuelve a la tierra de Israel. Y volvió.",
+  "voice": "ef_dora",
+  "speed": 0.95,
+  "lang": "es-419"
+ },
+ {
+  "id": "l6",
+  "text": "Cuarto: un aviso. Y los llevó a Nazaret.",
+  "voice": "ef_dora",
+  "speed": 0.95,
+  "lang": "es-419"
+ },
+ {
+  "id": "l7",
+  "text": "José no dejó discursos. Dejó huellas.",
+  "voice": "ef_dora",
+  "speed": 0.95,
+  "lang": "es-419",
+  "rate": "-26%"
+ },
+ {
+  "id": "l8",
+  "text": "Cuatro veces se levantó, y el niño estuvo a salvo.",
+  "voice": "ef_dora",
+  "speed": 0.95,
+  "lang": "es-419",
+  "rate": "-26%"
+ },
+ {
+  "id": "l9",
+  "text": "¿Qué te está pidiendo Dios que hagas hoy?",
+  "voice": "ef_dora",
+  "speed": 0.95,
+  "lang": "es-419"
+ }
+]

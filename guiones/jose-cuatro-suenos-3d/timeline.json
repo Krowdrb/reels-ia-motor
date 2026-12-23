@@ -1,0 +1,187 @@
+{
+ "DUR": 30.54,
+ "L": {
+  "l1": {
+   "at": 0.15,
+   "dur": 5.005
+  },
+  "l2": {
+   "at": 5.555,
+   "dur": 2.817
+  },
+  "l3": {
+   "at": 8.822,
+   "dur": 3.109
+  },
+  "l4": {
+   "at": 12.331,
+   "dur": 1.788
+  },
+  "l5": {
+   "at": 14.869,
+   "dur": 2.68
+  },
+  "l6": {
+   "at": 17.999,
+   "dur": 2.388
+  },
+  "l7": {
+   "at": 20.837,
+   "dur": 2.36
+  },
+  "l8": {
+   "at": 23.847,
+   "dur": 2.942
+  },
+  "l9": {
+   "at": 27.339,
+   "dur": 2.296
+  }
+ },
+ "subs": [
+  {
+   "a": 0.12,
+   "b": 1.621,
+   "lines": [
+    "José tuvo",
+    "*cuatro sueños*,"
+   ]
+  },
+  {
+   "a": 1.621,
+   "b": 3.924,
+   "lines": [
+    "y la Biblia no guarda",
+    "*ni una palabra* suya."
+   ]
+  },
+  {
+   "a": 3.924,
+   "b": 5.475,
+   "lines": [
+    "¿Sabes *qué hizo*?"
+   ]
+  },
+  {
+   "a": 5.525,
+   "b": 7.412,
+   "lines": [
+    "Primero: *no temas*",
+    "recibir a María."
+   ]
+  },
+  {
+   "a": 7.412,
+   "b": 8.732,
+   "lines": [
+    "Y *la recibió*."
+   ]
+  },
+  {
+   "a": 8.792,
+   "b": 10.284,
+   "lines": [
+    "Segundo:",
+    "*huye a Egipto*,"
+   ]
+  },
+  {
+   "a": 10.284,
+   "b": 12.251,
+   "lines": [
+    "porque *Herodes*",
+    "busca al niño."
+   ]
+  },
+  {
+   "a": 12.301,
+   "b": 13.052,
+   "lines": [
+    "*Se levantó*,"
+   ]
+  },
+  {
+   "a": 13.052,
+   "b": 14.719,
+   "lines": [
+    "y se fue *de noche*."
+   ]
+  },
+  {
+   "a": 14.839,
+   "b": 16.769,
+   "lines": [
+    "Tercero: *vuelve*",
+    "a la tierra de Israel."
+   ]
+  },
+  {
+   "a": 16.769,
+   "b": 17.909,
+   "lines": [
+    "Y *volvió*."
+   ]
+  },
+  {
+   "a": 17.969,
+   "b": 19.067,
+   "lines": [
+    "Cuarto: *un aviso*."
+   ]
+  },
+  {
+   "a": 19.067,
+   "b": 20.747,
+   "lines": [
+    "Y los llevó",
+    "a *Nazaret*."
+   ]
+  },
+  {
+   "a": 20.807,
+   "b": 22.176,
+   "lines": [
+    "José no dejó",
+    "discursos."
+   ]
+  },
+  {
+   "a": 22.176,
+   "b": 23.717,
+   "lines": [
+    "*Dejó huellas*."
+   ]
+  },
+  {
+   "a": 23.817,
+   "b": 25.17,
+   "lines": [
+    "*Cuatro veces*",
+    "se levantó,"
+   ]
+  },
+  {
+   "a": 25.17,
+   "b": 27.229,
+   "lines": [
+    "y el niño",
+    "estuvo *a salvo*."
+   ]
+  },
+  {
+   "a": 27.309,
+   "b": 28.687,
+   "lines": [
+    "¿Qué te está",
+    "pidiendo *Dios*"
+   ]
+  },
+  {
+   "a": 28.687,
+   "b": 30.355,
+   "lines": [
+    "que hagas *hoy*?"
+   ]
+  }
+ ]
+}

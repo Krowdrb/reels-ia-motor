@@ -1,0 +1,8 @@
+# Los cuatro sueños de José — Tratamiento 3D
+**Fuente:** Mateo 1:18–25; 2:13–15, 19–23. **Subnicho:** Biblia: datos (personaje + cifra: 4). **Fecha:** 28 dic (Santos Inocentes: la huida, sin mostrar la matanza). Rehace en 3D la idea de jose-cuatro-suenos (papel, nunca publicada).
+**Estructuras pensadas:** (a) solo la huida; (b) los cuatro sueños, cada uno con su respuesta; (c) contada por las huellas. **Elegida: b, con c como clímax.**
+**Gancho (yt-script, hookscore):** «La Biblia no guarda ni una palabra de José…» 52 · **«José tuvo 4 sueños, y no dijo ni una palabra. ¿Sabes qué hizo?» 51 (elegido: nombre y cifra al inicio)** · «José soñó 4 veces…» 51 · «Un ángel le habló a José…» 51 · «Cuatro sueños salvaron a Jesús» 45.
+**Arco:** sueño → decisión → amenaza → camino → huellas → taller en paz. **Bucle:** termina con José dormido bajo la misma luz.
+**Planos:** 1 José duerme bajo la luz (l1) · 2 la luz crece (primer sueño) · 3 recibe a María al amanecer · 4 Belén de noche, luz sobre la casa y antorchas en el monte (segundo) · 5 salen por el desierto; **silencio** · 6 Egipto (tercero) · 7 caminan de vuelta · 8 llegan a Nazaret (cuarto) · 9 **clímax:** las huellas en la arena y la familia a lo lejos · 10 el taller, el niño a salvo · 11 el cuarto del inicio. Clawd está en todos y no interviene.
+**Fidelidad:** el ángel es solo luz. El cuarto sueño es un «aviso» (2:22), sin ángel nombrado. Las antorchas representan la búsqueda de Herodes; la matanza no se muestra ni se nombra en la voz. Sin burro ni estrella. El taller se apoya en Mateo 13:55. Las pirámides sitúan Egipto; el texto no dice en qué lugar vivieron. «Ni una palabra» es lo que el texto no registra, no que fuera mudo.
+**Portada:** «DEJÓ HUELLAS».
