@@ -1,0 +1,193 @@
+{
+ "DUR": 33.48,
+ "L": {
+  "l1": {
+   "at": 0.15,
+   "dur": 5.411
+  },
+  "l2": {
+   "at": 5.961,
+   "dur": 2.566
+  },
+  "l3": {
+   "at": 8.977,
+   "dur": 4.088
+  },
+  "l4": {
+   "at": 13.515,
+   "dur": 2.446
+  },
+  "l5": {
+   "at": 16.411,
+   "dur": 4.792
+  },
+  "l6": {
+   "at": 21.853,
+   "dur": 1.966
+  },
+  "l7": {
+   "at": 24.369,
+   "dur": 2.638
+  },
+  "l8": {
+   "at": 27.657,
+   "dur": 2.477
+  },
+  "l9": {
+   "at": 30.684,
+   "dur": 1.893
+  }
+ },
+ "subs": [
+  {
+   "a": 0.12,
+   "b": 2.068,
+   "lines": [
+    "Jesús tenía unos",
+    "*cuarenta días*"
+   ]
+  },
+  {
+   "a": 2.068,
+   "b": 4.557,
+   "lines": [
+    "cuando un hombre dijo:",
+    "ya puedo *morir en paz*."
+   ]
+  },
+  {
+   "a": 4.557,
+   "b": 5.881,
+   "lines": [
+    "¿Sabes *por qué*?"
+   ]
+  },
+  {
+   "a": 5.931,
+   "b": 7.06,
+   "lines": [
+    "Se llamaba",
+    "*Simeón*."
+   ]
+  },
+  {
+   "a": 7.06,
+   "b": 8.887,
+   "lines": [
+    "Era justo,",
+    "y *esperaba*."
+   ]
+  },
+  {
+   "a": 8.947,
+   "b": 10.991,
+   "lines": [
+    "*El Espíritu Santo*",
+    "le había prometido"
+   ]
+  },
+  {
+   "a": 10.991,
+   "b": 13.425,
+   "lines": [
+    "que no moriría",
+    "sin ver *al Mesías*."
+   ]
+  },
+  {
+   "a": 13.485,
+   "b": 14.757,
+   "lines": [
+    "*Ese día*, el Espíritu"
+   ]
+  },
+  {
+   "a": 14.757,
+   "b": 16.321,
+   "lines": [
+    "lo llevó *al templo*."
+   ]
+  },
+  {
+   "a": 16.381,
+   "b": 18.489,
+   "lines": [
+    "Entre la gente venían",
+    "*María y José*,"
+   ]
+  },
+  {
+   "a": 18.489,
+   "b": 19.352,
+   "lines": [
+    "con *un niño*"
+   ]
+  },
+  {
+   "a": 19.352,
+   "b": 21.723,
+   "lines": [
+    "y una ofrenda sencilla:",
+    "*dos aves*."
+   ]
+  },
+  {
+   "a": 21.823,
+   "b": 22.727,
+   "lines": [
+    "Simeón lo tomó"
+   ]
+  },
+  {
+   "a": 22.727,
+   "b": 24.259,
+   "lines": [
+    "*en sus brazos*."
+   ]
+  },
+  {
+   "a": 24.339,
+   "b": 24.867,
+   "lines": [
+    "Y dijo:"
+   ]
+  },
+  {
+   "a": 24.867,
+   "b": 27.527,
+   "lines": [
+    "mis ojos han visto",
+    "*tu salvación*."
+   ]
+  },
+  {
+   "a": 27.627,
+   "b": 29.163,
+   "lines": [
+    "No vio un ejército",
+    "ni un trono."
+   ]
+  },
+  {
+   "a": 29.163,
+   "b": 30.574,
+   "lines": [
+    "*Vio un bebé*."
+   ]
+  },
+  {
+   "a": 30.654,
+   "b": 31.601,
+   "lines": [
+    "¿Y tú, qué estás"
+   ]
+  },
+  {
+   "a": 31.601,
+   "b": 33.297,
+   "lines": [
+    "*esperando ver*?"
+   ]
+  }
+ ]
+}

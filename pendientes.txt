@@ -4,3 +4,4 @@
 # «rehacer» = el MP4 ya existe pero hay una versión mejorada: se vuelve a renderizar y se reemplaza,
 # y luego se actualiza el post que ya está programado en Metricool (no se crea otro).
 jose-cuatro-suenos-3d
+simeon-en-brazos

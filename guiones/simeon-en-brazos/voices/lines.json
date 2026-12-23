@@ -1,0 +1,68 @@
+[
+ {
+  "id": "l1",
+  "text": "Jesús tenía unos cuarenta días cuando un hombre dijo: ya puedo morir en paz. ¿Sabes por qué?",
+  "voice": "ef_dora",
+  "speed": 0.95,
+  "lang": "es-419",
+  "rate": "-12%"
+ },
+ {
+  "id": "l2",
+  "text": "Se llamaba Simeón. Era justo, y esperaba.",
+  "voice": "ef_dora",
+  "speed": 0.95,
+  "lang": "es-419"
+ },
+ {
+  "id": "l3",
+  "text": "El Espíritu Santo le había prometido que no moriría sin ver al Mesías.",
+  "voice": "ef_dora",
+  "speed": 0.95,
+  "lang": "es-419"
+ },
+ {
+  "id": "l4",
+  "text": "Ese día, el Espíritu lo llevó al templo.",
+  "voice": "ef_dora",
+  "speed": 0.95,
+  "lang": "es-419"
+ },
+ {
+  "id": "l5",
+  "text": "Entre la gente venían María y José, con un niño y una ofrenda sencilla: dos aves.",
+  "voice": "ef_dora",
+  "speed": 0.95,
+  "lang": "es-419"
+ },
+ {
+  "id": "l6",
+  "text": "Simeón lo tomó en sus brazos.",
+  "voice": "ef_dora",
+  "speed": 0.95,
+  "lang": "es-419",
+  "rate": "-26%"
+ },
+ {
+  "id": "l7",
+  "text": "Y dijo: mis ojos han visto tu salvación.",
+  "voice": "ef_dora",
+  "speed": 0.95,
+  "lang": "es-419",
+  "rate": "-26%"
+ },
+ {
+  "id": "l8",
+  "text": "No vio un ejército ni un trono. Vio un bebé.",
+  "voice": "ef_dora",
+  "speed": 0.95,
+  "lang": "es-419"
+ },
+ {
+  "id": "l9",
+  "text": "¿Y tú, qué estás esperando ver?",
+  "voice": "ef_dora",
+  "speed": 0.95,
+  "lang": "es-419"
+ }
+]

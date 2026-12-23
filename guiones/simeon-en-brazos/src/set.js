@@ -1,0 +1,37 @@
+// DECORADOS: el atrio del templo, la azotea de Simeón y la escalinata (Lucas 2:22–35)
+import {T,V3,S,sm,mix,rnd,seed,wood,stone,cloth,M,nb,fb,terrain,mixc,fig,kneel,baby,column,house,palm,torch,jar,glow,beam,motes,copies,setOf,dove} from './kit3d.js';
+seed(222);export const box=(w,h,d,m,x,y,z,ry=0)=>{const o=new T.Mesh(new T.BoxGeometry(w,h,d),m);o.position.set(x,y,z);o.rotation.y=ry;o.castShadow=o.receiveShadow=true;return o};
+const rep=(o,a,b)=>{for(const k of['map','bumpMap']){o[k]=o[k].clone();o[k].repeat.set(a,b);o[k].needsUpdate=true}return o};
+const mar=stone(9,1024,1024,[232,214,184],.14),mPi=M({...mar},4),mPg=rep(M({...mar},4),4,3),mOr=M({color:'#e2ae4e',metalness:.55,roughness:.34}),mBm=M({color:'#5a3a24'}),mTe=M({color:'#8a2f34'});
+const los=stone(7,1024,1024,[214,190,156],.34),mSu=rep(M({...los,roughness:.46},2),14,14);
+const piso=(y=0,s=120)=>{const p=new T.Mesh(new T.PlaneGeometry(s,s),mSu);p.rotation.x=-Math.PI/2;p.position.y=y;p.receiveShadow=true;return p};
+/* fachada del templo: blanca y dorada, con una puerta altísima */
+function templo(){const g=new T.Group(),a=o=>g.add(o);a(box(7.2,17,3,mPg,-6.3,8.5,0));a(box(7.2,17,3,mPg,6.3,8.5,0));a(box(5.6,6.6,3,mPg,0,13.7,0));a(box(21,.9,3.8,mOr,0,17.2,0));a(box(21.6,.35,4.2,mPi,0,17.9,0));for(let i=0;i<15;i++)a(box(.55,.8,.5,mOr,-9.8+i*1.4,18.45,1.6));
+ for(const x of[-9.2,-6.6,-3.7,3.7,6.6,9.2]){const c=column(15.6,.62,{cap:'#e6b452'});c.position.set(x,0,1.9);a(c)}
+ a(box(.5,10.6,.7,mOr,-2.75,5.3,1.55));a(box(.5,10.6,.7,mOr,2.75,5.3,1.55));a(box(6.4,.7,.9,mOr,0,10.7,1.6));const v=new T.Mesh(new T.PlaneGeometry(5.2,10.4,18,1),mTe);const p=v.geometry.attributes.position;for(let i=0;i<p.count;i++)p.setZ(i,.16*Math.sin(p.getX(i)*6));v.geometry.computeVertexNormals();v.position.set(0,5.2,.4);v.receiveShadow=false;a(v);for(const y of[2.2,5.2,8.2])a(box(5.1,.16,.08,mOr,0,y,.62));return g}
+const esc=(n,w,h,d,z0)=>{const a=[];for(let i=0;i<n;i++)a.push(box(w-i*.5,h,d*(n-i)*1.0,mPi,0,h/2+i*h,z0-d*(n-i)/2+ -(0)+(-d*i)));return a};
+// ---------- atrio ----------
+export const fach=templo();fach.position.set(0,2.4,-19);
+const gradas=[];for(let i=0;i<12;i++)gradas.push(box(22-i*.6,.2,8-i*.5,mPi,0,.1+i*.2,-16.2-i*.25+0));
+const cols=copies(column(6.4,.44),[-1,1].flatMap(q=>[5,1.6,-1.8,-5.2,-8.6,-12].flatMap(z=>[[q*6.4,0,z],[q*9.4,0,z]])));
+const techos=[-1,1].flatMap(q=>[box(5.0,.7,24,mPi,q*7.9,7.05,-3.5),box(5.4,.25,24.4,mOr,q*7.9,7.5,-3.5),box(.4,7,24,mPg,q*11.2,3.5,-3.5)]);
+seed(71);const G1=[],G2=[],G3=[];for(let i=0;i<46;i++){const z=-3.5-rnd()*8.5,x=(rnd()-.5)*11.5;if(Math.abs(x)<1.7&&z>-9)continue;[G1,G2,G3][i%3].push([x,0,z,rnd()*6.28,.92+rnd()*.14])}
+export const gentio=[copies(fig({h:1.42,c1:'#74512f',c2:'#cbb083'}),G1),copies(fig({h:1.38,c1:'#5a4650',c2:'#d8c6a2'}),G2),copies(fig({h:1.45,c1:'#4f6058',c2:'#d9ccb0'}),G3)];
+export const sim=fig({h:1.46,c1:'#9a8a70',c2:'#f1eadb'}),maria=fig({h:1.33,c1:'#3d6187',c2:'#e4e6ea'}),jose=fig({h:1.46,c1:'#6d4a30',c2:'#a98a62'}),nino=baby(1.0);
+export const haz=beam(1.5,2.6,40,[1,.84,.54],0),haz2=beam(.7,1.1,40,[1,.92,.72],0),halo=glow(2.6,[1,.74,.40],0),luzN=new T.PointLight('#ffd592',0,9,1.5),chis=motes(420,[7,6,6],.075,[1,.82,.5]);
+export const aves=[0,1].map(i=>{const d=dove.clone();d.children.slice(7,14).forEach(o=>o.visible=false);d.scale.setScalar(.45);d.children.slice(-2).forEach(a=>a.removeFromParent());for(const g of[1,-1]){const w=new T.Mesh(new T.SphereGeometry(.15,14,10),M({color:'#e9dfd2'}));w.scale.set(1.9,.75,.32);w.position.set(-.08,.03,g*.13);w.rotation.z=-.12;d.add(w)}return d});export const jaula=new T.Group();{for(let i=0;i<14;i++){const a=i/14*6.283,b=new T.Mesh(new T.CylinderGeometry(.012,.012,.44,5),mBm);b.position.set(Math.cos(a)*.27,.22,Math.sin(a)*.22);jaula.add(b)}for(const y of[.0,.44]){const r=new T.Mesh(new T.TorusGeometry(.27,.022,6,24),mBm);r.rotation.x=Math.PI/2;r.scale.y=.82;r.position.y=y;jaula.add(r)}const b=new T.Mesh(new T.CylinderGeometry(.27,.27,.03,20),mBm);b.scale.z=.82;jaula.add(b);aves.forEach((d,i)=>{d.position.set(i?.09:-.10,.17,i?.05:-.05);d.rotation.y=i?2.5:.5;jaula.add(d)});jaula.traverse(o=>o.castShadow=true)}
+export const atrio=setOf(piso(),fach,...gradas,cols,...techos,...gentio,sim,maria,jose,nino,haz,haz2,halo,luzN,chis,jaula);
+// ---------- azotea ----------
+export const simA=fig({h:1.46,c1:'#9a8a70',c2:'#f1eadb'}),hazA=beam(1.2,.5,44,[1,.84,.54],0),hazA2=beam(.6,.3,44,[1,.92,.74],0),haA=glow(2.4,[1,.72,.38],0),lamA=new T.PointLight('#ff9d45',5,8,1.6),llA=glow(.42,[1,.6,.22],1.3);
+const f2=templo();f2.position.set(-1.5,-1.5,-52);f2.scale.setScalar(1.05);lamA.position.set(-2.15,1.42,-.6);llA.position.set(-2.15,1.12,-.75);const lam=new T.Mesh(new T.LatheGeometry([[0,0],[.12,.01],[.16,.06],[.11,.10],[.03,.11]].map(a=>new T.Vector2(...a)),18),M({color:'#a5673e'}));lam.position.set(-2.25,.98,-.8);const lf=new T.Mesh(new T.SphereGeometry(.034,10,8),new T.MeshBasicMaterial({color:new T.Color(12,6,1.6)}));lf.scale.y=1.9;lf.position.set(-2.13,1.12,-.8);
+const adob=M({...stone(8,1024,1024,[206,176,136],.18)},5);seed(91);const ciu=[];for(let i=0;i<34;i++){const z=-9-rnd()*34,x=(rnd()-.5)*(26+(-z)*.7),q=house(2.4+rnd()*2.2,2+rnd()*2.4,2.8,{door:false,light:rnd()<.75});q.position.set(x,-4.4+rnd()*.9+(-z)*.055,z);q.rotation.y=(rnd()-.5)*.6;ciu.push(q)}
+for(let i=0;i<4;i++){const p=palm(1.2+rnd()*.4);p.position.set([-9,7,-4,12][i],-4.6,[-9,-11,-17,-20][i]);ciu.push(p)}
+const banca=box(1.5,.16,.55,mBm,1.5,.52,-1.15),ba2=[box(.12,.5,.45,mBm,.9,.25,-1.15),box(.12,.5,.45,mBm,2.1,.25,-1.15)];
+export const azotea=setOf(box(9,.5,7,adob,0,-.25,1.2),box(9.4,.95,.35,adob,0,.47,-1.9),box(9.6,.14,.5,adob,0,.98,-1.9),box(.35,.95,7,adob,-4.6,.47,1.2),box(.35,.95,7,adob,4.6,.47,1.2),box(.6,.95,.6,adob,-2.25,.48,-.85),lam,lf,lamA,llA,banca,...ba2,f2,...ciu,box(200,1,120,adob,0,-5.4,-60),simA,hazA,hazA2,haA,(q=>{q.position.set(3.4,0,-1.1);return q})(jar(1.05)),(q=>{q.position.set(3.95,0,-.7);return q})(jar(.8,'#9a6440')));
+// ---------- escalinata ----------
+export const NP=16,hp=.26,pz=.62;export const ye=z=>{const i=Math.floor((2.2-z)/pz)+1;return i<=0?0:Math.min(NP,i)*hp};
+const pel=[];for(let i=0;i<NP;i++)pel.push(box(11,hp,pz*(NP-i)+6,mPi,0,hp/2+i*hp,2.2-i*pz-(pz*(NP-i)+6)/2));const top=NP*hp,zt=2.2-NP*pz;
+export const luzP=glow(4.6,[1,.68,.32],0),simE=fig({h:1.46,c1:'#9a8a70',c2:'#f1eadb',staff:true,beard:false}),plP=new T.PointLight('#ffc070',0,22,1.3);luzP.position.set(0,top+3.2,zt-2.4);plP.position.set(0,top+3,zt+.6);
+const mur=[box(9,11,2.4,mPg,-6.9,top+4.4,zt-2.6),box(9,11,2.4,mPg,6.9,top+4.4,zt-2.6),box(5,4.4,2.4,mPg,0,top+8,zt-2.6),box(23,.7,3,mOr,0,top+10.1,zt-2.6),box(.45,6,.6,mOr,-2.5,top+3,zt-1.25),box(.45,6,.6,mOr,2.5,top+3,zt-1.25),box(5.6,.6,.8,mOr,0,top+6,zt-1.2),box(1.1,1.0,14,mPi,-6.0,1.6,-2.6),box(1.1,1.0,14,mPi,6.0,1.6,-2.6)];mur[7].rotation.x=mur[8].rotation.x=.40;mur[7].position.y=mur[8].position.y=2.6;
+const c4=[-3.6,3.6].map(x=>{const c=column(7.4,.5,{cap:'#e6b452'});c.position.set(x,top,zt-.7);return c});seed(17);const pp=[];for(let i=0;i<20;i++){const z=1.4-rnd()*9.5,x=(rnd()<.5?-1:1)*(2.7+rnd()*2.0);if(z>-3)continue;pp.push([x,ye(z),z,Math.PI+(rnd()-.5)*.7,.95+rnd()*.1])}
+export const subida=setOf(piso(),...pel,...mur,...c4,luzP,plP,simE,copies(fig({h:1.4,c1:'#6a4a3a',c2:'#d2bc94'}),pp.slice(0,7)),copies(fig({h:1.36,c1:'#4d5a68',c2:'#dfd2b8'}),pp.slice(7)),(q=>{q.position.set(-7.8,0,3.6);return q})(palm(1.35)),(q=>{q.position.set(8.2,0,2.4);q.rotation.y=2;return q})(palm(1.2)));
