@@ -1,0 +1,214 @@
+{
+ "DUR": 35.9,
+ "L": {
+  "l1": {
+   "at": 0.15,
+   "dur": 4.216
+  },
+  "l2": {
+   "at": 4.816,
+   "dur": 3.128
+  },
+  "l3": {
+   "at": 8.394,
+   "dur": 3.022
+  },
+  "l4": {
+   "at": 11.866,
+   "dur": 2.723
+  },
+  "l5": {
+   "at": 15.039,
+   "dur": 4.711
+  },
+  "l6": {
+   "at": 20.25,
+   "dur": 2.36
+  },
+  "l7": {
+   "at": 23.06,
+   "dur": 3.086
+  },
+  "l8": {
+   "at": 26.846,
+   "dur": 2.446
+  },
+  "l9": {
+   "at": 29.942,
+   "dur": 1.895
+  },
+  "l10": {
+   "at": 32.487,
+   "dur": 2.509
+  }
+ },
+ "subs": [
+  {
+   "a": 0.12,
+   "b": 1.258,
+   "lines": [
+    "*Naamán* se metió"
+   ]
+  },
+  {
+   "a": 1.258,
+   "b": 2.65,
+   "lines": [
+    "*siete veces*",
+    "en este río."
+   ]
+  },
+  {
+   "a": 2.65,
+   "b": 4.726,
+   "lines": [
+    "¿Sabes por qué",
+    "*casi se va*?"
+   ]
+  },
+  {
+   "a": 4.786,
+   "b": 6.725,
+   "lines": [
+    "Era un *general*",
+    "que ganaba batallas,"
+   ]
+  },
+  {
+   "a": 6.725,
+   "b": 8.304,
+   "lines": [
+    "pero tenía *lepra*."
+   ]
+  },
+  {
+   "a": 8.364,
+   "b": 9.875,
+   "lines": [
+    "Una *muchacha cautiva*",
+    "habló"
+   ]
+  },
+  {
+   "a": 9.875,
+   "b": 11.776,
+   "lines": [
+    "de un *profeta*",
+    "en Israel."
+   ]
+  },
+  {
+   "a": 11.836,
+   "b": 13.524,
+   "lines": [
+    "Él llegó con",
+    "*caballos*, *carros*,"
+   ]
+  },
+  {
+   "a": 13.524,
+   "b": 14.949,
+   "lines": [
+    "y mucha *plata*."
+   ]
+  },
+  {
+   "a": 15.009,
+   "b": 16.799,
+   "lines": [
+    "Pero Eliseo",
+    "*ni salió* a verlo."
+   ]
+  },
+  {
+   "a": 16.799,
+   "b": 18.684,
+   "lines": [
+    "Le mandó decir:",
+    "*lávate siete veces*"
+   ]
+  },
+  {
+   "a": 18.684,
+   "b": 20.15,
+   "lines": [
+    "en el *Jordán*."
+   ]
+  },
+  {
+   "a": 20.22,
+   "b": 21.258,
+   "lines": [
+    "Naamán *se enojó*."
+   ]
+  },
+  {
+   "a": 21.258,
+   "b": 22.97,
+   "lines": [
+    "Esperaba",
+    "*algo grande*."
+   ]
+  },
+  {
+   "a": 23.03,
+   "b": 24.264,
+   "lines": [
+    "Sus siervos",
+    "le dijeron:"
+   ]
+  },
+  {
+   "a": 24.264,
+   "b": 26.706,
+   "lines": [
+    "si fuera *difícil*,",
+    "¿no lo harías?"
+   ]
+  },
+  {
+   "a": 26.816,
+   "b": 27.745,
+   "lines": [
+    "Entonces *bajó*."
+   ]
+  },
+  {
+   "a": 27.745,
+   "b": 29.812,
+   "lines": [
+    "Y se metió",
+    "*siete veces*."
+   ]
+  },
+  {
+   "a": 29.912,
+   "b": 30.708,
+   "lines": [
+    "Su piel quedó"
+   ]
+  },
+  {
+   "a": 30.708,
+   "b": 32.357,
+   "lines": [
+    "como la de *un niño*."
+   ]
+  },
+  {
+   "a": 32.457,
+   "b": 33.661,
+   "lines": [
+    "¿Qué cosa *sencilla*"
+   ]
+  },
+  {
+   "a": 33.661,
+   "b": 35.716,
+   "lines": [
+    "te está costando",
+    "*hacer*?"
+   ]
+  }
+ ]
+}
