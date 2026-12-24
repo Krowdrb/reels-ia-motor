@@ -1,0 +1,195 @@
+{
+ "DUR": 34.47,
+ "L": {
+  "l1": {
+   "at": 0.15,
+   "dur": 4.536
+  },
+  "l2": {
+   "at": 5.136,
+   "dur": 3.662
+  },
+  "l3": {
+   "at": 9.248,
+   "dur": 2.147
+  },
+  "l4": {
+   "at": 12.145,
+   "dur": 3.491
+  },
+  "l5": {
+   "at": 16.086,
+   "dur": 3.662
+  },
+  "l6": {
+   "at": 20.198,
+   "dur": 2.83
+  },
+  "l7": {
+   "at": 23.778,
+   "dur": 2.659
+  },
+  "l8": {
+   "at": 26.987,
+   "dur": 3.373
+  },
+  "l9": {
+   "at": 30.91,
+   "dur": 2.659
+  }
+ },
+ "subs": [
+  {
+   "a": 0.12,
+   "b": 1.481,
+   "lines": [
+    "*Seis tinajas* de agua"
+   ]
+  },
+  {
+   "a": 1.481,
+   "b": 2.524,
+   "lines": [
+    "salvaron",
+    "*esta boda*."
+   ]
+  },
+  {
+   "a": 2.524,
+   "b": 5.046,
+   "lines": [
+    "¿Sabes quiénes",
+    "lo supieron *primero*?"
+   ]
+  },
+  {
+   "a": 5.106,
+   "b": 6.644,
+   "lines": [
+    "Era una fiesta",
+    "en *Caná*."
+   ]
+  },
+  {
+   "a": 6.644,
+   "b": 9.158,
+   "lines": [
+    "*Jesús* estaba invitado,",
+    "con su *madre*."
+   ]
+  },
+  {
+   "a": 9.218,
+   "b": 10.184,
+   "lines": [
+    "Y en plena *boda*,"
+   ]
+  },
+  {
+   "a": 10.184,
+   "b": 11.995,
+   "lines": [
+    "se acabó",
+    "*el vino*."
+   ]
+  },
+  {
+   "a": 12.115,
+   "b": 13.93,
+   "lines": [
+    "*María* les dijo",
+    "a los sirvientes:"
+   ]
+  },
+  {
+   "a": 13.93,
+   "b": 15.996,
+   "lines": [
+    "hagan *todo*",
+    "lo que él les diga."
+   ]
+  },
+  {
+   "a": 16.056,
+   "b": 17.887,
+   "lines": [
+    "Jesús mandó",
+    "*llenar* las tinajas."
+   ]
+  },
+  {
+   "a": 17.887,
+   "b": 20.108,
+   "lines": [
+    "Y las llenaron",
+    "*hasta el borde*."
+   ]
+  },
+  {
+   "a": 20.168,
+   "b": 21.866,
+   "lines": [
+    "Luego les pidió",
+    "llevarle *un poco*"
+   ]
+  },
+  {
+   "a": 21.866,
+   "b": 23.628,
+   "lines": [
+    "al *encargado*."
+   ]
+  },
+  {
+   "a": 23.748,
+   "b": 24.493,
+   "lines": [
+    "Él *lo probó*."
+   ]
+  },
+  {
+   "a": 24.493,
+   "b": 25.343,
+   "lines": [
+    "Ya no era *agua*."
+   ]
+  },
+  {
+   "a": 25.343,
+   "b": 26.877,
+   "lines": [
+    "Era el *mejor vino*."
+   ]
+  },
+  {
+   "a": 26.957,
+   "b": 29.116,
+   "lines": [
+    "El encargado *no sabía*",
+    "de dónde venía."
+   ]
+  },
+  {
+   "a": 29.116,
+   "b": 30.8,
+   "lines": [
+    "Los *sirvientes*, sí."
+   ]
+  },
+  {
+   "a": 30.88,
+   "b": 32.103,
+   "lines": [
+    "¿Qué tinaja *vacía*"
+   ]
+  },
+  {
+   "a": 32.103,
+   "b": 34.289,
+   "lines": [
+    "le llevarías hoy",
+    "a *Jesús*?"
+   ]
+  }
+ ]
+}

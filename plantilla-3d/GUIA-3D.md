@@ -20,6 +20,7 @@ Decisión del dueño: **todos los reels, todos los días, en 3D**, con Clawd den
 - **Aldea y desierto (22 dic):** `tent(ancho,fondo,alto,{map:cloth(base,raya)})`, `manger`, `cradle`, `baby` (envuelto, sin rostro), `kneel({lean})` (el torso se inclina con `.userData.up.rotation.x`), `hold(fig,1)` (brazos que sostienen algo), `jar`, `basket`, `straw`, `oak`.
 - **Más piezas (22 dic, noche):** `sleeper` (persona dormida), `carry(fig,baby)` (bebé en brazos), `column(alto,radio)` (templo o palacio).
 - **Más piezas (23 dic):** `roca(ancho,alto,fondo,semilla)`, `alza(fig,k)` y `alzaK(kneel,k)` (brazos en alto), `soldier({h})`, `horse(escala)` con `.userData.go(fase,k)`, `chariot(escala)` con `.userData.roll(ángulo)`, `flames(ancho,alto,capas)` y `ripples(radio)` con `.userData.tick`, `reeds(n,f)` (juncos). Río: `sea.visible=true`, `U.A.value=.03`, y un terreno que baje de 0 en el cauce.
+- **Más piezas (24 dic):** `camel(escala,color,[manta,borla])` con `.userData.go(fase,k)` y asiento en y=2.12 (la película `cuantos-magos` lo usa con jinetes); `estrella(radio)`, estrella con destellos que se puede mover (colócala respecto a la cámara).
 - **Luz y aire:** `glow`, `beam` (haz del cielo; ponlo donde no atraviese un techo), `motes` (chispas o polvo), `mist` (neblina baja). La intensidad va en `.material.uniforms.k.value` o en `.userData.tick(t,k)`.
 - **Multitudes:** `copies(pieza,[[x,y,z,giro,escala],…])` repite tiendas, gente u ovejas casi sin coste; `grains` hace granos sueltos (sube `.count` para que se extiendan). `setOf(...)` agrupa un decorado para encenderlo o apagarlo entero.
 - **Encuadre:** `cam.setViewOffset(W,H,0,OY,W,H)` con `OY` de 150 a 235 sube la escena y deja libre la zona de subtítulos.
@@ -48,11 +49,12 @@ Decisión del dueño: **todos los reels, todos los días, en 3D**, con Clawd den
 
 - Fuego quemado en blanco: `flames` con intensidad .25–.35 y `cLight` a 11–13 para que Clawd no quede a oscuras delante.
 - La cámara de sombras empieza con otros límites: al cambiarla, compara `c.right` y también `c.top`.
+- Todo lo que cambie de escala o de `tick` en un plano se reinicia o se actualiza en cada cuadro (polvo, `scale` de las figuras): `repetible.mjs` lo detecta. Pásalo solo, sin `hoja.sh` a la vez, porque una cierra el navegador de la otra.
 - `mist` cerca de la cámara tapa la escena: no sirve como humo de un altar.
 
 ## Herramientas (`plantilla-3d/herramientas/`)
 `mix.py` = `mix_inicio.py` + la música de la película + `mix_final.py` (la voz queda siempre unos 9 dB por encima). `hoja.sh SLUG t1 t2…` y `hoja-planos.sh SLUG` hacen hojas de fotogramas; `voz-118.sh SLUG` prueba la voz 18 % más larga; `repetible.mjs` (cópialo a la raíz de lemo-opuscar) comprueba que cada cuadro sale igual sin importar el orden; `mezcla-y-portada.sh SLUG`; `guardar.sh SLUG "mensaje"` guarda y agrega a pendientes.txt.
-Películas de referencia: `nacimiento-de-jesus-3d` (noche, interior, gloria), `mana-cuarenta-anos` (multitud, desierto), `sara-madre-a-los-90` (campamento), `jose-cuatro-suenos-3d` (cuarto, pueblo, huellas, Egipto), `simeon-en-brazos` (templo, azotea, escalinata), `setenta-veces-siete-3d` (salón, lago, calle, cárcel), `ebenezer-hasta-aqui` (ejército, tormenta), `naaman-siete-veces` (río, patio, caravana), `horno-de-fuego-cuatro` (fuego, multitud, estatua).
+Películas de referencia: `nacimiento-de-jesus-3d` (noche, interior, gloria), `mana-cuarenta-anos` (multitud, desierto), `sara-madre-a-los-90` (campamento), `jose-cuatro-suenos-3d` (cuarto, pueblo, huellas, Egipto), `simeon-en-brazos` (templo, azotea, escalinata), `setenta-veces-siete-3d` (salón, lago, calle, cárcel), `ebenezer-hasta-aqui` (ejército, tormenta), `naaman-siete-veces` (río, patio, caravana), `horno-de-fuego-cuatro` (fuego, multitud, estatua), `cana-seis-tinajas` (patio de fiesta, agua y vino que se ven dentro de tinajas), `david-siete-hermanos` (pradera, vuelo de cámara entre dos lugares del mismo terreno), `cuantos-magos` (caravana, puerta de Jerusalén, casa por dentro).
 
 ## Revisión en la nube (sin tarjeta gráfica, solo fotogramas)
 `LEMO_ANGLE=swiftshader node core/render/still.mjs films/SLUG 0 3.6 6.5 … --size 1080x1920 --out films/SLUG/out` y lo mismo con `films/SLUG/cover 0`. Siempre a 1080x1920. Mira el cuadro 0, uno por plano, los dos lados de cada corte y el último. El MP4 final solo se hace en la laptop.
