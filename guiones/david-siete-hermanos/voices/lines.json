@@ -1,0 +1,68 @@
+[
+ {
+  "id": "l1",
+  "text": "Dios dijo que no a siete hermanos. ¿Sabes a quién nadie llamó?",
+  "voice": "ef_dora",
+  "speed": 0.95,
+  "lang": "es-419",
+  "rate": "-12%"
+ },
+ {
+  "id": "l2",
+  "text": "El profeta Samuel llegó a Belén para ungir a un rey.",
+  "voice": "ef_dora",
+  "speed": 0.95,
+  "lang": "es-419"
+ },
+ {
+  "id": "l3",
+  "text": "Vio al mayor, tan alto, y pensó: es él.",
+  "voice": "ef_dora",
+  "speed": 0.95,
+  "lang": "es-419"
+ },
+ {
+  "id": "l4",
+  "text": "Pero Dios le dijo: tú miras la apariencia. Yo miro el corazón.",
+  "voice": "ef_dora",
+  "speed": 0.95,
+  "lang": "es-419",
+  "rate": "-26%"
+ },
+ {
+  "id": "l5",
+  "text": "Uno por uno pasaron los siete. Y ninguno era.",
+  "voice": "ef_dora",
+  "speed": 0.95,
+  "lang": "es-419"
+ },
+ {
+  "id": "l6",
+  "text": "¿No tienes más hijos? Falta el menor, dijo su padre. Está con las ovejas.",
+  "voice": "ef_dora",
+  "speed": 0.95,
+  "lang": "es-419"
+ },
+ {
+  "id": "l7",
+  "text": "Entonces trajeron a David. Y Dios dijo: es él.",
+  "voice": "ef_dora",
+  "speed": 0.95,
+  "lang": "es-419",
+  "rate": "-26%"
+ },
+ {
+  "id": "l8",
+  "text": "Samuel lo ungió con aceite, delante de todos sus hermanos.",
+  "voice": "ef_dora",
+  "speed": 0.95,
+  "lang": "es-419"
+ },
+ {
+  "id": "l9",
+  "text": "¿Sientes que nadie te ve? Dios sí te mira.",
+  "voice": "ef_dora",
+  "speed": 0.95,
+  "lang": "es-419"
+ }
+]

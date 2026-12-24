@@ -1,0 +1,198 @@
+{
+ "DUR": 33.76,
+ "L": {
+  "l1": {
+   "at": 0.15,
+   "dur": 3.532
+  },
+  "l2": {
+   "at": 4.132,
+   "dur": 2.996
+  },
+  "l3": {
+   "at": 7.578,
+   "dur": 2.413
+  },
+  "l4": {
+   "at": 10.441,
+   "dur": 3.817
+  },
+  "l5": {
+   "at": 14.808,
+   "dur": 2.616
+  },
+  "l6": {
+   "at": 18.174,
+   "dur": 4.28
+  },
+  "l7": {
+   "at": 22.904,
+   "dur": 3.086
+  },
+  "l8": {
+   "at": 26.54,
+   "dur": 3.32
+  },
+  "l9": {
+   "at": 30.41,
+   "dur": 2.449
+  }
+ },
+ "subs": [
+  {
+   "a": 0.12,
+   "b": 2.063,
+   "lines": [
+    "Dios dijo que *no*",
+    "a *siete hermanos*."
+   ]
+  },
+  {
+   "a": 2.063,
+   "b": 4.042,
+   "lines": [
+    "¿Sabes a quién",
+    "*nadie llamó*?"
+   ]
+  },
+  {
+   "a": 4.102,
+   "b": 5.78,
+   "lines": [
+    "El profeta *Samuel*",
+    "llegó a Belén"
+   ]
+  },
+  {
+   "a": 5.78,
+   "b": 7.488,
+   "lines": [
+    "para ungir",
+    "a *un rey*."
+   ]
+  },
+  {
+   "a": 7.548,
+   "b": 8.996,
+   "lines": [
+    "Vio al *mayor*,",
+    "tan alto,"
+   ]
+  },
+  {
+   "a": 8.996,
+   "b": 10.351,
+   "lines": [
+    "y pensó: *es él*."
+   ]
+  },
+  {
+   "a": 10.411,
+   "b": 11.556,
+   "lines": [
+    "Pero *Dios* le dijo:"
+   ]
+  },
+  {
+   "a": 11.556,
+   "b": 12.854,
+   "lines": [
+    "tú miras",
+    "la *apariencia*."
+   ]
+  },
+  {
+   "a": 12.854,
+   "b": 14.698,
+   "lines": [
+    "Yo miro",
+    "*el corazón*."
+   ]
+  },
+  {
+   "a": 14.778,
+   "b": 16.4,
+   "lines": [
+    "*Uno por uno*",
+    "pasaron los siete."
+   ]
+  },
+  {
+   "a": 16.4,
+   "b": 18.024,
+   "lines": [
+    "Y *ninguno* era."
+   ]
+  },
+  {
+   "a": 18.144,
+   "b": 19.428,
+   "lines": [
+    "¿No tienes",
+    "*más hijos*?"
+   ]
+  },
+  {
+   "a": 19.428,
+   "b": 21.054,
+   "lines": [
+    "Falta *el menor*,",
+    "dijo su padre."
+   ]
+  },
+  {
+   "a": 21.054,
+   "b": 22.814,
+   "lines": [
+    "Está con las *ovejas*."
+   ]
+  },
+  {
+   "a": 22.874,
+   "b": 24.417,
+   "lines": [
+    "Entonces trajeron",
+    "a *David*."
+   ]
+  },
+  {
+   "a": 24.417,
+   "b": 26.43,
+   "lines": [
+    "Y Dios dijo:",
+    "*es él*."
+   ]
+  },
+  {
+   "a": 26.51,
+   "b": 28.17,
+   "lines": [
+    "Samuel lo *ungió*",
+    "con aceite,"
+   ]
+  },
+  {
+   "a": 28.17,
+   "b": 30.3,
+   "lines": [
+    "delante de todos",
+    "*sus hermanos*."
+   ]
+  },
+  {
+   "a": 30.38,
+   "b": 31.727,
+   "lines": [
+    "¿Sientes que",
+    "*nadie te ve*?"
+   ]
+  },
+  {
+   "a": 31.727,
+   "b": 33.579,
+   "lines": [
+    "*Dios* sí te mira."
+   ]
+  }
+ ]
+}

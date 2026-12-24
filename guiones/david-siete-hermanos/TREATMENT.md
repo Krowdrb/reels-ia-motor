@@ -1,0 +1,8 @@
+# David: el que nadie llamó — Tratamiento 3D
+**Fuente:** 1 Samuel 16:1–13. **Subnicho:** Biblia: historias (AT muy famoso + cifra: 7 hermanos). **Fecha:** 4 ene.
+**Estructuras pensadas:** (a) el viaje de Samuel en orden; (b) empezar por la fila de los siete y preguntar quién falta; (c) desde el monte, con David. **Elegida: b.**
+**Gancho (yt-script, hookscore):** **«Dios dijo que no a siete hermanos. ¿Sabes a quién nadie llamó?» 60 (elegido, el más alto del lote)** · «7 hermanos pasaron frente a Samuel. ¿Sabes por qué ninguno fue rey?» 51 · «David no estaba en la fila…», «Samuel buscaba un rey…» y «Buscaban un rey…», menos. Se responde en l6–l7.
+**Arco:** mañana gris-azul, la fila → el más alto → Dios corrige la mirada; la luz se va de la fila y cae en el monte → siete que pasan → el vuelo de la cámara hasta las ovejas → atardecer: llega David → oro. **Bucle:** la misma fila del inicio, ahora con David al lado de Clawd; al repetirse vuelve a faltar.
+**Planos:** 1 la fila; cada hermano se da la vuelta · 2 Samuel llega con el cuerno y sale Isaí · 3 el mayor, desde abajo · 4 un haz sobre Samuel y otro, lejos, sobre el monte · 5 los siete cruzan; **silencio** · 6 Isaí señala y la cámara vuela hasta David · 7 David llega corriendo; luz del cielo · 8 **clímax:** el aceite, delante de los hermanos · 9 como el 1. Clawd está en todos; en el vuelo aparece ya en el monte.
+**Fidelidad:** Eliab era alto (16:7). Parafraseo de 16:7 y 16:11. El texto nombra a tres de los siete; aquí ninguno. No se dice «octavo hijo» (1 Crónicas 2:15 cuenta siete). La novilla y el temor de los ancianos (16:2–5) quedan fuera de la voz. La luz sobre el monte antes de que llegue David es elección de imagen. Dios, solo luz.
+**Portada:** «EL QUE FALTABA».
