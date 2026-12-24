@@ -1,0 +1,164 @@
+{
+ "DUR": 31.55,
+ "L": {
+  "l1": {
+   "at": 0.15,
+   "dur": 3.69
+  },
+  "l2": {
+   "at": 4.29,
+   "dur": 3.726
+  },
+  "l3": {
+   "at": 8.466,
+   "dur": 3.1
+  },
+  "l4": {
+   "at": 12.016,
+   "dur": 3.918
+  },
+  "l5": {
+   "at": 16.634,
+   "dur": 2.958
+  },
+  "l6": {
+   "at": 20.092,
+   "dur": 2.894
+  },
+  "l7": {
+   "at": 23.486,
+   "dur": 4.784
+  },
+  "l8": {
+   "at": 28.82,
+   "dur": 1.827
+  }
+ },
+ "subs": [
+  {
+   "a": 0.12,
+   "b": 1.817,
+   "lines": [
+    "Todos cuentan",
+    "*tres magos*."
+   ]
+  },
+  {
+   "a": 1.817,
+   "b": 4.2,
+   "lines": [
+    "Pero, ¿sabes cuántos",
+    "dice la *Biblia*?"
+   ]
+  },
+  {
+   "a": 4.26,
+   "b": 6.421,
+   "lines": [
+    "Mateo solo escribe",
+    "que venían de *Oriente*,"
+   ]
+  },
+  {
+   "a": 6.421,
+   "b": 8.376,
+   "lines": [
+    "porque vieron",
+    "una *estrella*."
+   ]
+  },
+  {
+   "a": 8.436,
+   "b": 9.862,
+   "lines": [
+    "En *Jerusalén*",
+    "preguntaron"
+   ]
+  },
+  {
+   "a": 9.862,
+   "b": 11.926,
+   "lines": [
+    "por el *rey*",
+    "que había nacido."
+   ]
+  },
+  {
+   "a": 11.986,
+   "b": 14.102,
+   "lines": [
+    "Y la *estrella*",
+    "fue delante de ellos,"
+   ]
+  },
+  {
+   "a": 14.102,
+   "b": 16.494,
+   "lines": [
+    "hasta detenerse",
+    "sobre *una casa*."
+   ]
+  },
+  {
+   "a": 16.604,
+   "b": 18.438,
+   "lines": [
+    "Allí vieron al *niño*",
+    "con María."
+   ]
+  },
+  {
+   "a": 18.438,
+   "b": 19.992,
+   "lines": [
+    "Y *se arrodillaron*."
+   ]
+  },
+  {
+   "a": 20.062,
+   "b": 21.364,
+   "lines": [
+    "Abrieron sus *tesoros*:"
+   ]
+  },
+  {
+   "a": 21.364,
+   "b": 23.386,
+   "lines": [
+    "*oro*, *incienso*,",
+    "y *mirra*."
+   ]
+  },
+  {
+   "a": 23.456,
+   "b": 24.269,
+   "lines": [
+    "*Tres regalos*."
+   ]
+  },
+  {
+   "a": 24.269,
+   "b": 25.992,
+   "lines": [
+    "De ahí viene",
+    "la idea de *los tres*."
+   ]
+  },
+  {
+   "a": 25.992,
+   "b": 28.71,
+   "lines": [
+    "Pero cuántos eran,",
+    "*Mateo no lo dice*."
+   ]
+  },
+  {
+   "a": 28.79,
+   "b": 31.367,
+   "lines": [
+    "Y tú, ¿qué",
+    "le *regalarías* hoy?"
+   ]
+  }
+ ]
+}

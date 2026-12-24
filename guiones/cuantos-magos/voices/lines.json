@@ -1,0 +1,61 @@
+[
+ {
+  "id": "l1",
+  "text": "Todos cuentan tres magos. Pero, ¿sabes cuántos dice la Biblia?",
+  "voice": "ef_dora",
+  "speed": 0.95,
+  "lang": "es-419",
+  "rate": "-12%"
+ },
+ {
+  "id": "l2",
+  "text": "Mateo solo escribe que venían de Oriente, porque vieron una estrella.",
+  "voice": "ef_dora",
+  "speed": 0.95,
+  "lang": "es-419"
+ },
+ {
+  "id": "l3",
+  "text": "En Jerusalén preguntaron por el rey que había nacido.",
+  "voice": "ef_dora",
+  "speed": 0.95,
+  "lang": "es-419"
+ },
+ {
+  "id": "l4",
+  "text": "Y la estrella fue delante de ellos, hasta detenerse sobre una casa.",
+  "voice": "ef_dora",
+  "speed": 0.95,
+  "lang": "es-419"
+ },
+ {
+  "id": "l5",
+  "text": "Allí vieron al niño con María. Y se arrodillaron.",
+  "voice": "ef_dora",
+  "speed": 0.95,
+  "lang": "es-419",
+  "rate": "-26%"
+ },
+ {
+  "id": "l6",
+  "text": "Abrieron sus tesoros: oro, incienso, y mirra.",
+  "voice": "ef_dora",
+  "speed": 0.95,
+  "lang": "es-419",
+  "rate": "-26%"
+ },
+ {
+  "id": "l7",
+  "text": "Tres regalos. De ahí viene la idea de los tres. Pero cuántos eran, Mateo no lo dice.",
+  "voice": "ef_dora",
+  "speed": 0.95,
+  "lang": "es-419"
+ },
+ {
+  "id": "l8",
+  "text": "Y tú, ¿qué le regalarías hoy?",
+  "voice": "ef_dora",
+  "speed": 0.95,
+  "lang": "es-419"
+ }
+]
