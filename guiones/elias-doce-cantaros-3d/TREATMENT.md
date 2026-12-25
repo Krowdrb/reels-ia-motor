@@ -1,0 +1,8 @@
+# Elías y los doce cántaros — Tratamiento 3D
+**Fuente:** 1 Reyes 18:20–39. **Subnicho:** Biblia: datos (personaje famoso + cifra: 12). **Fecha:** 7 ene.
+**Estructuras pensadas:** (a) el duelo en orden; (b) empezar por el agua sobre la leña y volver atrás; (c) solo la cuenta de los cántaros. **Elegida: b.**
+**Gancho (yt-script, hookscore):** «12 cántaros de agua sobre la leña. ¿Por qué Elías la mojó antes de pedir fuego?» 48 · «Elías estaba solo contra 450. ¿Por qué mojó su propia leña?» 47 · «Elías mojó la leña 3 veces antes de pedir fuego…» 47 · dos más, 44. **Elegido: la primera, con el nombre famoso al comienzo** (experimento en curso): «Elías mojó la leña con doce cántaros de agua, antes de pedir fuego. ¿Sabes por qué?». Se responde en l8.
+**Arco:** atardecer y agua → uno contra 450 → un día entero de gritos y silencio → doce piedras → agua tres veces → oración casi a oscuras → **silencio** → fuego → oro. **Bucle:** el altar mojado del inicio.
+**Planos:** 1 el agua cae sobre la leña · 2 la cámara sube y se ven los 450 (son 450 figuras) · 3 el sol cruza el cielo mientras claman; de golpe se quedan quietos · 4 doce piedras, una nota por piedra · 5 tres vueltas de cuatro cántaros, cada una desde otro lado · 6 Elías ora, de espaldas · 7 **clímax:** el fuego · 8 el pueblo postrado · 9 como el 1.
+**Fidelidad:** la ofrenda no se muestra ni se nombra en la voz; sí en la descripción. No se cuenta 18:27–28 (burla y heridas) ni 18:40. «Así, nadie pudo dudar» resume 18:37–39; la descripción aclara que el texto no explica el agua. Dios, solo fuego y luz. Clawd no toca nada.
+**Portada:** «SOLO CONTRA 450».

@@ -1,0 +1,218 @@
+{
+ "DUR": 37.43,
+ "L": {
+  "l1": {
+   "at": 0.15,
+   "dur": 5.091
+  },
+  "l2": {
+   "at": 5.691,
+   "dur": 4.408
+  },
+  "l3": {
+   "at": 10.599,
+   "dur": 3.825
+  },
+  "l4": {
+   "at": 15.174,
+   "dur": 4.024
+  },
+  "l5": {
+   "at": 19.698,
+   "dur": 3.572
+  },
+  "l6": {
+   "at": 23.97,
+   "dur": 1.959
+  },
+  "l7": {
+   "at": 26.679,
+   "dur": 4.302
+  },
+  "l8": {
+   "at": 31.481,
+   "dur": 2.787
+  },
+  "l9": {
+   "at": 34.868,
+   "dur": 1.667
+  }
+ },
+ "subs": [
+  {
+   "a": 0.12,
+   "b": 1.291,
+   "lines": [
+    "*Elías* mojó la leña"
+   ]
+  },
+  {
+   "a": 1.291,
+   "b": 2.716,
+   "lines": [
+    "con *doce cántaros*",
+    "de agua,"
+   ]
+  },
+  {
+   "a": 2.716,
+   "b": 3.989,
+   "lines": [
+    "antes de",
+    "*pedir fuego*."
+   ]
+  },
+  {
+   "a": 3.989,
+   "b": 5.601,
+   "lines": [
+    "¿Sabes *por qué*?"
+   ]
+  },
+  {
+   "a": 5.661,
+   "b": 7.248,
+   "lines": [
+    "En el *Carmelo*",
+    "estaba solo,"
+   ]
+  },
+  {
+   "a": 7.248,
+   "b": 10.499,
+   "lines": [
+    "frente a *450*",
+    "profetas de Baal."
+   ]
+  },
+  {
+   "a": 10.569,
+   "b": 13.017,
+   "lines": [
+    "Ellos clamaron desde",
+    "la *mañana* hasta la *tarde*."
+   ]
+  },
+  {
+   "a": 13.017,
+   "b": 15.024,
+   "lines": [
+    "Y *nadie* respondió."
+   ]
+  },
+  {
+   "a": 15.144,
+   "b": 16.754,
+   "lines": [
+    "Entonces Elías",
+    "levantó un altar"
+   ]
+  },
+  {
+   "a": 16.754,
+   "b": 17.8,
+   "lines": [
+    "con *doce piedras*,"
+   ]
+  },
+  {
+   "a": 17.8,
+   "b": 19.598,
+   "lines": [
+    "y cavó",
+    "una *zanja*."
+   ]
+  },
+  {
+   "a": 19.668,
+   "b": 20.74,
+   "lines": [
+    "*Cuatro* cántaros."
+   ]
+  },
+  {
+   "a": 20.74,
+   "b": 21.418,
+   "lines": [
+    "*Otra vez*."
+   ]
+  },
+  {
+   "a": 21.418,
+   "b": 22.133,
+   "lines": [
+    "Y *otra vez*."
+   ]
+  },
+  {
+   "a": 22.133,
+   "b": 23.83,
+   "lines": [
+    "El agua llenó",
+    "la *zanja*."
+   ]
+  },
+  {
+   "a": 23.94,
+   "b": 24.645,
+   "lines": [
+    "Luego oró:"
+   ]
+  },
+  {
+   "a": 24.645,
+   "b": 26.529,
+   "lines": [
+    "*respóndeme*, Señor."
+   ]
+  },
+  {
+   "a": 26.649,
+   "b": 28.026,
+   "lines": [
+    "Y cayó *fuego*",
+    "del cielo."
+   ]
+  },
+  {
+   "a": 28.026,
+   "b": 29.445,
+   "lines": [
+    "Quemó la leña,",
+    "las *piedras*,"
+   ]
+  },
+  {
+   "a": 29.445,
+   "b": 31.381,
+   "lines": [
+    "y hasta",
+    "secó *el agua*."
+   ]
+  },
+  {
+   "a": 31.451,
+   "b": 32.789,
+   "lines": [
+    "Así, *nadie*",
+    "pudo dudar"
+   ]
+  },
+  {
+   "a": 32.789,
+   "b": 34.748,
+   "lines": [
+    "de *quién*",
+    "había respondido."
+   ]
+  },
+  {
+   "a": 34.838,
+   "b": 37.255,
+   "lines": [
+    "Y tú, ¿qué le estás",
+    "*pidiendo*?"
+   ]
+  }
+ ]
+}
