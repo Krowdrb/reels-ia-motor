@@ -1,5 +1,7 @@
 # Lote 21 dic 2026 – 12 ene 2027 (un reel por día)
 
+Estado al 2026-12-25 08:50: programado hasta el 27 dic. En la laptop no hay renders nuevos desde el 22 dic: **si no se renderiza antes del 28 dic a las 10:00, ese día se queda sin video.** Preparadas y pendientes de render: 12 películas, del 28 dic al 8 ene. Faltan por preparar 4 días: 9 – 12 ene.
+
 Estado al 2026-12-24 09:00: programado hasta el 27 dic. En la laptop no hay renders nuevos desde el 22 dic por la noche. Preparadas y pendientes de render: 9 películas, del 28 dic al 5 ene. Faltan por preparar 7 días: 6 – 12 ene.
 
 Estado al 2026-12-23 09:00: programado hasta el 27 dic. Preparadas y pendientes de render: 6 películas, del 28 dic al 2 ene. Faltan por preparar 10 días: 3 – 12 ene.
@@ -26,7 +28,10 @@ Estado al 2026-12-21 17:30 Bogotá: 5 de 23 días programados (21–25 dic); Jos
 | 3 ene | cana-seis-tinajas (3D) | — | preparado, falta render |
 | 4 ene | david-siete-hermanos (3D) | — | preparado, falta render |
 | 5 ene | cuantos-magos (3D) | — | preparado, falta render |
-| 6 ene en adelante (3D) | propuesta: 6 los magos volvieron por otro camino (reutilizar dunas, camellos, puerta y casa de cuantos-magos) · 7 dato: Elías y los 12 cántaros · 8 historia · 9 dato · 10 Bautismo de Jesús · 11 dato · 12 historia. Candidatos: Lea, Josué y el sol, Jonás, Rut | — | por hacer |
+| 6 ene | magos-otro-camino (3D) | — | preparado, falta render |
+| 7 ene | elias-doce-cantaros-3d (3D) | — | preparado, falta render |
+| 8 ene | josue-sol-detente (3D) | — | preparado, falta render |
+| 9 ene en adelante (3D) | propuesta: 9 dato (Zaqueo y las 4 veces, o Moisés y sus tres vidas de 40 años) · 10 Bautismo de Jesús (fecha fija) · 11 dato · 12 historia. Candidatos: Lea, Jonás, Rut, David y Goliat | — | por hacer |
 
 Si un día pasa sin video, su película pasa al siguiente día libre; nacimiento-de-jesus se queda en el 24.
 
