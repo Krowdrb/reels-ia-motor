@@ -1,0 +1,8 @@
+# Josué y el sol que se detuvo — Tratamiento 3D
+**Fuente:** Josué 10:6–14. **Subnicho:** Biblia: historias (AT, personaje famoso). **Fecha:** 8 ene.
+**Estructuras pensadas:** (a) la batalla en orden; (b) empezar con el brazo en alto y no decir qué pidió; (c) contar un día que no se acaba. **Elegida: b.**
+**Gancho (yt-script, hookscore):** «Josué peleaba contra 5 reyes, y le faltaba día…» 51 (el texto no dice que faltara luz) · «Josué contra 5 reyes, y se le acababa el día…» 45 (igual) · «Josué miró al sol y le dijo: detente…» 41 (regala la respuesta) · dos más, 41 y 38. **Elegido: la primera, corregida para ser fiel:** «Josué tenía cinco reyes en contra, y le pidió a Dios algo imposible. ¿Sabes qué?». Se responde en l6 y l7.
+**Arco:** oro con pregunta → Gabaón rodeada de noche → «no tengas miedo» → la marcha con antorchas → amanecer, huyen → la oración a contraluz → **silencio** → el sol inmóvil → un hombre pequeño en un día enorme. **Bucle:** Josué con el brazo en alto, como al inicio, y la palabra «imposible».
+**Planos:** 1 Josué señala el sol · 2 la cámara baja sobre cinco campamentos, cinco colores · 3 de rodillas entre las tiendas, luz · 4 la columna de antorchas · 5 el valle: caen los estandartes · 6 habla con Dios delante de todos · 7 **clímax:** la cámara se abre, las nubes corren y el sol no se mueve; la luna al otro lado · 8 la cámara baja del ejército a un solo hombre · 9 como el 1.
+**Fidelidad:** la matanza y el granizo (10:10–11) quedan fuera de cuadro; el granizo se nombra en la descripción. No se dice por qué lo pidió, porque el texto no lo dice. Sin ciencia ni «misterio». «Algo imposible» es nuestra manera de decirlo. La pregunta final no promete nada.
+**Portada:** «UN DÍA ÚNICO» (10:14).

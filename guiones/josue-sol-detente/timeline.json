@@ -1,0 +1,193 @@
+{
+ "DUR": 35.66,
+ "L": {
+  "l1": {
+   "at": 0.15,
+   "dur": 4.941
+  },
+  "l2": {
+   "at": 5.541,
+   "dur": 3.534
+  },
+  "l3": {
+   "at": 9.575,
+   "dur": 2.359
+  },
+  "l4": {
+   "at": 12.534,
+   "dur": 2.237
+  },
+  "l5": {
+   "at": 15.271,
+   "dur": 2.766
+  },
+  "l6": {
+   "at": 18.737,
+   "dur": 4.195
+  },
+  "l7": {
+   "at": 23.782,
+   "dur": 3.299
+  },
+  "l8": {
+   "at": 27.731,
+   "dur": 4.28
+  },
+  "l9": {
+   "at": 32.611,
+   "dur": 2.147
+  }
+ },
+ "subs": [
+  {
+   "a": 0.12,
+   "b": 2.195,
+   "lines": [
+    "*Josué* tenía",
+    "*cinco reyes* en contra,"
+   ]
+  },
+  {
+   "a": 2.195,
+   "b": 4.073,
+   "lines": [
+    "y le pidió a Dios",
+    "algo *imposible*."
+   ]
+  },
+  {
+   "a": 4.073,
+   "b": 5.451,
+   "lines": [
+    "¿Sabes *qué*?"
+   ]
+  },
+  {
+   "a": 5.511,
+   "b": 7.702,
+   "lines": [
+    "*Gabaón* estaba rodeada,",
+    "y le pidió ayuda:"
+   ]
+  },
+  {
+   "a": 7.702,
+   "b": 9.475,
+   "lines": [
+    "*no nos abandones*."
+   ]
+  },
+  {
+   "a": 9.545,
+   "b": 10.725,
+   "lines": [
+    "Dios le dijo a Josué:"
+   ]
+  },
+  {
+   "a": 10.725,
+   "b": 12.414,
+   "lines": [
+    "*no tengas miedo*."
+   ]
+  },
+  {
+   "a": 12.504,
+   "b": 14.025,
+   "lines": [
+    "Y él caminó",
+    "*toda la noche*"
+   ]
+  },
+  {
+   "a": 14.025,
+   "b": 15.171,
+   "lines": [
+    "para llegar."
+   ]
+  },
+  {
+   "a": 15.241,
+   "b": 16.237,
+   "lines": [
+    "Llegó *de repente*,"
+   ]
+  },
+  {
+   "a": 16.237,
+   "b": 18.597,
+   "lines": [
+    "y los *cinco ejércitos*",
+    "huyeron."
+   ]
+  },
+  {
+   "a": 18.707,
+   "b": 20.217,
+   "lines": [
+    "Entonces Josué",
+    "habló con *Dios*,"
+   ]
+  },
+  {
+   "a": 20.217,
+   "b": 21.727,
+   "lines": [
+    "delante de todos, y dijo:"
+   ]
+  },
+  {
+   "a": 21.727,
+   "b": 23.612,
+   "lines": [
+    "*sol, detente*."
+   ]
+  },
+  {
+   "a": 23.752,
+   "b": 25.731,
+   "lines": [
+    "Y *el sol se detuvo*",
+    "en medio del cielo,"
+   ]
+  },
+  {
+   "a": 25.731,
+   "b": 27.601,
+   "lines": [
+    "casi *un día entero*."
+   ]
+  },
+  {
+   "a": 27.701,
+   "b": 29.242,
+   "lines": [
+    "*Nunca* hubo",
+    "otro día así,"
+   ]
+  },
+  {
+   "a": 29.242,
+   "b": 29.927,
+   "lines": [
+    "dice el texto:"
+   ]
+  },
+  {
+   "a": 29.927,
+   "b": 32.491,
+   "lines": [
+    "Dios escuchó *la voz*",
+    "de un hombre."
+   ]
+  },
+  {
+   "a": 32.581,
+   "b": 35.478,
+   "lines": [
+    "Y tú, ¿qué *imposible*",
+    "le vas a pedir?"
+   ]
+  }
+ ]
+}

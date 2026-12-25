@@ -1,0 +1,41 @@
+// DECORADOS: la loma y el valle de la batalla, y la ciudad de Gabaón rodeada (Josué 10)
+import {T,V3,S,sm,mix,rnd,seed,stone,cloth,M,nb,fb,terrain,mixc,fig,kneel,oak,house,tent,soldier,torch,glow,beam,motes,copies,setOf,roca} from './kit3d.js';
+const HY=Math.hypot;seed(1012);
+// ---------- la loma y el valle ----------
+export const th=(x,z)=>{const r=HY(x,z),rg=1-Math.abs(2*fb(x*.011+5,z*.011+3)-1);return(fb(x*.16+2,z*.16)-.5)*1.1*sm(5,12,r)+(fb(x*.7,z*.7)-.5)*.06-6.4*sm(-8,-26,z)+3.2*sm(-52,-80,z)+(fb(x*.03,z*.03)-.45)*7*sm(20,55,Math.abs(x))+27*Math.pow(rg,2.2)*sm(85,160,r)};
+const col=(k,sl,y,x,z)=>mixc(mixc([.38,.28,.17],[.57,.44,.27],k).map(v=>v*(.7+.3*sl)),mixc([.16,.17,.07],[.32,.30,.12],k),sm(.38,.66,fb(x*.13+2,z*.13)*.75+fb(x*.9,z*.9+4)*.25)*.6*sm(1.5,6,HY(x,z)));
+const suelo=[terrain(th,col,{n:230,size:56,cz:-10}),terrain((x,z)=>th(x,z)-1.1*(1-sm(24,27,Math.max(Math.abs(x),Math.abs(z+10)))),col,{n:210,size:420,cz:-90,shadow:false})];
+export const put=(g,x,z,r=0,dy=0)=>{g.visible=true;g.position.set(x,th(x,z)+dy,z);g.rotation.set(0,r,0);return g};
+const pasto=(()=>{seed(5);const g=new T.InstancedMesh(new T.ConeGeometry(.022,.34,4),M({color:'#8a8a3c'}),3600),q=new T.Object3D(),c=new T.Color();for(let i=0;i<3600;i++){const a=rnd()*6.283,r=3.4+14*Math.pow(rnd(),.7),x=r*Math.cos(a),z=r*Math.sin(a)-3,s=.5+rnd()*.9;q.position.set(x,th(x,z)+.10*s,z);q.rotation.set((rnd()-.5)*.5,rnd()*6,(rnd()-.5)*.5);q.scale.setScalar(fb(x*.4,z*.4)>.44&&z<1.2?s*.8:.001);q.updateMatrix();g.setMatrixAt(i,q.matrix);g.setColorAt(i,c.setRGB(.7+rnd()*.5,.7+rnd()*.4,.6))}g.receiveShadow=true;S.add(g);return g})();
+export const pena=roca(3.4,1.15,2.6,4);put(pena,.95,-1.5,.3,-.32);export const PY=th(.95,-1.5)+.72;      // la peña donde sube Josué
+seed(33);const arb=[[-7.6,-7,1.4,.6],[9.4,-9.5,1.3,2],[-13,-15,1.2,3]].map(([x,z,s,r])=>put(oak(s),x,z,r)),sue=[[-3.6,1.0,.7,.42],[4.2,.7,.9,.5],[3.2,2.7,.45,.28]].map(([x,z,w,h],i)=>put(roca(w,h,w*.8,20+i,3),x,z,i));
+export const valle=setOf(...suelo,pasto,pena,...arb,...sue);
+// ---------- Josué ----------
+const mCu=M({color:'#8a5a30',roughness:.6}),mBr=M({color:'#d0a050',metalness:.5,roughness:.35});
+const arma=g=>{const p=new T.Mesh(new T.CylinderGeometry(.245,.262,.40,22,1,true),mCu);p.position.y=1.08;p.scale.z=.82;const b=new T.Mesh(new T.CylinderGeometry(.247,.250,.09,22),mBr);b.position.y=.87;b.scale.z=.82;const e=new T.Mesh(new T.CapsuleGeometry(.035,.62,4,8),mCu);e.position.set(-.30,.70,-.02);e.rotation.set(.35,0,-.10);const q=new T.PlaneGeometry(.78,1.15,10,10);q.translate(0,-.575,0);const o=q.attributes.position;for(let i=0;i<o.count;i++){const Y=-o.getY(i);o.setX(i,o.getX(i)*(.60+.45*Y));o.setZ(i,-.18*Y+.05*Math.sin(o.getX(i)*13)*Y+.14*o.getX(i)*o.getX(i))}q.computeVertexNormals();const c=new T.Mesh(q,M({color:'#a33a2c'}));c.position.set(0,1.30,-.235);for(const m of[p,b,e,c]){m.castShadow=m.receiveShadow=true;g.add(m)}return g};
+export const josue=arma(fig({h:1.60,c1:'#2f4a6a',c2:'#e6d6b0'})),josK=kneel({h:1.55,c1:'#2f4a6a',c2:'#e6d6b0',lean:.1});
+// ---------- los hombres de Josué ----------
+const CI=[['#6b4a30','#cbb083'],['#4f5a4a','#d9ccb0'],['#5a4650','#d8c6a2']];
+const mk=(n,s,f)=>{seed(s);const A=[[],[],[]];for(let i=0;i<n;i++){const p=f(i);if(p)A[i%3].push([p[0],th(p[0],p[1])-.03,p[1],p[2],.93+rnd()*.14])}return A},de=(A,o={})=>setOf(A.map((l,i)=>copies(soldier({h:1.48,c1:CI[i][0],c2:CI[i][1],sh:'#9a7038',...o}),l)));
+export const tropa=de(mk(96,41,()=>{const x=(rnd()-.5)*17,z=-3.4-rnd()*6.5;if(Math.abs(x-.6)<2.3&&z>-5.4)return null;return[x,z,Math.PI+(rnd()-.5)*.35]}));
+export const solos=[0,1,2,3,4,5,6,7,8,9].map(i=>soldier({h:1.46+.02*(i%4),c1:CI[i%3][0],c2:CI[i%3][1],sh:'#9a7038'}));
+// la columna de la marcha: se mueve entera a lo largo de z y cada grupo sube con el terreno
+export const teas=[0,1,2,3].map(()=>{const t=torch(5);t.scale.setScalar(.72);return t});
+export const lejos=[];seed(19);for(let i=0;i<34;i++){const g=glow(.55,[1,.52,.18],1);lejos.push(g);S.add(g)}
+// ---------- los cinco ejércitos y sus estandartes ----------
+export const RC=['#a8342c','#2f6f8a','#d09a30','#5a3a78','#3f7a48'];
+const paño=(c,h=3.6)=>{const g=new T.Group(),p=new T.Mesh(new T.CylinderGeometry(.04,.05,h,7),M({color:'#4a3322'}));p.position.y=h/2;const q=new T.PlaneGeometry(1.15,1.5,10,8),o=q.attributes.position;for(let i=0;i<o.count;i++)o.setZ(i,.10*Math.sin(o.getX(i)*6+o.getY(i)*2));q.computeVertexNormals();const t=new T.Mesh(q,M({color:c}));t.position.set(.60,h-.85,0);const e=new T.Mesh(new T.SphereGeometry(.10,10,8),mBr);e.position.y=h+.06;g.add(p,t,e);g.traverse(m=>{m.castShadow=m.receiveShadow=true});g.userData.t=t;S.add(g);return g};
+export const est=RC.map(c=>paño(c,4.2));
+export const reyes=RC.map((c,k)=>{seed(60+k);const L=[],X=(k-2)*6.4;for(let f=0;f<6;f++)for(let i=0;i<7;i++){const x=(i-3)*.82+(rnd()-.5)*.3,z=-f*1.0+(rnd()-.5)*.3;L.push([x,0,z,Math.PI+(rnd()-.5)*.4,.95+rnd()*.12])}const g=copies(soldier({h:1.5,c1:'#3a3034',c2:c,sh:c}),L);g.userData.X=X;return g});
+// ---------- Gabaón ----------
+export const thG=(x,z)=>{const r=HY(x,z+16);return 5.2*sm(15,5.5,r)+(fb(x*.12+3,z*.12)-.5)*1.4*sm(13,20,r)+(fb(x*.7,z*.7)-.5)*.06+22*Math.pow(1-Math.abs(2*fb(x*.012+9,z*.012+2)-1),2.2)*sm(70,150,r)+1.5*Math.exp(-(x*x+(z-5)*(z-5))/9)};
+const m9=M({...stone(9,1024,1024,[202,178,140],.28)},5);for(const k of['map','bumpMap'])m9[k].repeat.set(1.2,1);
+const mur=[];for(let i=0;i<18;i++){const a=i/18*6.283,x=Math.sin(a)*4.9,z=-16+Math.cos(a)*4.9;const b=new T.Mesh(new T.BoxGeometry(1.85,2.5,.5),m9);b.position.set(x,6.1,z);b.rotation.y=a;mur.push(b);for(const q of[-.55,.05,.65]){const c=new T.Mesh(new T.BoxGeometry(.36,.36,.5),m9);c.position.set(x+Math.cos(a)*q,7.5,z-Math.sin(a)*q);c.rotation.y=a;mur.push(c)}if(i%3==0){const t=new T.Mesh(new T.BoxGeometry(1.25,3.7,1.25),m9);t.position.set(x*1.03,6.4,-16+(z+16)*1.03);t.rotation.y=a;mur.push(t)}}{const p=new T.Mesh(new T.PlaneGeometry(1.0,1.7),new T.MeshBasicMaterial({color:new T.Color(1.6,.72,.2)}));p.position.set(.86,5.75,-10.92);p.rotation.y=.175;mur.push(p)}mur.forEach(o=>{o.castShadow=o.receiveShadow=true});
+seed(29);const cas=[];for(let i=0;i<15;i++){const a=rnd()*6.283,r=3.6*Math.sqrt(rnd()),h=house(1.3+rnd()*.7,1.6+rnd()*1.9,1.4,{door:false,light:false});h.position.set(Math.cos(a)*r,5.3+rnd()*.7,-16+Math.sin(a)*r);h.rotation.y=(rnd()-.5)*.5;const w=new T.Mesh(new T.PlaneGeometry(.22,.3),new T.MeshBasicMaterial({color:new T.Color(2.2,.95,.28)}));w.position.set(.2,1.35,.72);h.add(w);cas.push(h)}
+const camp=[],fueg=[];export const fuG=[];RC.forEach((c,k)=>{const a=-1.35+k*.675,R=11.2,x=Math.sin(a)*R,z=-16+Math.cos(a)*R;const e=paño(c,4.4);e.position.set(x,thG(x,z),z);camp.push(e);seed(80+k);const L=[],Tn=[];for(let i=0;i<13;i++){const u=x+(rnd()-.5)*5.2,v=z+(rnd()-.5)*3.4;if(HY(u,v+16)<8)continue;L.push([u,thG(u,v)-.03,v,a+Math.PI+(rnd()-.5)*.6,.95+rnd()*.1])}camp.push(copies(soldier({h:1.45,c1:'#3a3034',c2:c,sh:c}),L));for(const q of[-1,1]){const t=tent(2.6,2.0,1.7,{map:cloth([70,52,40],[...new T.Color(c).toArray().map(v=>Math.round(Math.pow(v,1/2.2)*255))])}),u=x+q*2.5,v=z+2.3;t.position.set(u,thG(u,v)-.04,v);t.rotation.y=a+Math.PI+q*.3;camp.push(t)}const g=glow(1.7,[1,.46,.14],.8);g.position.set(x+.9,thG(x+.9,z+.8)+.45,z+.8);fuG.push(g);camp.push(g)});
+export const luG=[-6,6].map(x=>{const l=new T.PointLight('#ff9444',30,18,1.5);l.position.set(x,3.2,-7);return l});
+export const gabaon=setOf(terrain(thG,col,{n:200,size:60,cz:-10}),terrain((x,z)=>thG(x,z)-1.2*(1-sm(26,29,Math.max(Math.abs(x),Math.abs(z+10)))),col,{n:180,size:420,cz:-90,shadow:false}),...mur,...cas,...camp,...luG);
+// ---------- cielo: el sol y la luna ----------
+const disco=(r,c)=>{const o=new T.Mesh(new T.CircleGeometry(r,64),new T.MeshBasicMaterial({color:c,transparent:true,fog:false,depthWrite:false}));o.renderOrder=-1;S.add(o);return o};
+export const sol=disco(24,new T.Color(7,5.0,2.5)),aura=glow(150,[1,.68,.32],.8),aura2=glow(70,[1,.84,.55],.9),luna=disco(9,new T.Color(1.9,1.9,2.0)),lunaA=glow(34,[.55,.62,.85],.35);
+export const haz=beam(1.5,.6,60,[1,.88,.62],0),polvo=motes(480,[24,7,18],.10,[1,.82,.56]),nube=motes(520,[34,5,10],.30,[.75,.62,.46]),chis=motes(360,[9,7,8],.075,[1,.82,.50]),tol=[tent(4.2,3.2,2.5,{map:cloth([58,72,92],[214,190,130])}),tent(3.4,2.8,2.2)];
