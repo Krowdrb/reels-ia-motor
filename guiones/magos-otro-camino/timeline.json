@@ -1,0 +1,198 @@
+{
+ "DUR": 35.24,
+ "L": {
+  "l1": {
+   "at": 0.15,
+   "dur": 3.939
+  },
+  "l2": {
+   "at": 4.539,
+   "dur": 2.798
+  },
+  "l3": {
+   "at": 7.787,
+   "dur": 5.826
+  },
+  "l4": {
+   "at": 14.113,
+   "dur": 2.787
+  },
+  "l5": {
+   "at": 17.35,
+   "dur": 2.906
+  },
+  "l6": {
+   "at": 21.106,
+   "dur": 3.39
+  },
+  "l7": {
+   "at": 25.096,
+   "dur": 2.552
+  },
+  "l8": {
+   "at": 28.198,
+   "dur": 3.384
+  },
+  "l9": {
+   "at": 32.132,
+   "dur": 2.207
+  }
+ },
+ "subs": [
+  {
+   "a": 0.12,
+   "b": 1.538,
+   "lines": [
+    "*Herodes* esperó",
+    "a los magos,"
+   ]
+  },
+  {
+   "a": 1.538,
+   "b": 2.483,
+   "lines": [
+    "y *nunca volvieron*."
+   ]
+  },
+  {
+   "a": 2.483,
+   "b": 4.449,
+   "lines": [
+    "¿Sabes qué",
+    "los *detuvo*?"
+   ]
+  },
+  {
+   "a": 4.509,
+   "b": 6.412,
+   "lines": [
+    "El rey supo que",
+    "buscaban a un *niño*,"
+   ]
+  },
+  {
+   "a": 6.412,
+   "b": 7.697,
+   "lines": [
+    "y *se turbó*."
+   ]
+  },
+  {
+   "a": 7.757,
+   "b": 8.98,
+   "lines": [
+    "Los llamó",
+    "*en secreto*,"
+   ]
+  },
+  {
+   "a": 8.98,
+   "b": 9.971,
+   "lines": [
+    "y les pidió algo:"
+   ]
+  },
+  {
+   "a": 9.971,
+   "b": 11.66,
+   "lines": [
+    "cuando lo encuentren,",
+    "*avísenme*."
+   ]
+  },
+  {
+   "a": 11.66,
+   "b": 14.013,
+   "lines": [
+    "Yo también",
+    "quiero *adorarlo*."
+   ]
+  },
+  {
+   "a": 14.083,
+   "b": 15.476,
+   "lines": [
+    "Ellos siguieron",
+    "la *estrella*,"
+   ]
+  },
+  {
+   "a": 15.476,
+   "b": 17.26,
+   "lines": [
+    "y encontraron",
+    "al *niño*."
+   ]
+  },
+  {
+   "a": 17.32,
+   "b": 18.366,
+   "lines": [
+    "*Se arrodillaron*,"
+   ]
+  },
+  {
+   "a": 18.366,
+   "b": 20.936,
+   "lines": [
+    "y le dieron *lo mejor*",
+    "que traían."
+   ]
+  },
+  {
+   "a": 21.076,
+   "b": 23.042,
+   "lines": [
+    "Pero *en sueños*",
+    "recibieron un aviso:"
+   ]
+  },
+  {
+   "a": 23.042,
+   "b": 24.976,
+   "lines": [
+    "*no vuelvan*",
+    "a Herodes."
+   ]
+  },
+  {
+   "a": 25.066,
+   "b": 26.342,
+   "lines": [
+    "Y regresaron",
+    "a su tierra"
+   ]
+  },
+  {
+   "a": 26.342,
+   "b": 28.088,
+   "lines": [
+    "por *otro camino*."
+   ]
+  },
+  {
+   "a": 28.168,
+   "b": 29.86,
+   "lines": [
+    "Después de encontrar",
+    "a *Jesús*,"
+   ]
+  },
+  {
+   "a": 29.86,
+   "b": 32.022,
+   "lines": [
+    "ya no siguieron",
+    "la *misma ruta*."
+   ]
+  },
+  {
+   "a": 32.102,
+   "b": 35.059,
+   "lines": [
+    "Y tú, ¿qué *camino*",
+    "necesitas cambiar?"
+   ]
+  }
+ ]
+}

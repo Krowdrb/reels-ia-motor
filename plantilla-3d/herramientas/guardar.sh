@@ -4,4 +4,4 @@ cd $M; grep -qx "$s" pendientes.txt || { tail -c1 pendientes.txt | read -r _ || 
 git add -A; git commit -qm "$2
 
 Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
-Claude-Session: https://claude.ai/code/session_019HMFNheGjjbT2hysKpJjqf"; git pull -q --rebase; git push -q; git log --oneline | head -2; cat pendientes.txt | grep -v '^#'
+Claude-Session: https://claude.ai/code/session_019HMFNiVBaapWm6BEDPcmKh"; git pull -q --rebase; git push -q; git log --oneline | head -2; cat pendientes.txt | grep -v '^#'

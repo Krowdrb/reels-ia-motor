@@ -1,0 +1,8 @@
+# Los magos volvieron por otro camino — Tratamiento 3D
+**Fuente:** Mateo 2:3–12. **Subnicho:** Biblia: historias (Navidad y Reyes). **Fecha:** 6 ene, día de Reyes.
+**Estructuras pensadas:** (a) seguir a los magos en orden; (b) empezar con Herodes, que espera en vano, y volver atrás para saber por qué; (c) contar el sueño primero. **Elegida: b.**
+**Gancho (yt-script, hookscore):** **«Herodes esperó a los magos, y nunca volvieron. ¿Sabes qué los detuvo?» 51 (elegido)** · «Los magos prometieron volver…» 46 (el texto no dice que lo prometieran) · «Herodes les pidió un favor…» 43 · «Un solo sueño cambió la ruta…» 43 (regala la respuesta) · «Los magos vieron al rey Herodes una vez…» 39. Se responde en l6 y l7.
+**Arco:** atardecer inquieto en la terraza → el rey se turba → el trato en secreto junto al fuego → la estrella → la casa vista desde la puerta → **silencio** → el aviso en sueños, solo luz → el cruce de caminos → la caravana en oro. **Bucle:** la terraza del inicio, con el camino vacío.
+**Planos:** 1 Herodes de espaldas mira el camino · 2 se levanta del trono · 3 los magos y el rey, a la luz de un brasero; Clawd escucha · 4 llegan a la casa · 5 la puerta enmarca a los que se arrodillan · 6 el campamento: un haz de luz sobre los que duermen · 7 **clímax:** la cámara sube y se ve que dejan a un lado el camino de Jerusalén · 8 la cresta con el sol detrás · 9 como el 1.
+**Fidelidad:** el texto no da el número ni la ruta, y no dice cuándo fue el sueño (por eso la voz no dice «esa noche»). El aviso se muestra solo con luz. «Casa» (2:11), no establo. La matanza de los niños (2:16) no se cuenta. «Ya no siguieron la misma ruta» repite 2:12; la lección queda como pregunta. Distinto de «¿Cuántos magos había?» (5 ene).
+**Portada:** «EL REY ESPERÓ».

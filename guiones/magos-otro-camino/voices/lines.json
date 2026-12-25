@@ -1,0 +1,68 @@
+[
+ {
+  "id": "l1",
+  "text": "Herodes esperó a los magos, y nunca volvieron. ¿Sabes qué los detuvo?",
+  "voice": "ef_dora",
+  "speed": 0.95,
+  "lang": "es-419",
+  "rate": "-12%"
+ },
+ {
+  "id": "l2",
+  "text": "El rey supo que buscaban a un niño, y se turbó.",
+  "voice": "ef_dora",
+  "speed": 0.95,
+  "lang": "es-419"
+ },
+ {
+  "id": "l3",
+  "text": "Los llamó en secreto, y les pidió algo: cuando lo encuentren, avísenme. Yo también quiero adorarlo.",
+  "voice": "ef_dora",
+  "speed": 0.95,
+  "lang": "es-419"
+ },
+ {
+  "id": "l4",
+  "text": "Ellos siguieron la estrella, y encontraron al niño.",
+  "voice": "ef_dora",
+  "speed": 0.95,
+  "lang": "es-419"
+ },
+ {
+  "id": "l5",
+  "text": "Se arrodillaron, y le dieron lo mejor que traían.",
+  "voice": "ef_dora",
+  "speed": 0.95,
+  "lang": "es-419"
+ },
+ {
+  "id": "l6",
+  "text": "Pero en sueños recibieron un aviso: no vuelvan a Herodes.",
+  "voice": "ef_dora",
+  "speed": 0.95,
+  "lang": "es-419",
+  "rate": "-26%"
+ },
+ {
+  "id": "l7",
+  "text": "Y regresaron a su tierra por otro camino.",
+  "voice": "ef_dora",
+  "speed": 0.95,
+  "lang": "es-419",
+  "rate": "-26%"
+ },
+ {
+  "id": "l8",
+  "text": "Después de encontrar a Jesús, ya no siguieron la misma ruta.",
+  "voice": "ef_dora",
+  "speed": 0.95,
+  "lang": "es-419"
+ },
+ {
+  "id": "l9",
+  "text": "Y tú, ¿qué camino necesitas cambiar?",
+  "voice": "ef_dora",
+  "speed": 0.95,
+  "lang": "es-419"
+ }
+]
