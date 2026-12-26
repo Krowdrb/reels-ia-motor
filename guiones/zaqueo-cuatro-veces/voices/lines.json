@@ -1,0 +1,82 @@
+[
+ {
+  "id": "l1",
+  "text": "Zaqueo prometió devolver cuatro veces lo robado. ¿Sabes qué lo hizo cambiar?",
+  "voice": "ef_dora",
+  "speed": 0.95,
+  "lang": "es-419",
+  "rate": "-12%"
+ },
+ {
+  "id": "l2",
+  "text": "Era rico, cobraba impuestos, y todos lo llamaban pecador.",
+  "voice": "ef_dora",
+  "speed": 0.95,
+  "lang": "es-419"
+ },
+ {
+  "id": "l3",
+  "text": "Quería ver a Jesús, pero era bajito, y la gente lo tapaba.",
+  "voice": "ef_dora",
+  "speed": 0.95,
+  "lang": "es-419"
+ },
+ {
+  "id": "l4",
+  "text": "Entonces corrió, y se subió a un árbol.",
+  "voice": "ef_dora",
+  "speed": 0.95,
+  "lang": "es-419"
+ },
+ {
+  "id": "l5",
+  "text": "Jesús se detuvo, y miró hacia arriba.",
+  "voice": "ef_dora",
+  "speed": 0.95,
+  "lang": "es-419"
+ },
+ {
+  "id": "l6",
+  "text": "Zaqueo, baja. Hoy me quedo en tu casa.",
+  "voice": "ef_dora",
+  "speed": 0.95,
+  "lang": "es-419",
+  "rate": "-26%"
+ },
+ {
+  "id": "l7",
+  "text": "Él bajó feliz, y la gente murmuraba.",
+  "voice": "ef_dora",
+  "speed": 0.95,
+  "lang": "es-419"
+ },
+ {
+  "id": "l8",
+  "text": "Y dijo: doy la mitad de lo que tengo a los pobres.",
+  "voice": "ef_dora",
+  "speed": 0.95,
+  "lang": "es-419"
+ },
+ {
+  "id": "l9",
+  "text": "Y si robé, devuelvo cuatro veces más.",
+  "voice": "ef_dora",
+  "speed": 0.95,
+  "lang": "es-419",
+  "rate": "-26%"
+ },
+ {
+  "id": "l10",
+  "text": "Hoy llegó la salvación a esta casa, dijo Jesús.",
+  "voice": "ef_dora",
+  "speed": 0.95,
+  "lang": "es-419"
+ },
+ {
+  "id": "l11",
+  "text": "¿Desde qué árbol te está llamando a ti?",
+  "voice": "ef_dora",
+  "speed": 0.95,
+  "lang": "es-419"
+ }
+]

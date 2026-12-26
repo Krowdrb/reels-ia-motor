@@ -1,0 +1,183 @@
+{
+ "DUR": 36.67,
+ "L": {
+  "l1": {
+   "at": 0.15,
+   "dur": 4.28
+  },
+  "l2": {
+   "at": 4.88,
+   "dur": 3.482
+  },
+  "l3": {
+   "at": 8.812,
+   "dur": 3.214
+  },
+  "l4": {
+   "at": 12.476,
+   "dur": 2.294
+  },
+  "l5": {
+   "at": 15.32,
+   "dur": 2.254
+  },
+  "l6": {
+   "at": 18.324,
+   "dur": 2.192
+  },
+  "l7": {
+   "at": 21.116,
+   "dur": 2.254
+  },
+  "l8": {
+   "at": 23.87,
+   "dur": 2.702
+  },
+  "l9": {
+   "at": 26.972,
+   "dur": 2.339
+  },
+  "l10": {
+   "at": 29.961,
+   "dur": 2.958
+  },
+  "l11": {
+   "at": 33.469,
+   "dur": 2.298
+  }
+ },
+ "subs": [
+  {
+   "a": 0.12,
+   "b": 2.688,
+   "lines": [
+    "*Zaqueo* prometió devolver",
+    "*cuatro veces* lo robado."
+   ]
+  },
+  {
+   "a": 2.688,
+   "b": 4.79,
+   "lines": [
+    "¿Sabes qué",
+    "*lo hizo cambiar*?"
+   ]
+  },
+  {
+   "a": 4.85,
+   "b": 6.661,
+   "lines": [
+    "Era *rico*,",
+    "cobraba *impuestos*,"
+   ]
+  },
+  {
+   "a": 6.661,
+   "b": 8.722,
+   "lines": [
+    "y todos lo llamaban",
+    "*pecador*."
+   ]
+  },
+  {
+   "a": 8.782,
+   "b": 9.875,
+   "lines": [
+    "Quería *ver a Jesús*,"
+   ]
+  },
+  {
+   "a": 9.875,
+   "b": 12.386,
+   "lines": [
+    "pero era *bajito*,",
+    "y la gente lo tapaba."
+   ]
+  },
+  {
+   "a": 12.446,
+   "b": 15.21,
+   "lines": [
+    "Entonces corrió,",
+    "y *se subió a un árbol*."
+   ]
+  },
+  {
+   "a": 15.29,
+   "b": 18.174,
+   "lines": [
+    "*Jesús se detuvo*,",
+    "y miró hacia arriba."
+   ]
+  },
+  {
+   "a": 18.294,
+   "b": 19.215,
+   "lines": [
+    "*Zaqueo*, baja."
+   ]
+  },
+  {
+   "a": 19.215,
+   "b": 20.996,
+   "lines": [
+    "Hoy me quedo",
+    "en *tu casa*."
+   ]
+  },
+  {
+   "a": 21.086,
+   "b": 23.77,
+   "lines": [
+    "Él bajó *feliz*,",
+    "y la gente murmuraba."
+   ]
+  },
+  {
+   "a": 23.84,
+   "b": 25.623,
+   "lines": [
+    "Y dijo: doy *la mitad*",
+    "de lo que tengo"
+   ]
+  },
+  {
+   "a": 25.623,
+   "b": 26.892,
+   "lines": [
+    "a *los pobres*."
+   ]
+  },
+  {
+   "a": 26.942,
+   "b": 29.831,
+   "lines": [
+    "Y si robé, devuelvo",
+    "*cuatro veces más*."
+   ]
+  },
+  {
+   "a": 29.931,
+   "b": 32.002,
+   "lines": [
+    "Hoy llegó *la salvación*",
+    "a esta casa,"
+   ]
+  },
+  {
+   "a": 32.002,
+   "b": 33.359,
+   "lines": [
+    "dijo Jesús."
+   ]
+  },
+  {
+   "a": 33.439,
+   "b": 36.487,
+   "lines": [
+    "¿Desde *qué árbol*",
+    "te está llamando a ti?"
+   ]
+  }
+ ]
+}

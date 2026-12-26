@@ -1,0 +1,8 @@
+# Zaqueo: cuatro veces — Tratamiento 3D
+**Fuente:** Lucas 19:1–10. **Subnicho:** Biblia: datos (personaje famoso + cifra; Vida de Jesús). **Fecha:** 11 ene.
+**Estructuras pensadas:** (a) el relato en orden desde la mesa de impuestos; (b) empezar en la rama con la promesa y contar qué la causó; (c) solo la casa. **Elegida: b.**
+**Gancho (cinco opciones pasadas por hookscore):** «Zaqueo prometió devolver cuatro veces lo robado. ¿Sabes qué lo hizo cambiar?» (elegida: nombre, cifra y pregunta) · «…el más rico de Jericó, y se subió a un árbol. ¿Por qué?» («el más rico» no está en el texto) · «…regaló la mitad de todo en un solo día» (lo promete, no se cuenta la entrega) · «Todos odiaban a Zaqueo…» (exagera) · «…devolvió 4 veces lo que robó, y nadie se lo pidió» (igual). Se responde en l6: lo llamó por su nombre.
+**Arco:** la rama al atardecer → la mesa de monedas → no alcanza a ver → corre y sube → Jesús se detiene → **silencio** → «Zaqueo, baja» → camino a casa → la mitad → cuatro columnas de monedas → **silencio** → la casa encendida → la rama. **Bucle:** misma rama y misma cámara; al final el lugar junto a Clawd está vacío, y al volver a empezar está Zaqueo.
+**Planos:** 1 la rama · 2 la mesa · 3 el muro de gente · 4 la cámara sube con él · 5 desde arriba · 6 **clímax:** desde atrás de Jesús, el brazo en alto · 7 el camino · 8 la mesa de la casa · 9 las monedas suben · 10 la casa desde la calle · 11 la rama vacía.
+**Fidelidad:** en el texto es una condición: «si en algo he defraudado a alguien»; la voz dice «si robé» y la descripción lleva la frase completa. «Todos» murmuraban (19:7). No se dice cuánto dinero era. Jesús, de espaldas, de lejos o con luz en lugar de rostro.
+**Portada:** «BAJA DEL ÁRBOL».
