@@ -1,0 +1,8 @@
+# Moisés: tres vidas de cuarenta años — Tratamiento 3D
+**Fuente:** Hechos 7:20–36; Éxodo 2:11–15; 3:1–10; 7:7; Deuteronomio 34:1–7. **Subnicho:** Biblia: datos (personaje famoso + cifra). **Fecha:** 9 ene.
+**Estructuras pensadas:** (a) biografía en orden desde el Nilo; (b) empezar al final, en el Nebo, y contar tres tramos de cuarenta; (c) solo la zarza. **Elegida: b.**
+**Gancho (cinco opciones pasadas por hookscore):** «Moisés vivió ciento veinte años. ¿Sabes a qué edad lo llamó Dios?» (elegida: cifra, pregunta directa y no regala la respuesta) · «…tres vidas de cuarenta años. ¿En cuál lo llamó Dios?» · «…esperó ochenta años para oír su nombre» (regala la cifra) · «…su misión no empezó hasta los 80» (igual) · «…40 años escondido. ¿Qué lo encontró?». Se responde en l7.
+**Arco:** amanecer en la cumbre → oro del palacio → azul de la huida → campo abierto → anochece, la zarza → **silencio** → su nombre → todo se abre → amanecer con el pueblo → **silencio** → el Nebo. **Bucle:** misma cumbre y misma cámara que al inicio.
+**Planos:** 1 Nebo, la tierra abajo · 2 columnas, Nilo y pirámides · 3 corre por la cresta de una duna · 4 pastor; el sol cruza el cielo · 5 la zarza arde y sigue verde · 6 **clímax:** de rodillas, sandalias quitadas, haz de luz · 7 la cámara se aleja, la montaña crece · 8 la columna del pueblo por el valle · 9 y 10 el Nebo.
+**Fidelidad:** la muerte del egipcio se dice y no se muestra. A Dios, solo luz. «No era tarde» es nuestra lección, no una cita. No se afirma que Moisés entrara en la tierra: la descripción aclara que solo la vio.
+**Portada:** «NO ERA TARDE».

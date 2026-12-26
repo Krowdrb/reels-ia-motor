@@ -1,0 +1,184 @@
+{
+ "DUR": 35.19,
+ "L": {
+  "l1": {
+   "at": 0.15,
+   "dur": 4.131
+  },
+  "l2": {
+   "at": 4.731,
+   "dur": 3.619
+  },
+  "l3": {
+   "at": 8.8,
+   "dur": 2.819
+  },
+  "l4": {
+   "at": 12.119,
+   "dur": 3.15
+  },
+  "l5": {
+   "at": 15.769,
+   "dur": 2.979
+  },
+  "l6": {
+   "at": 19.498,
+   "dur": 2.723
+  },
+  "l7": {
+   "at": 22.821,
+   "dur": 1.721
+  },
+  "l8": {
+   "at": 25.142,
+   "dur": 4.366
+  },
+  "l9": {
+   "at": 30.058,
+   "dur": 1.546
+  },
+  "l10": {
+   "at": 32.104,
+   "dur": 2.19
+  }
+ },
+ "subs": [
+  {
+   "a": 0.12,
+   "b": 2.268,
+   "lines": [
+    "*Moisés* vivió",
+    "*ciento veinte años*."
+   ]
+  },
+  {
+   "a": 2.268,
+   "b": 4.641,
+   "lines": [
+    "¿Sabes *a qué edad*",
+    "lo llamó Dios?"
+   ]
+  },
+  {
+   "a": 4.701,
+   "b": 6.076,
+   "lines": [
+    "Los *primeros cuarenta*"
+   ]
+  },
+  {
+   "a": 6.076,
+   "b": 8.71,
+   "lines": [
+    "creció en Egipto,",
+    "en *la casa del faraón*."
+   ]
+  },
+  {
+   "a": 8.77,
+   "b": 9.954,
+   "lines": [
+    "Un día *mató a un hombre*"
+   ]
+  },
+  {
+   "a": 9.954,
+   "b": 12.019,
+   "lines": [
+    "por defender a otro,",
+    "y *huyó*."
+   ]
+  },
+  {
+   "a": 12.089,
+   "b": 13.538,
+   "lines": [
+    "Los *siguientes cuarenta*,"
+   ]
+  },
+  {
+   "a": 13.538,
+   "b": 15.669,
+   "lines": [
+    "cuidó *ovejas*",
+    "en el desierto."
+   ]
+  },
+  {
+   "a": 15.739,
+   "b": 17.586,
+   "lines": [
+    "Hasta que vio",
+    "una *zarza* que ardía,"
+   ]
+  },
+  {
+   "a": 17.586,
+   "b": 19.348,
+   "lines": [
+    "y *no se consumía*."
+   ]
+  },
+  {
+   "a": 19.468,
+   "b": 20.993,
+   "lines": [
+    "Y Dios lo llamó",
+    "por *su nombre*:"
+   ]
+  },
+  {
+   "a": 20.993,
+   "b": 22.701,
+   "lines": [
+    "*Moisés, Moisés*."
+   ]
+  },
+  {
+   "a": 22.791,
+   "b": 25.022,
+   "lines": [
+    "Ya tenía *ochenta años*."
+   ]
+  },
+  {
+   "a": 25.112,
+   "b": 26.553,
+   "lines": [
+    "Y los *últimos cuarenta*,"
+   ]
+  },
+  {
+   "a": 26.553,
+   "b": 27.906,
+   "lines": [
+    "caminó con",
+    "*todo un pueblo*,"
+   ]
+  },
+  {
+   "a": 27.906,
+   "b": 29.948,
+   "lines": [
+    "hacia la",
+    "*tierra prometida*."
+   ]
+  },
+  {
+   "a": 30.028,
+   "b": 32.004,
+   "lines": [
+    "Para Dios,",
+    "*no era tarde*."
+   ]
+  },
+  {
+   "a": 32.074,
+   "b": 35.014,
+   "lines": [
+    "Y tú, ¿para qué crees",
+    "que *ya es tarde*?"
+   ]
+  }
+ ]
+}
