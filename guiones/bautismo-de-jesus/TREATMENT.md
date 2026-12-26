@@ -1,0 +1,9 @@
+# El Bautismo de Jesús — Tratamiento 3D
+**Fuente:** Mateo 3:1–17; Marcos 1:7–11 (evangelio del día); Lucas 3:21–23. **Subnicho:** Biblia: historias (Vida de Jesús). **Fecha:** 10 ene, Bautismo del Señor.
+**Estructuras pensadas:** (a) la vida de Juan hasta el río; (b) empezar con Jesús ya en el agua y Juan que no quiere; (c) solo la voz del cielo. **Elegida: b.**
+**Gancho (cinco opciones pasadas por hookscore):** «Jesús tenía unos treinta años cuando entró en este río. ¿Sabes por qué Juan no quería?» (elegida: nombre, cifra y pregunta) · «Juan bautizó a todos, pero a Jesús le dijo que no» («a todos» no es exacto, Lc 7:30) · «Jesús caminó desde Galilea… y Juan le dijo que no» (sin pregunta) · «Un solo hombre pidió el bautismo y Juan se negó» (falso: rechazó también a otros en Mt 3:7) · «Jesús tenía 30 años y Juan no quiso bautizarlo» («unos treinta»). Se responde en l5.
+**Arco:** amanecer dorado → día con gente → atardecer, la promesa → llega Jesús → cielo gris, Juan se resiste → el agua → **silencio** → se abre el cielo → la paloma → la voz → la misma orilla. **Bucle:** Jesús entrando en el río, misma cámara; «si llegara hoy a tu orilla».
+**Planos:** 1 Jesús en el agua, Juan espera · 2 la fila y un bautizo · 3 Juan de lejos, ante la multitud · 4 Jesús baja a la orilla, a contraluz · 5 Juan, la mano en el pecho · 6 Jesús responde, Juan inclina la cabeza · 7 se sumerge · 8 **clímax:** se abre el cielo · 9 la paloma baja · 10 la cámara sube con la luz · 11 como el 1.
+**Fidelidad:** Jesús de espaldas o de perfil, sin rostro; a Dios, solo luz. La paloma, como la describe el texto. Neutral entre iglesias: no se entra en la forma del bautismo ni en doctrina; la descripción lleva la razón que da el texto («cumplir toda justicia»). «¿Qué le dirías?» es pregunta nuestra.
+**Decorado nuevo:** el río corre hacia el fondo (en Naamán cruza el cuadro).
+**Portada:** «CIELO ABIERTO».

@@ -1,0 +1,201 @@
+{
+ "DUR": 37.15,
+ "L": {
+  "l1": {
+   "at": 0.15,
+   "dur": 5.133
+  },
+  "l2": {
+   "at": 5.733,
+   "dur": 3.043
+  },
+  "l3": {
+   "at": 9.226,
+   "dur": 2.994
+  },
+  "l4": {
+   "at": 12.72,
+   "dur": 2.296
+  },
+  "l5": {
+   "at": 15.516,
+   "dur": 2.802
+  },
+  "l6": {
+   "at": 18.818,
+   "dur": 3.214
+  },
+  "l7": {
+   "at": 22.532,
+   "dur": 1.647
+  },
+  "l8": {
+   "at": 25.129,
+   "dur": 1.869
+  },
+  "l9": {
+   "at": 27.548,
+   "dur": 2.595
+  },
+  "l10": {
+   "at": 30.743,
+   "dur": 2.444
+  },
+  "l11": {
+   "at": 33.887,
+   "dur": 2.364
+  }
+ },
+ "subs": [
+  {
+   "a": 0.12,
+   "b": 1.763,
+   "lines": [
+    "*Jesús* tenía",
+    "unos *treinta años*"
+   ]
+  },
+  {
+   "a": 1.763,
+   "b": 3.2,
+   "lines": [
+    "cuando entró",
+    "en *este río*."
+   ]
+  },
+  {
+   "a": 3.2,
+   "b": 5.643,
+   "lines": [
+    "¿Sabes por qué",
+    "*Juan no quería*?"
+   ]
+  },
+  {
+   "a": 5.703,
+   "b": 7.529,
+   "lines": [
+    "Al *Jordán* llegaba",
+    "mucha gente,"
+   ]
+  },
+  {
+   "a": 7.529,
+   "b": 9.136,
+   "lines": [
+    "y *Juan* la bautizaba."
+   ]
+  },
+  {
+   "a": 9.196,
+   "b": 9.795,
+   "lines": [
+    "Decía:"
+   ]
+  },
+  {
+   "a": 9.795,
+   "b": 12.62,
+   "lines": [
+    "detrás de mí viene uno",
+    "*más poderoso que yo*."
+   ]
+  },
+  {
+   "a": 12.69,
+   "b": 15.416,
+   "lines": [
+    "Y un día *llegó Jesús*,",
+    "desde Galilea."
+   ]
+  },
+  {
+   "a": 15.486,
+   "b": 16.271,
+   "lines": [
+    "Juan le dijo:"
+   ]
+  },
+  {
+   "a": 16.271,
+   "b": 18.718,
+   "lines": [
+    "*yo* necesito",
+    "que *tú* me bautices."
+   ]
+  },
+  {
+   "a": 18.788,
+   "b": 19.816,
+   "lines": [
+    "Jesús respondió:"
+   ]
+  },
+  {
+   "a": 19.816,
+   "b": 20.974,
+   "lines": [
+    "*déjalo así* por ahora."
+   ]
+  },
+  {
+   "a": 20.974,
+   "b": 22.432,
+   "lines": [
+    "Y Juan *aceptó*."
+   ]
+  },
+  {
+   "a": 22.502,
+   "b": 24.939,
+   "lines": [
+    "Jesús *entró en el agua*."
+   ]
+  },
+  {
+   "a": 25.099,
+   "b": 27.438,
+   "lines": [
+    "Y al salir,",
+    "*el cielo se abrió*."
+   ]
+  },
+  {
+   "a": 27.518,
+   "b": 30.623,
+   "lines": [
+    "El *Espíritu de Dios* bajó",
+    "como una paloma."
+   ]
+  },
+  {
+   "a": 30.713,
+   "b": 31.642,
+   "lines": [
+    "Y *una voz* dijo:"
+   ]
+  },
+  {
+   "a": 31.642,
+   "b": 33.747,
+   "lines": [
+    "este es *mi Hijo amado*."
+   ]
+  },
+  {
+   "a": 33.857,
+   "b": 35.157,
+   "lines": [
+    "Si llegara hoy",
+    "a *tu orilla*,"
+   ]
+  },
+  {
+   "a": 35.157,
+   "b": 36.971,
+   "lines": [
+    "¿qué *le dirías*?"
+   ]
+  }
+ ]
+}
