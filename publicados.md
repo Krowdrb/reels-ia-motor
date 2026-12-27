@@ -63,3 +63,4 @@
 | 2026-12-27 | jose-cuatro-suenos-3d | Biblia: datos | Mateo 1:18–25; 2:13–23 | clawd-3d | render en laptop | facebook, tiktok, youtube | programado 28 dic 2026 18:00 Bogotá |
 | 2026-12-27 | simeon-en-brazos | Biblia: historias | Lucas 2:22–35 | clawd-3d | render en laptop | facebook, tiktok, youtube | programado 29 dic 2026 10:00 Bogotá |
 | 2026-12-27 | setenta-veces-siete-3d | Biblia: datos | Mateo 18:21–35 | clawd-3d | render en laptop | facebook, tiktok, youtube | programado 30 dic 2026 10:00 Bogotá |
+| 2026-12-27 | ebenezer-hasta-aqui | Biblia: historias | 1 Samuel 7:2–12 | clawd-3d | render en laptop | facebook, tiktok, youtube | programado 31 dic 2026 10:00 Bogotá |

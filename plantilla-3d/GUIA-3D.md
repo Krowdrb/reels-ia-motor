@@ -64,6 +64,7 @@ Decisión del dueño: **todos los reels, todos los días, en 3D**, con Clawd den
 
 - Planos sin cielo (interior, bajo el agua): llama igual a `mood()` al empezar cada cuadro; si no, heredan la tormenta o el relámpago del plano anterior y `repetible.mjs` falla.
 - Un ojo hecho con esfera completa se ve por dentro de la boca abierta: usa media esfera hacia fuera.
+- Agua cuadriculada como baldosas solo en la laptop (27 dic, `naaman-siete-veces`): el ruido con `fract(p*123.34…)` no da el mismo valor en celdas vecinas en la GTX, y la nube no lo muestra. Todo ruido por celdas de un shader usa la versión con enteros (`hi` en el kit). Al revisar un MP4 con agua, amplía la superficie.
 
 ## Herramientas (`plantilla-3d/herramientas/`)
 `mix.py` = `mix_inicio.py` + la música de la película + `mix_final.py` (la voz queda siempre unos 9 dB por encima). `hoja.sh SLUG t1 t2…` y `hoja-planos.sh SLUG` hacen hojas de fotogramas; `voz-118.sh SLUG` prueba la voz 18 % más larga; `repetible.mjs` (cópialo a la raíz de lemo-opuscar) comprueba que cada cuadro sale igual sin importar el orden; `mezcla-y-portada.sh SLUG`; `cortes.sh SLUG` hace la hoja del primer cuadro tras cada corte; `nueva.py` crea la carpeta con guion, reloj, descripción y portada; `guardar.sh SLUG "mensaje"` guarda y agrega a pendientes.txt.

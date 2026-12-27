@@ -1,5 +1,7 @@
 # Lote 21 dic 2026 – 12 ene 2027 (un reel por día)
 
+Estado al 2026-12-27 09:45: el dueño paró el render por falta de cargador. Programado hasta el 31 dic. Faltan 12 días por renderizar, del 1 al 12 ene, y deben salir antes de su guardia del 30 dic. Naamán (1 ene) ya tiene MP4, pero el agua sale cuadriculada en la GTX 1650: corregido en el kit y marcado «rehacer».
+
 Estado al 2026-12-27 09:12: render en marcha en la laptop desde las 08:37 (unos 9 min por película). Programado hasta el 30 dic. Faltan por renderizar 13: del 31 dic al 12 ene.
 
 Estado al 2026-12-27 08:40: programado hasta hoy (27 dic). Sin renders nuevos en la laptop desde el 22 dic: **si no se renderiza antes del 28 dic a las 10:00, ese día se queda sin video.** Las 16 películas del 28 dic al 12 ene están preparadas y pendientes de render: no falta preparar ninguna. Deben renderizarse antes de la guardia del 30 dic.
@@ -28,8 +30,8 @@ Estado al 2026-12-21 17:30 Bogotá: 5 de 23 días programados (21–25 dic); Jos
 | 28 dic | jose-cuatro-suenos-3d (3D) | 18:00 | programado en Metricool |
 | 29 dic | simeon-en-brazos (3D) | 10:00 | programado en Metricool |
 | 30 dic | setenta-veces-siete-3d (3D) | 10:00 | programado en Metricool |
-| 31 dic | ebenezer-hasta-aqui (3D) | — | preparado, falta render |
-| 1 ene | naaman-siete-veces (3D) | — | preparado, falta render |
+| 31 dic | ebenezer-hasta-aqui (3D) | 10:00 | programado en Metricool |
+| 1 ene | naaman-siete-veces (3D) | — | rehacer: agua cuadriculada en el primer render |
 | 2 ene | horno-de-fuego-cuatro (3D) | — | preparado, falta render |
 | 3 ene | cana-seis-tinajas (3D) | — | preparado, falta render |
 | 4 ene | david-siete-hermanos (3D) | — | preparado, falta render |

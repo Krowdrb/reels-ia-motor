@@ -13,7 +13,8 @@ export const WV=[[.35,40,1.45],[1.25,25,.85],[-.45,16,.5],[2.1,10,.26],[.8,6,.13
 export const hgt=(x,z,t,A,n=3)=>{let y=0;for(let i=0;i<n;i++){const w=WV[i];y+=A*w.h*Math.sin(w.k*(w.x*x+w.z*z)-w.w*t)}return y};
 export const U={t:{value:0},A:{value:1},storm:{value:1},flash:{value:0},sun:{value:new V3(-.80,.10,-.52).normalize()},bolt:{value:new V3(-.7,.35,-.55).normalize()},lamp:{value:new V3()},lampI:{value:1},cam:{value:new V3()},arkY:{value:0},ct:{value:0},day:{value:1},gray:{value:0},blue:{value:0},wl:{value:0},ship:{value:0},night:{value:0},star:{value:0},rbw:{value:0},rbd:{value:new V3(-.42,-.16,-.88).normalize()}};
 const NOISE=`float h2(vec2 p){p=fract(p*vec2(123.34,456.21));p+=dot(p,p+45.32);return fract(p.x*p.y);}
-float vn(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(h2(i),h2(i+vec2(1,0)),f.x),mix(h2(i+vec2(0,1)),h2(i+vec2(1,1)),f.x),f.y);}
+float hi(vec2 p){uvec2 q=uvec2(ivec2(p))*uvec2(1597334673u,3812015801u);uint n=(q.x^q.y)*1597334673u;return float(n>>8)/16777216.;} // con enteros: en la GTX el decimal dejaba costuras de baldosa en el agua
+float vn(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(hi(i),hi(i+vec2(1,0)),f.x),mix(hi(i+vec2(0,1)),hi(i+vec2(1,1)),f.x),f.y);}
 float fbm(vec2 p){float a=.5,s=0.;for(int i=0;i<5;i++){s+=a*vn(p);p=mat2(1.6,1.2,-1.2,1.6)*p;a*=.5;}return s;}`;
 const SKY=`uniform float storm,flash,t,day,gray,blue,night;uniform vec3 sun,bolt;
 vec3 skyBase(vec3 d){float y=max(d.y,0.);float s=max(dot(d,sun),0.);
