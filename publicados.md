@@ -60,3 +60,6 @@
 | 2026-12-22 | nacimiento-de-jesus-3d | Biblia: historias | Lucas 2:1–20 | clawd-3d | reemplaza la versión en papel, mismo post | facebook, tiktok, youtube | programado 24 dic 2026 18:00 Bogotá |
 | 2026-12-22 | mana-cuarenta-anos | Biblia: datos | Éxodo 16 | clawd-3d | render en laptop | facebook, tiktok, youtube | programado 26 dic 2026 10:00 Bogotá |
 | 2026-12-22 | sara-madre-a-los-90 | Biblia: datos | Génesis 17:17; 21:1–7 | clawd-3d | render en laptop | facebook, tiktok, youtube | programado 27 dic 2026 10:00 Bogotá |
+| 2026-12-27 | jose-cuatro-suenos-3d | Biblia: datos | Mateo 1:18–25; 2:13–23 | clawd-3d | render en laptop | facebook, tiktok, youtube | programado 28 dic 2026 18:00 Bogotá |
+| 2026-12-27 | simeon-en-brazos | Biblia: historias | Lucas 2:22–35 | clawd-3d | render en laptop | facebook, tiktok, youtube | programado 29 dic 2026 10:00 Bogotá |
+| 2026-12-27 | setenta-veces-siete-3d | Biblia: datos | Mateo 18:21–35 | clawd-3d | render en laptop | facebook, tiktok, youtube | programado 30 dic 2026 10:00 Bogotá |
