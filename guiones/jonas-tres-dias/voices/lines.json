@@ -1,0 +1,76 @@
+[
+ {
+  "id": "l1",
+  "text": "Jonás pasó tres días dentro de un pez. ¿Sabes qué le dijo Dios al salir?",
+  "voice": "ef_dora",
+  "speed": 0.95,
+  "lang": "es-419",
+  "rate": "-12%"
+ },
+ {
+  "id": "l2",
+  "text": "Antes lo había enviado a Nínive, y él huyó en barco al otro lado.",
+  "voice": "ef_dora",
+  "speed": 0.95,
+  "lang": "es-419"
+ },
+ {
+  "id": "l3",
+  "text": "Vino una tormenta enorme, y Jonás dormía abajo.",
+  "voice": "ef_dora",
+  "speed": 0.95,
+  "lang": "es-419"
+ },
+ {
+  "id": "l4",
+  "text": "Láncenme al mar, les dijo. Y el mar se calmó.",
+  "voice": "ef_dora",
+  "speed": 0.95,
+  "lang": "es-419"
+ },
+ {
+  "id": "l5",
+  "text": "Un gran pez se lo tragó.",
+  "voice": "ef_dora",
+  "speed": 0.95,
+  "lang": "es-419"
+ },
+ {
+  "id": "l6",
+  "text": "Desde allí adentro, Jonás oró.",
+  "voice": "ef_dora",
+  "speed": 0.95,
+  "lang": "es-419",
+  "rate": "-26%"
+ },
+ {
+  "id": "l7",
+  "text": "Tres días después, el pez lo dejó en tierra.",
+  "voice": "ef_dora",
+  "speed": 0.95,
+  "lang": "es-419"
+ },
+ {
+  "id": "l8",
+  "text": "Y Dios le repitió lo mismo: levántate, y ve a Nínive.",
+  "voice": "ef_dora",
+  "speed": 0.95,
+  "lang": "es-419",
+  "rate": "-26%"
+ },
+ {
+  "id": "l9",
+  "text": "Esta vez fue, y la ciudad entera cambió.",
+  "voice": "ef_dora",
+  "speed": 0.95,
+  "lang": "es-419"
+ },
+ {
+  "id": "l10",
+  "text": "¿Qué te está pidiendo Dios por segunda vez?",
+  "voice": "ef_dora",
+  "speed": 0.95,
+  "lang": "es-419",
+  "rate": "-26%"
+ }
+]

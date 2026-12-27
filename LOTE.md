@@ -1,5 +1,7 @@
 # Lote 21 dic 2026 – 12 ene 2027 (un reel por día)
 
+Estado al 2026-12-27 08:40: programado hasta hoy (27 dic). Sin renders nuevos en la laptop desde el 22 dic: **si no se renderiza antes del 28 dic a las 10:00, ese día se queda sin video.** Las 16 películas del 28 dic al 12 ene están preparadas y pendientes de render: no falta preparar ninguna. Deben renderizarse antes de la guardia del 30 dic.
+
 Estado al 2026-12-26 09:30: programado hasta el 27 dic. En la laptop no hay renders nuevos desde el 22 dic: **si no se renderiza antes del 28 dic a las 10:00, ese día se queda sin video.** Preparadas y pendientes de render: 15 películas, del 28 dic al 11 ene. Falta por preparar 1 día: el 12 ene.
 
 Estado al 2026-12-25 08:50: programado hasta el 27 dic. En la laptop no hay renders nuevos desde el 22 dic: **si no se renderiza antes del 28 dic a las 10:00, ese día se queda sin video.** Preparadas y pendientes de render: 12 películas, del 28 dic al 8 ene. Faltan por preparar 4 días: 9 – 12 ene.
@@ -36,7 +38,7 @@ Estado al 2026-12-21 17:30 Bogotá: 5 de 23 días programados (21–25 dic); Jos
 | 9 ene | moises-tres-vidas (3D) | — | preparado, falta render |
 | 10 ene | bautismo-de-jesus (3D, fecha fija) | — | preparado, falta render |
 | 11 ene | zaqueo-cuatro-veces (3D) | — | preparado, falta render |
-| 12 ene | por hacer: historia. Candidatos: Jonás (3 días), Rut, Lea | — | por hacer |
+| 12 ene | jonas-tres-dias (3D) | — | preparado, falta render |
 
 Si un día pasa sin video, su película pasa al siguiente día libre; nacimiento-de-jesus se queda en el 24.
 

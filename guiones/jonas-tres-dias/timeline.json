@@ -1,0 +1,179 @@
+{
+ "DUR": 34.06,
+ "L": {
+  "l1": {
+   "at": 0.15,
+   "dur": 4.447
+  },
+  "l2": {
+   "at": 5.047,
+   "dur": 3.663
+  },
+  "l3": {
+   "at": 9.16,
+   "dur": 2.942
+  },
+  "l4": {
+   "at": 12.552,
+   "dur": 2.743
+  },
+  "l5": {
+   "at": 15.845,
+   "dur": 1.534
+  },
+  "l6": {
+   "at": 18.129,
+   "dur": 1.894
+  },
+  "l7": {
+   "at": 20.673,
+   "dur": 2.615
+  },
+  "l8": {
+   "at": 24.038,
+   "dur": 3.235
+  },
+  "l9": {
+   "at": 27.873,
+   "dur": 2.318
+  },
+  "l10": {
+   "at": 30.741,
+   "dur": 2.424
+  }
+ },
+ "subs": [
+  {
+   "a": 0.12,
+   "b": 2.432,
+   "lines": [
+    "*Jonás* pasó *tres días*",
+    "dentro de un pez."
+   ]
+  },
+  {
+   "a": 2.432,
+   "b": 4.957,
+   "lines": [
+    "¿Sabes qué le dijo Dios",
+    "*al salir*?"
+   ]
+  },
+  {
+   "a": 5.017,
+   "b": 6.775,
+   "lines": [
+    "Antes lo había enviado",
+    "a *Nínive*,"
+   ]
+  },
+  {
+   "a": 6.775,
+   "b": 9.07,
+   "lines": [
+    "y él *huyó* en barco",
+    "al otro lado."
+   ]
+  },
+  {
+   "a": 9.13,
+   "b": 10.66,
+   "lines": [
+    "Vino una *tormenta*",
+    "enorme,"
+   ]
+  },
+  {
+   "a": 10.66,
+   "b": 12.462,
+   "lines": [
+    "y Jonás *dormía* abajo."
+   ]
+  },
+  {
+   "a": 12.522,
+   "b": 14.031,
+   "lines": [
+    "«*Láncenme al mar*»,",
+    "les dijo."
+   ]
+  },
+  {
+   "a": 14.031,
+   "b": 15.735,
+   "lines": [
+    "Y el mar *se calmó*."
+   ]
+  },
+  {
+   "a": 15.815,
+   "b": 17.979,
+   "lines": [
+    "*Un gran pez*",
+    "se lo tragó."
+   ]
+  },
+  {
+   "a": 18.099,
+   "b": 20.543,
+   "lines": [
+    "Desde allí adentro,",
+    "*Jonás oró*."
+   ]
+  },
+  {
+   "a": 20.643,
+   "b": 21.741,
+   "lines": [
+    "*Tres días* después,"
+   ]
+  },
+  {
+   "a": 21.741,
+   "b": 23.888,
+   "lines": [
+    "el pez lo dejó",
+    "*en tierra*."
+   ]
+  },
+  {
+   "a": 24.008,
+   "b": 25.561,
+   "lines": [
+    "Y Dios le repitió",
+    "*lo mismo*:"
+   ]
+  },
+  {
+   "a": 25.561,
+   "b": 27.753,
+   "lines": [
+    "«Levántate,",
+    "y *ve a Nínive*»."
+   ]
+  },
+  {
+   "a": 27.843,
+   "b": 28.724,
+   "lines": [
+    "*Esta vez fue*,"
+   ]
+  },
+  {
+   "a": 28.724,
+   "b": 30.631,
+   "lines": [
+    "y la ciudad entera",
+    "*cambió*."
+   ]
+  },
+  {
+   "a": 30.711,
+   "b": 33.885,
+   "lines": [
+    "¿Qué te está pidiendo Dios",
+    "por *segunda vez*?"
+   ]
+  }
+ ]
+}

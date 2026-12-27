@@ -18,7 +18,7 @@ Alternar historias y datos, todos en estilo clawd-3d (obligatorio desde 2026-12-
 ### Historias
 - David y Goliat: lo que casi nadie nota del relato (1 Samuel 17)
 - (publicado 2026-11-05) Daniel en el foso de los leones (Daniel 6)
-- Jonás: el profeta que huyó de Dios (Jonás 1–3)
+- (preparado en 3D el 27 dic, falta render: jonas-tres-dias, 12 ene) Jonás: el profeta que huyó de Dios (Jonás 1–3)
 - José: de esclavo a gobernador de Egipto (Génesis 37–45)
 - Jesús calma la tormenta (Marcos 4:35–41)
 - (preparado en 3D el 23 dic, falta render: horno-de-fuego-cuatro, 2 ene) Los tres jóvenes en el horno de fuego (Daniel 3)

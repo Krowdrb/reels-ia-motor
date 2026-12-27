@@ -1,0 +1,9 @@
+# Jonás: tres días — Tratamiento 3D
+**Fuente:** Jonás 1–3. **Subnicho:** Biblia: historias (AT, personaje famoso + cifra). **Fecha:** 12 ene.
+**Estructuras pensadas:** (a) el relato en orden desde la primera orden; (b) empezar con el pez en el aire y la pregunta de qué le dijo Dios al salir; (c) todo dentro del vientre. **Elegida: b.**
+**Gancho (cinco opciones pasadas por hookscore; gana con 42):** «Jonás pasó tres días dentro de un pez. ¿Sabes qué le dijo Dios al salir?» · «A Jonás se lo tragó un pez, y eso le salvó la vida…» (42) · «Jonás oró desde el vientre de un pez…» (41) · «¿Por qué Jonás pidió que lo lanzaran al mar?» (38) · «Jonás huyó de Dios en barco. Tres días después, estaba en el mismo lugar» (35; no lo dice el texto). Se responde en l8: lo mismo que la primera vez.
+**Arco:** salto al amanecer → huye en barco → tormenta → la bodega → «láncenme» → calma → bajo el agua, el pez → **silencio** → la oración y la luz → en tierra → **silencio** → la segunda vez → Nínive de rodillas → el mar. **Bucle:** misma caja y misma cámara; en el último medio segundo el pez vuelve a salir y el video empieza con el salto.
+**Planos:** 1 el salto · 2 la costa se aleja · 3 tormenta · 4 la bodega · 5 cubierta, brazos abiertos · 6 el mar se aquieta · 7 el pez se lo traga · 8 el vientre · 9 la playa · 10 **clímax:** Jonás se levanta en la luz · 11 la puerta de Nínive · 12 la caja en el mar.
+**Fidelidad:** «un gran pez» (1:17), no una ballena. Tarsis va en la descripción. La caída al mar es solo una salpicadura. «Lo mismo»: 1:2 y 3:2 repiten «levántate y ve a Nínive». La ciudad «creyó a Dios» (3:5). A Dios, solo luz. No se cuenta el enojo de Jonás (cap. 4).
+**Piezas nuevas (en set.js):** `pez` con `userData.go({ph,amp,arc,boca})`, `barco` con vela, `bodega`, `hondo` (fondo del mar), `vientre`, `splash`, `esp` (espuma de orilla), muralla y puerta de Nínive, `filas` que se arrodillan.
+**Portada:** «SEGUNDA OPORTUNIDAD».
