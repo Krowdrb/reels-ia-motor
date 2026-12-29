@@ -1,5 +1,7 @@
 # Lote 21 dic 2026 – 12 ene 2027 (un reel por día)
 
+Estado al 2026-12-29 08:20: programado hasta el 31 dic. Sigue sin haber renders nuevos desde el 27 dic a las 09:29. **Hoy es el último día antes de la guardia: faltan por renderizar 12 películas, del 1 al 12 ene (unas 2 h a 9 min por película); el primer día sin video sería el 1 ene a las 10:00.** No falta preparar ninguna: las 12 carpetas están completas. El MP4 de Naamán sigue siendo el del agua cuadriculada, así que no se programó.
+
 Estado al 2026-12-28 08:30: programado hasta el 31 dic. Sin renders nuevos desde el 27 dic a las 09:29. **Faltan por renderizar 12 películas, del 1 al 12 ene, antes de la guardia del 30 dic; el primer día sin video sería el 1 ene a las 10:00.** No falta preparar ninguna. Tras el arreglo del agua se volvieron a dibujar 6 fotogramas de cada una en la nube: las 12 cargan sin errores y se ven bien. El MP4 actual de Naamán no se programó: el agua sale en baldosas en los planos del río.
 
 Estado al 2026-12-27 09:45: el dueño paró el render por falta de cargador. Programado hasta el 31 dic. Faltan 12 días por renderizar, del 1 al 12 ene, y deben salir antes de su guardia del 30 dic. Naamán (1 ene) ya tiene MP4, pero el agua sale cuadriculada en la GTX 1650: corregido en el kit y marcado «rehacer».
