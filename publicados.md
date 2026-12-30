@@ -64,3 +64,7 @@
 | 2026-12-27 | simeon-en-brazos | Biblia: historias | Lucas 2:22–35 | clawd-3d | render en laptop | facebook, tiktok, youtube | programado 29 dic 2026 10:00 Bogotá |
 | 2026-12-27 | setenta-veces-siete-3d | Biblia: datos | Mateo 18:21–35 | clawd-3d | render en laptop | facebook, tiktok, youtube | programado 30 dic 2026 10:00 Bogotá |
 | 2026-12-27 | ebenezer-hasta-aqui | Biblia: historias | 1 Samuel 7:2–12 | clawd-3d | render en laptop | facebook, tiktok, youtube | programado 31 dic 2026 10:00 Bogotá |
+| 2026-12-30 | naaman-siete-veces | Biblia: datos | 2 Reyes 5:1–14 | clawd-3d | render en laptop | facebook, tiktok, youtube | programado 1 ene 2027 10:00 Bogotá |
+| 2026-12-30 | horno-de-fuego-cuatro | Biblia: historias | Daniel 3 | clawd-3d | render en laptop | facebook, tiktok, youtube | programado 2 ene 2027 10:00 Bogotá |
+| 2026-12-30 | cana-seis-tinajas | Biblia: datos | Juan 2:1–11 | clawd-3d | render en laptop | facebook, tiktok, youtube | programado 3 ene 2027 10:00 Bogotá |
+| 2026-12-30 | david-siete-hermanos | Biblia: historias | 1 Samuel 16:1–13 | clawd-3d | render en laptop | facebook, tiktok, youtube | programado 4 ene 2027 18:00 Bogotá |

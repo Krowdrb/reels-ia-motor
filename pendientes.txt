@@ -3,10 +3,6 @@
 # y programa en Metricool las que ya aparezcan en reels-ia-videos.
 # «rehacer» = el MP4 ya existe pero hay una versión mejorada: se vuelve a renderizar y se reemplaza,
 # y luego se actualiza el post que ya está programado en Metricool (no se crea otro).
-naaman-siete-veces rehacer
-horno-de-fuego-cuatro
-cana-seis-tinajas
-david-siete-hermanos
 cuantos-magos
 magos-otro-camino
 elias-doce-cantaros-3d

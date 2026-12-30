@@ -1,5 +1,7 @@
 # Lote 21 dic 2026 – 12 ene 2027 (un reel por día)
 
+Estado al 2026-12-30 10:15: el dueño renderizó 4 películas (16–25 min cada una) y pausó. Revisadas y programadas del 1 al 4 ene; el agua de Naamán ya sale bien. **Faltan por renderizar 8, del 5 al 12 ene.** Metricool ignora isAiGenerated en Facebook.
+
 Estado al 2026-12-30 08:16: lote de preparación terminado. No llegó ningún render nuevo, así que no se programó nada. Programado hasta el 31 dic. **Sin video del 1 al 12 ene (12 películas listas, falta render en la laptop).**
 
 Estado al 2026-12-29 08:20: programado hasta el 31 dic. Sigue sin haber renders nuevos desde el 27 dic a las 09:29. **Hoy es el último día antes de la guardia: faltan por renderizar 12 películas, del 1 al 12 ene (unas 2 h a 9 min por película); el primer día sin video sería el 1 ene a las 10:00.** No falta preparar ninguna: las 12 carpetas están completas. El MP4 de Naamán sigue siendo el del agua cuadriculada, así que no se programó.
@@ -37,10 +39,10 @@ Estado al 2026-12-21 17:30 Bogotá: 5 de 23 días programados (21–25 dic); Jos
 | 29 dic | simeon-en-brazos (3D) | 10:00 | programado en Metricool |
 | 30 dic | setenta-veces-siete-3d (3D) | 10:00 | programado en Metricool |
 | 31 dic | ebenezer-hasta-aqui (3D) | 10:00 | programado en Metricool |
-| 1 ene | naaman-siete-veces (3D) | — | rehacer: agua cuadriculada en el primer render |
-| 2 ene | horno-de-fuego-cuatro (3D) | — | preparado, falta render |
-| 3 ene | cana-seis-tinajas (3D) | — | preparado, falta render |
-| 4 ene | david-siete-hermanos (3D) | — | preparado, falta render |
+| 1 ene | naaman-siete-veces (3D) | 10:00 | programado en Metricool |
+| 2 ene | horno-de-fuego-cuatro (3D) | 10:00 | programado en Metricool |
+| 3 ene | cana-seis-tinajas (3D) | 10:00 | programado en Metricool |
+| 4 ene | david-siete-hermanos (3D) | 18:00 | programado en Metricool |
 | 5 ene | cuantos-magos (3D) | — | preparado, falta render |
 | 6 ene | magos-otro-camino (3D) | — | preparado, falta render |
 | 7 ene | elias-doce-cantaros-3d (3D) | — | preparado, falta render |
