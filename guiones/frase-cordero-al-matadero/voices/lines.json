@@ -1,0 +1,68 @@
+[
+ {
+  "id": "l1",
+  "text": "Un hombre leyó esta frase en su carro y no la entendió. ¿De quién hablaba?",
+  "voice": "ef_dora",
+  "speed": 0.95,
+  "lang": "es-419",
+  "rate": "-12%"
+ },
+ {
+  "id": "l2",
+  "text": "Venía de Etiopía, y leía al profeta Isaías.",
+  "voice": "ef_dora",
+  "speed": 0.95,
+  "lang": "es-419"
+ },
+ {
+  "id": "l3",
+  "text": "Como cordero fue llevado al matadero,",
+  "voice": "ef_dora",
+  "speed": 0.95,
+  "lang": "es-419",
+  "rate": "-26%"
+ },
+ {
+  "id": "l4",
+  "text": "y no abrió su boca.",
+  "voice": "ef_dora",
+  "speed": 0.95,
+  "lang": "es-419",
+  "rate": "-26%"
+ },
+ {
+  "id": "l5",
+  "text": "Felipe corrió hasta el carro: ¿entiendes lo que lees?",
+  "voice": "ef_dora",
+  "speed": 0.95,
+  "lang": "es-419"
+ },
+ {
+  "id": "l6",
+  "text": "¿Y cómo voy a entender, si nadie me explica?",
+  "voice": "ef_dora",
+  "speed": 0.95,
+  "lang": "es-419"
+ },
+ {
+  "id": "l7",
+  "text": "Entonces Felipe subió, y le habló de Jesús.",
+  "voice": "ef_dora",
+  "speed": 0.95,
+  "lang": "es-419"
+ },
+ {
+  "id": "l8",
+  "text": "Está en Isaías cincuenta y tres, y en Hechos ocho.",
+  "voice": "ef_dora",
+  "speed": 0.95,
+  "lang": "es-419"
+ },
+ {
+  "id": "l9",
+  "text": "¿Quién te explicó a ti la Biblia por primera vez?",
+  "voice": "ef_dora",
+  "speed": 0.95,
+  "lang": "es-419"
+ }
+]

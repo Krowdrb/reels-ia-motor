@@ -1,0 +1,140 @@
+{
+ "DUR": 28.91,
+ "L": {
+  "l1": {
+   "at": 0.15,
+   "dur": 4.003
+  },
+  "l2": {
+   "at": 4.603,
+   "dur": 2.786
+  },
+  "l3": {
+   "at": 7.839,
+   "dur": 2.258
+  },
+  "l4": {
+   "at": 10.497,
+   "dur": 1.409
+  },
+  "l5": {
+   "at": 12.556,
+   "dur": 2.85
+  },
+  "l6": {
+   "at": 15.906,
+   "dur": 2.382
+  },
+  "l7": {
+   "at": 18.788,
+   "dur": 2.574
+  },
+  "l8": {
+   "at": 21.962,
+   "dur": 2.915
+  },
+  "l9": {
+   "at": 25.277,
+   "dur": 2.83
+  }
+ },
+ "subs": [
+  {
+   "a": 0.12,
+   "b": 2.178,
+   "lines": [
+    "Un hombre leyó",
+    "esta frase *en su carro*"
+   ]
+  },
+  {
+   "a": 2.178,
+   "b": 3.122,
+   "lines": [
+    "y *no la entendió*."
+   ]
+  },
+  {
+   "a": 3.122,
+   "b": 4.513,
+   "lines": [
+    "¿*De quién* hablaba?"
+   ]
+  },
+  {
+   "a": 4.573,
+   "b": 7.749,
+   "lines": [
+    "Venía de *Etiopía*,",
+    "y leía al profeta *Isaías*."
+   ]
+  },
+  {
+   "a": 7.809,
+   "b": 10.417,
+   "lines": [
+    "Como *cordero*",
+    "fue llevado al *matadero*,"
+   ]
+  },
+  {
+   "a": 10.467,
+   "b": 12.426,
+   "lines": [
+    "y *no abrió* su boca."
+   ]
+  },
+  {
+   "a": 12.526,
+   "b": 15.806,
+   "lines": [
+    "*Felipe* corrió hasta el carro:",
+    "¿entiendes *lo que lees*?"
+   ]
+  },
+  {
+   "a": 15.876,
+   "b": 18.688,
+   "lines": [
+    "¿Y cómo voy a entender,",
+    "si *nadie me explica*?"
+   ]
+  },
+  {
+   "a": 18.758,
+   "b": 20.107,
+   "lines": [
+    "Entonces *Felipe* subió,"
+   ]
+  },
+  {
+   "a": 20.107,
+   "b": 21.842,
+   "lines": [
+    "y le habló de *Jesús*."
+   ]
+  },
+  {
+   "a": 21.932,
+   "b": 23.835,
+   "lines": [
+    "Está en *Isaías* cincuenta y tres,"
+   ]
+  },
+  {
+   "a": 23.835,
+   "b": 25.197,
+   "lines": [
+    "y en *Hechos* ocho."
+   ]
+  },
+  {
+   "a": 25.247,
+   "b": 28.747,
+   "lines": [
+    "¿Quién *te explicó* a ti",
+    "la Biblia por primera vez?"
+   ]
+  }
+ ]
+}
