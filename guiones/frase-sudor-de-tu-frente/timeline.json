@@ -1,0 +1,143 @@
+{
+ "DUR": 30.16,
+ "L": {
+  "l1": {
+   "at": 0.15,
+   "dur": 3.64
+  },
+  "l2": {
+   "at": 4.24,
+   "dur": 2.339
+  },
+  "l3": {
+   "at": 7.029,
+   "dur": 2.979
+  },
+  "l4": {
+   "at": 10.508,
+   "dur": 2.504
+  },
+  "l5": {
+   "at": 13.662,
+   "dur": 2.275
+  },
+  "l6": {
+   "at": 16.387,
+   "dur": 3.619
+  },
+  "l7": {
+   "at": 20.656,
+   "dur": 2.979
+  },
+  "l8": {
+   "at": 24.085,
+   "dur": 2.126
+  },
+  "l9": {
+   "at": 26.611,
+   "dur": 2.744
+  }
+ },
+ "subs": [
+  {
+   "a": 0.12,
+   "b": 2.712,
+   "lines": [
+    "*Un solo hombre*",
+    "escuchó esta frase primero."
+   ]
+  },
+  {
+   "a": 2.712,
+   "b": 4.15,
+   "lines": [
+    "¿Sabes *quién* fue?"
+   ]
+  },
+  {
+   "a": 4.21,
+   "b": 6.939,
+   "lines": [
+    "*Adán*. Vivía en un huerto",
+    "lleno de árboles."
+   ]
+  },
+  {
+   "a": 6.999,
+   "b": 10.408,
+   "lines": [
+    "Y ya *trabajaba* ahí:",
+    "lo cultivaba y lo cuidaba."
+   ]
+  },
+  {
+   "a": 10.478,
+   "b": 12.283,
+   "lines": [
+    "Pero después",
+    "de comer *el fruto*,"
+   ]
+  },
+  {
+   "a": 12.283,
+   "b": 13.532,
+   "lines": [
+    "*todo cambió*."
+   ]
+  },
+  {
+   "a": 13.632,
+   "b": 16.297,
+   "lines": [
+    "La tierra le daría",
+    "*espinos* y *cardos*."
+   ]
+  },
+  {
+   "a": 16.357,
+   "b": 19.006,
+   "lines": [
+    "Y Dios le dijo:",
+    "con el *sudor de tu rostro*"
+   ]
+  },
+  {
+   "a": 19.006,
+   "b": 20.526,
+   "lines": [
+    "comerás *el pan*."
+   ]
+  },
+  {
+   "a": 20.626,
+   "b": 22.348,
+   "lines": [
+    "Unas Biblias",
+    "dicen *rostro*;"
+   ]
+  },
+  {
+   "a": 22.348,
+   "b": 23.995,
+   "lines": [
+    "otras dicen *frente*."
+   ]
+  },
+  {
+   "a": 24.055,
+   "b": 26.531,
+   "lines": [
+    "Está en *Génesis*",
+    "tres, diecinueve."
+   ]
+  },
+  {
+   "a": 26.581,
+   "b": 29.995,
+   "lines": [
+    "¿Qué te has ganado tú",
+    "con el *sudor de tu frente*?"
+   ]
+  }
+ ]
+}
