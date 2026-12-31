@@ -1,6 +1,6 @@
 // KIT DE CUBOS del canal: piezas en bloques con textura propia de grano, sobre kit3d.js (cámara, luz, revelado, Clawd y subtítulos).
 // Cada película define decorados y planos; pelicula() lleva el reloj. Todo depende solo de t. Mirar a +z es ry=0.
-import {T,W,H,V3,S,cam,cl,sm,mix,U,sea,dove,boltG,setC,cLight,TL,nz,lk,io,light,mood,key,title,finish,rnd,seed,fb,glow,beam} from './kit3d.js';
+import {T,W,H,V3,S,cam,cl,sm,mix,U,sea,dove,boltG,setC,cLight,TL,nz,lk,io,light,mood,key,title,finish,rnd,seed,fb,glow,beam,sky} from './kit3d.js';
 import {mergeGeometries} from '/node_modules/three/examples/jsm/utils/BufferGeometryUtils.js';
 export {T,V3,S,cam,cl,sm,mix,U,TL,nz,lk,io,light,mood,rnd,seed,fb,glow,beam,cLight};
 export const P=Math.PI,L=TL.L,E=i=>L[i].at+L[i].dur,F=(i,f)=>L[i].at+L[i].dur*f,DUR=TL.DUR;
@@ -14,7 +14,7 @@ export function geo(ps){return mergeGeometries(ps.map(([w,h,d,x,y,z,c,rx=0,ry=0,
  const D=[[d,h],[d,h],[w,d],[w,d],[w,h],[w,h]];for(let i=0;i<n;i++){const k=D[i/4|0];u.setXY(i,u.getX(i)*k[0]*1.6+x,u.getY(i)*k[1]*1.6+y);a.set([q.r,q.g,q.b],i*3)}g.setAttribute('color',new T.BufferAttribute(a,3));if(rx||ry||rz)g.applyMatrix4(new T.Matrix4().makeRotationFromEuler(new T.Euler(rx,ry,rz)));g.translate(x,y,z);return g}))}
 export const pieza=(ps,m=mV)=>{const o=new T.Mesh(geo(ps),m);o.castShadow=o.receiveShadow=true;return o};
 /* cubos repetidos: lista [x,y,z,color,escala] */
-export function vox(L,u,m=mat(),sh=true){const I=new T.InstancedMesh(new T.BoxGeometry(...(Array.isArray(u)?u:[u,u,u])),m,L.length),o=new T.Object3D(),c=new T.Color();L.forEach((a,i)=>{o.position.set(a[0],a[1],a[2]);o.scale.setScalar(a[4]??1);o.updateMatrix();I.setMatrixAt(i,o.matrix);I.setColorAt(i,c.set(a[3]))});I.castShadow=sh;I.receiveShadow=true;I.frustumCulled=false;return I}
+export function vox(L,u,m=mat(),sh=true){const B=new T.BoxGeometry(...(Array.isArray(u)?u:[u,u,u]));if(Array.isArray(u)){const[w,h,d]=u,q=B.attributes.uv,mn=Math.min(w,h,d),D=[[d,h],[d,h],[w,d],[w,d],[w,h],[w,h]];for(let i=0;i<24;i++)q.setXY(i,q.getX(i)*D[i/4|0][0]/mn,q.getY(i)*D[i/4|0][1]/mn)}const I=new T.InstancedMesh(B,m,L.length),o=new T.Object3D(),c=new T.Color();L.forEach((a,i)=>{o.position.set(a[0],a[1],a[2]);o.scale.setScalar(a[4]??1);o.updateMatrix();I.setMatrixAt(i,o.matrix);I.setColorAt(i,c.set(a[3]))});I.castShadow=sh;I.receiveShadow=true;I.frustumCulled=false;return I}
 export const grupo=(...a)=>{const g=new T.Group();a.flat().forEach(o=>g.add(o));S.add(g);return g};
 const SETS=[],ACT=[];
 export const set=(...a)=>{const g=grupo(...a);SETS.push(g);return g};
@@ -55,20 +55,22 @@ export function agua(w=12,d=30,u=.5,{x=0,z=0,y=-.2,cols=['#1b6f9e','#2486b3','#3
 export function fuego(n=46,r=.6,h=1.8){const D=[];for(let i=0;i<n;i++)D.push([rnd()*6.28,Math.sqrt(rnd())*r,rnd(),.5+rnd()*.7]);const I=new T.InstancedMesh(new T.BoxGeometry(.2,.2,.2),new T.MeshBasicMaterial(),n),o=new T.Object3D(),c=new T.Color();I.frustumCulled=false;I.userData.tick=(t,k=1)=>{D.forEach(([a,q,p,v],i)=>{const f=(p+t*v)%1;o.position.set(Math.cos(a)*q*(1-f*.6),f*h,Math.sin(a)*q*(1-f*.6));o.scale.setScalar(k*(1.25-f)*1.1+1e-4);o.rotation.set(0,a,0);o.updateMatrix();I.setMatrixAt(i,o.matrix);c.setRGB(2.0,1.15*(1-f*.75),.25*(1-f));I.setColorAt(i,c)});I.instanceMatrix.needsUpdate=true;if(I.instanceColor)I.instanceColor.needsUpdate=true};I.userData.tick(0);return I}
 /* polvo o chispas de cubos en el aire */
 export function motas(n=90,b=[12,7,12],s=.055,col='#ffe7b8'){const D=[];for(let i=0;i<n;i++)D.push([(rnd()-.5)*b[0],rnd(),(rnd()-.5)*b[2],.03+rnd()*.05,rnd()*6]);const I=new T.InstancedMesh(new T.BoxGeometry(s,s,s),new T.MeshBasicMaterial({color:new T.Color(col).multiplyScalar(1.3)}),n),m=new T.Matrix4();I.frustumCulled=false;I.userData.tick=t=>{D.forEach(([x,y,z,v,p],i)=>{m.makeTranslation(x+.3*Math.sin(t*.7+p),((y+t*v)%1)*b[1],z);I.setMatrixAt(i,m)});I.instanceMatrix.needsUpdate=true};I.userData.tick(0);return I}
-const aire=motas();S.add(aire);
+/* cielo claro propio para el día: degradado limpio, que va mejor con los cubos */
+const cielo=new T.Mesh(new T.SphereGeometry(900,32,20),new T.ShaderMaterial({side:T.BackSide,depthWrite:false,vertexShader:'varying vec3 d;void main(){d=position;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}',fragmentShader:'varying vec3 d;void main(){float y=max(normalize(d).y,0.);vec3 c=mix(vec3(.86,.80,.66),vec3(.36,.60,.80),smoothstep(0.,.22,y));c=mix(c,vec3(.10,.30,.62),smoothstep(.15,.85,y));gl_FragColor=vec4(c*.95,1.);}'}));cielo.frustumCulled=false;S.add(cielo);
+const aire=motas(80,[13,7,9],.05);S.add(aire);
 export const tn=n=>((TL.L.l1.at,n));
 /* planos: [{id, pad, set:[...], m, sun, luz, cam:[a,b], look:[a,b], fov:[a,b], ex, ray, oy, c:{x,z,ry,...}|fn, f}] */
 export function pelicula({titulo,ref,planos,suelo:G0}){const C=[0,...planos.slice(0,-1).map(p=>E(p.id)+(p.pad??.2)),DUR],N=planos.length;const hs=[...SETS];
  planos.forEach(p=>{const z=p.zoom??1.3;p.cam=p.cam.map((c,i)=>c.map((v,j)=>p.look[i][j]+(v-p.look[i][j])*z))});
  /* sitio de Clawd: el más cercano a la cámara donde sale entero y por encima de los subtítulos al empezar y al acabar el plano. a = {l:lado -1|1, d:distancia mínima} */
  const tc=new T.PerspectiveCamera(45,W/H,.1,500),pr=(p,i,v)=>{tc.fov=(p.fov||[46,42])[i];tc.setViewOffset(W,H,0,p.oy??190,W,H);tc.position.set(...p.cam[i]);tc.lookAt(...p.look[i]);tc.updateProjectionMatrix();tc.updateMatrixWorld();return v.clone().project(tc)};
- const sitio=(p,a)=>{const G=p.g||G0,h=(x,z)=>G?G.userData.h(x,z):0,S=a.s??.95;let best=null;for(let d=a.d??5.2;d<14;d+=.3)for(let q=.30;q<=.62;q+=.08)for(const i of[0,1]){const c=new V3(...p.cam[i]),f=new V3(...p.look[i]).sub(c).setY(0).normalize(),R=new V3(-f.z,0,f.x),w=d*Math.tan(((p.fov||[46,42])[i])*P/360)*W/H,pos=c.clone().addScaledVector(f,d).addScaledVector(R,a.l*q*w);pos.y=a.y??h(pos.x,pos.z);let bad=0;for(const j of[0,1])for(const X of[-.86,.86])for(const Y of[0,1.1]){const v=pr(p,j,pos.clone().add(new V3(R.x*X*S,Y*S,R.z*X*S)));bad+=Math.max(0,Math.abs(v.x)-.95)*8+Math.max(0,-.43-v.y)*8+Math.max(0,v.y-.62)*3}const sc=bad*10+d*.12+q*.2;if(!best||sc<best[0])best=[sc,pos]}return best[1]};
+ const sitio=(p,a)=>{const G=p.g||G0,h=(x,z)=>G?G.userData.h(x,z):0,S=a.s??.95;let best=null;for(let d=a.d??5.2;d<(a.D??14);d+=.3)for(let q=.30;q<=.62;q+=.08)for(const i of[0,1]){const c=new V3(...p.cam[i]),f=new V3(...p.look[i]).sub(c).setY(0).normalize(),R=new V3(-f.z,0,f.x),w=d*Math.tan(((p.fov||[46,42])[i])*P/360)*W/H,pos=c.clone().addScaledVector(f,d).addScaledVector(R,a.l*q*w);pos.y=a.y??h(pos.x,pos.z);let bad=0;for(const j of[0,1])for(const X of[-.86,.86])for(const Y of[0,1.1]){const v=pr(p,j,pos.clone().add(new V3(R.x*X*S,Y*S,R.z*X*S)));bad+=Math.max(0,Math.abs(v.x)-.95)*8+Math.max(0,-.43-v.y)*8+Math.max(0,v.y-.62)*3}const sc=bad*10+d*.12+q*.2;if(!best||sc<best[0])best=[sc,pos]}return best[1]};
  planos.forEach(p=>{const c=typeof p.c=='function'?null:p.c;if(p.a)p._s=sitio(p,p.a)});
  const sh=t=>{let n=0;while(n<N-1&&t>=C[n+1])n++;const p=planos[n],s=t-C[n],k=cl(s/(C[n+1]-C[n])),e=io(k);U.ship.value=U.lampI.value=0;U.t.value=t+4;U.ct.value=t*1.1+5;cam.up.set(0,1,0);cam.setViewOffset(W,H,0,p.oy??190,W,H);
   hs.forEach(g=>g.visible=(p.set||[]).includes(g));ACT.forEach(g=>{g.visible=false;g.rotation.set(0,0,0);g.scale.setScalar(g.userData.s0);if(g.userData.br)brazos(g,.1,.1)});
   {const a=p.som??15,c=key.shadow.camera;if(c.right!=a||c.top!=a){Object.assign(c,{left:-a,right:a,top:a,bottom:-a});c.updateProjectionMatrix()}}
   mood(p.m||'dia',{sun:p.sun||[-.45,.42,-.75],...(p.mo||{})});if(p.luz)light(...p.luz.map((v,i)=>i==5||i==8?new V3(...v):v));else LUZ[p.m||'dia']();
-  const G=p.g||G0,h=(x,z)=>G?G.userData.h(x,z):0;aire.visible=p.aire!==0;aire.position.set(0,.3,-3.5);aire.userData.tick(t+20);
+  const G=p.g||G0,h=(x,z)=>G?G.userData.h(x,z):0;aire.visible=p.aire!==0;aire.position.set(0,.3,-5);cielo.visible=(p.m||'dia')=='dia';sky.visible=!cielo.visible;cielo.position.set(0,0,0);aire.userData.tick(t+20);
   const pon=(g,x,z,ry=0,dy=0)=>{g.visible=true;g.position.set(x,h(x,z)+dy,z);g.rotation.set(0,ry,0);return g};
   const ctx={t,s,k,e,h,pon,en:(a,b)=>sm(a,b,k)};
   const c={x:-.8,z:1.2,ry:.35,s:p.a?.s??.95,aL:.2,aR:.2,...(p._s?{x:p._s.x,z:p._s.z,y:p.a.y}:{}),...(typeof p.c=='function'?p.c(ctx):p.c||{})};const bk=((t+1.4)%2.9)<.12?.12:1;
@@ -79,3 +81,11 @@ export function pelicula({titulo,ref,planos,suelo:G0}){const C=[0,...planos.slic
  return sh}
 const LUZ={dia:()=>light('#c4d6f0','#8a7350',1.5,'#ffe6bf',3.6,new V3(-13,20,12),'#ffe2c0',.6,new V3(10,8,12)),atardecer:()=>light('#b8bcda','#7c6446',1.35,'#ffc48a',3.6,new V3(-12,14,-12),'#ffdcb8',1.6,new V3(7,9,16)),amanecer:()=>light('#b4bcdc','#7c6446',1.3,'#ffc890',3.4,new V3(-14,12,-10),'#ffdcb8',1.6,new V3(7,9,16)),
  noche:()=>light('#7d93cc','#2a3047',1.35,'#b9caf8',1.9,new V3(-10,20,10),'#a8b8e6',.8,new V3(10,8,14)),nublado:()=>light('#bccbe0','#5a5f60',1.6,'#ffe8c8',2.4,new V3(-12,20,10),'#dfe8f6',.9,new V3(8,9,14)),tormenta:()=>light('#8ea4cc','#30343c',1.3,'#c8d6f6',1.7,new V3(-10,20,10),'#aebde0',.8,new V3(10,8,14)),sala:()=>light('#d8c4a4','#6a4e34',1.5,'#ffe2ba',2.6,new V3(-8,16,12),'#ffdcb0',.8,new V3(8,8,12))};
+// ---------- lugares listos ----------
+export const llano=(cx,z0=7)=>(x,z)=>z<-16?(-16-z)*.10+2.2*fb(x*.16+cx,z*.16):Math.abs(x)>z0||z<-11?.25*Math.round(2.4*fb(x*.4+cx,z*.4)):0;
+export const desierto=(s=0,o)=>suelo(llano(s),(x,z,r)=>pick(['#cdb28a','#c4a87f','#d6bd97','#bb9f78'],r),{x0:-16,x1:16,z0:-32,z1:12,...o});
+export const prado=(s=0,o)=>suelo(llano(s),(x,z,r)=>pick(['#8f9f5c','#99a966','#869653','#a5b272'],r),{x0:-16,x1:16,z0:-32,z1:12,...o});
+export const CER=['#b9a487','#a8937a','#c7b496'];
+export const piedras=(n,g,f=()=>1,cols=['#a8947a','#94826c','#bba88c'])=>{const L=[];for(let i=0;i<n;i++){const x=(rnd()-.5)*28,z=8-rnd()*34;if(Math.hypot(x,z+3)<4||!f(x,z))continue;L.push([x,g.userData.h(x,z)+.1,z,pick(cols),.6+rnd()*1.6])}return vox(L,.32)};
+/* tienda de cubos */
+export function tienda(w=3,d=3,h=2.2,c=['#8f6a48','#7f5c3d'],r='#c9a565'){const ps=[],u=.25;for(let i=0;i<h/u;i++){const a=w/2*(1-i*u/h)+.12;for(const q of[-1,1])ps.push([.22,u,d,q*a,i*u+u/2,0,i%4==3?r:pick(c)]);ps.push([a*2,u,.12,0,i*u+u/2,-d/2+.1,pick(c)])}ps.push([.12,h+.4,.12,0,h/2+.2,d/2,'#5b3d25']);return pieza(ps)}

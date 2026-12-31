@@ -1,0 +1,28 @@
+// EL FRUTO PROHIBIDO (Génesis 2:16–17; 3:1–8). Huerto a bloques y una galería de cuadros.
+import * as K from './cubos.js';const{T,V3,P,F,E,sm,mix,cl,gente,brazos,anda,act,set,vox,pick,rnd,arbol,mata,cajas}=K;export const DUR=K.DUR;
+const alt=(x,z)=>z<-14?.5*K.fb(x*.2,z*.2)*4:(Math.hypot(x,z+5)>7?.25*Math.round(K.fb(x*.5,z*.5)*2):0);
+const g0=K.suelo(alt,(x,z,r)=>pick(['#8f9f5c','#99a966','#869653','#a5b272'],r),{x0:-15,x1:15,z0:-30,z1:11});
+const flo=[];for(let i=0;i<150;i++){const x=(rnd()-.5)*26,z=9-rnd()*30;if(Math.hypot(x,z+5)>2.6)flo.push([x,g0.userData.h(x,z)+.09,z,pick(['#fff3c4','#f3a6b8','#f7d154','#b6a2ea'])])}
+const ar=arbol(3.2,2.3,['#3f7f45','#4f9450','#356c3c'],'#ffcf4a',13);ar.position.set(0,0,-5);
+const otros=[];[[-6,-4,'#e8813a'],[6.2,-5,'#c04f8a'],[-5,-11,'#f0d04a'],[4.6,-12,'#e8813a'],[-9.5,-8,'#c04f8a'],[9.8,-9,'#f0d04a'],[0,-15,'#8f6fd0'],[-8,-17,'#e8813a'],[8,-17,'#c04f8a'],[-10,1,'#f0d04a'],[10.5,0,'#8f6fd0']].forEach(([x,z,c],i)=>{const a=arbol(2.4+rnd(),1.5+rnd()*.4,pick([['#5f9140','#74a64a','#4d7c34'],['#7f9f3c','#91b14a','#6b8a30'],['#4f8f5a','#62a36a','#3f7a4a']]),c,8);a.position.set(x,g0.userData.h(x,z),z);otros.push(a)});
+const mt=[];for(let i=0;i<22;i++){const x=(rnd()-.5)*24,z=4-rnd()*22;if(Math.hypot(x,z+5)<5||Math.abs(x)<3.6&&z>-3)continue;const m=mata(16,.7,.8);m.position.set(x,g0.userData.h(x,z),z);mt.push(m)}
+const huerto=set(g0,vox(flo,.18),ar,...otros,...mt,K.nubes(7,16,-46),K.cerros(['#5d8a4c','#6d9a56','#4f7a44'],{z:-40,h:7}));
+const luzF=act(K.glow(2.6,[1,.82,.4],.4)),seto=[0,1,2,3].map(()=>act(mata(46,.95,1.35,['#4c7a34','#5f9140','#41692c'])));
+const eva=act(gente({r:'#a8754c',m:'#a8754c',b:'#a8754c',sk:'#a8754c',pelo:'#5a3420',hojas:1,k:1.16})),adan=act(gente({r:'#94643f',m:'#94643f',b:'#94643f',sk:'#94643f',pelo:'#2f211a',corto:1,hojas:1,k:1.24})),fru=act(cajas([[.26,.26,.26,0,0,0,'#ffcf4a'],[.06,.12,.06,0,.17,0,'#5d8a34']],{emissive:'#ffb52e',emissiveIntensity:.8})),haz=act(K.beam(2.6,1.2,24,[1,.9,.62],.35));
+// galería
+const g1=K.suelo(()=>0,(x,z,r)=>(Math.floor(x)+Math.floor(z))%2?pick(['#8a5f3c','#7e5535'],r):pick(['#9a6c46','#93653f'],r),{x0:-10,x1:10,z0:-10,z1:12});
+const pr=[];for(let x=-9;x<=9;x++)for(let y=0;y<9;y++)pr.push([x,y+.5,-7.4,pick(['#6e3038','#642b33','#78353e'])]);
+const cuadro=(x,y,w,h,f)=>{const ps=[[w+.5,h+.5,.2,x,y,-6.85,'#d9a63c'],[w,h,.12,x,y,-6.72,'#26323a']];const u=.2;f((i,j,c)=>ps.push([u,u,.08,x+i*u,y+j*u,-6.62,c]));return cajas(ps)};
+const manz=(p,cx,cy)=>{for(let i=-3;i<=3;i++)for(let j=-3;j<=2;j++)if(Math.hypot(i,j+.4)<3.1&&!(j==2&&i==0))p(cx+i,cy+j,i<-1&&j>0?'#ff8a72':pick(['#c9302c','#d63b33','#b82826']));p(cx,cy+3,'#5a3a22');p(cx,cy+2,'#5a3a22');p(cx+1,cy+3,'#5d9a3c');p(cx+2,cy+4,'#5d9a3c')};
+const gal=set(g1,vox(pr,1),cuadro(0,3.4,2.6,3.2,p=>{for(let i=-6;i<=6;i++)p(i,-7,'#7a5a3a');manz(p,0,-1)}),cuadro(-3.6,3.5,1.8,2.4,p=>{for(let j=-5;j<2;j++)p(0,j,'#6b4a30');for(let i=-3;i<=3;i++)for(let j=1;j<5;j++)p(i,j,pick(['#4c7a34','#5f9140']));p(-2,2,'#d63b33');p(1,3,'#d63b33');p(2,1,'#d63b33')}),cuadro(3.6,3.5,1.8,2.4,p=>{manz(p,0,-1)}),cajas([[.2,1.1,.2,-1.9,.55,-4.6,'#d9a63c'],[.2,1.1,.2,1.9,.55,-4.6,'#d9a63c'],[3.8,.10,.10,0,1.0,-4.6,'#9c2f38']]));
+const B={zoom:1.75,set:[huerto],m:'dia',sun:[-.45,.5,-.7],ex:.9,ray:.35,a:{l:-1,d:5.6},cam:[[0,3,3],[0,3,3]],look:[[0,2.4,-5],[0,2.4,-5]]};
+const brilla=(pon,k)=>{pon(luzF,0,-3.2,0,4.0);luzF.material.uniforms.k.value=k};
+export const shots=K.pelicula({titulo:'EL FRUTO PROHIBIDO',ref:'Génesis 3',suelo:g0,planos:[
+ {id:'l1',...B,cam:[[-.7,2.4,2.0],[.7,3.4,3.6]],look:[[.1,2.2,-5],[.1,2.2,-5]],c:{ry:.45,aL:.2,aR:.9},f({t,pon}){brilla(pon,.30+.08*Math.sin(t*2))}},
+ {id:'l2',...B,cam:[[2.6,2.6,.6],[-1.8,2.5,1.0]],look:[[.1,2.4,-5],[-.1,2.3,-5]],a:{l:1,d:5.4},c:{ry:-2.4,aL:.9,aR:.9},f({t,pon}){brilla(pon,.36+.08*Math.sin(t*2))}},
+ {id:'l3',...B,zoom:1.3,cam:[[-3.4,6.4,6.4],[1.6,8.4,8.4]],look:[[-.6,1.6,-6],[0,1.4,-7]],fov:[50,50],som:24,c:{ry:.4,aL:.9,aR:.9},f({t,k,pon}){brilla(pon,.5*sm(.55,.8,k))}},
+ {id:'l4',...B,a:{l:-1,d:5.4},cam:[[-.4,1.9,4.2],[.1,2.4,3.2]],look:[[.2,2.1,-5],[0,2.6,-5]],c:{ry:P-.4,aL:.2,aR:.2},f({t,k,pon}){brilla(pon,.34+.2*k);pon(eva,.75,-1.0,P+.25);pon(adan,2.0,-1.2,P+.45);pon(seto[0],.7,.0);pon(seto[1],2.1,-.1);brazos(eva,.1,.1+1.7*sm(.45,.9,k),.06,.2)}},
+ {id:'l5',...B,zoom:1.45,a:{l:-1,d:5.4},cam:[[-1.2,2.3,2.6],[-.2,2.2,2.0]],look:[[.6,1.7,-3.4],[.6,1.7,-3.2]],c:{ry:1.0},f({t,k,pon}){brilla(pon,.35);const a=sm(F('l5',.55),F('l5',1),t);pon(eva,-.05,-2.9,1.3);pon(adan,1.75,-2.9,-1.3);pon(seto[0],0,-2.1);pon(seto[1],1.8,-2.1);brazos(eva,.1,1.5,.06,-.1);brazos(adan,.1+1.35*sm(.4,.65,k),.1,-.1,.06);pon(fru,mix(.52,1.12,a),-2.75,0,1.60+.12*Math.sin(P*a))}},
+ {id:'l6',...B,m:'atardecer',sun:[.05,.13,-1],ex:.86,ray:1.0,a:{l:-1,d:5.6},cam:[[-.4,2.0,4.6],[.3,2.6,6.6]],look:[[.4,1.5,-4],[.2,1.7,-5]],fov:[46,49],c:{ry:.2,aL:.1,aR:.1},f({t,k,pon}){const b=sm(F('l6',.42),F('l6',.95),t);pon(haz,-2.2,-13);haz.material.uniforms.k.value=.45*sm(.2,.8,k);brilla(pon,.12);pon(eva,.55,-1.5,mix(P,-.2,b),-.85*b);pon(adan,1.8,-1.7,mix(P,.2,b),-1.0*b);brazos(eva,.1+1.5*(1-b)*sm(0,.2,k),.1+1.5*(1-b)*sm(0,.2,k));pon(seto[0],.2,-.8);pon(seto[1],1.2,-.7);pon(seto[2],2.2,-.8);pon(seto[3],1.7,-.4)}},
+ {id:'l7',set:[gal],g:g1,m:'dia',luz:['#d8c4a4','#5a3a2a',1.25,'#ffe2ba',2.6,[-7,13,11],'#ffdcb0',.7,[8,8,12]],ex:.9,ray:0,zoom:1.35,a:{l:-1,d:5.4,D:10.5},cam:[[-2.0,2.8,3.0],[.2,3.0,2.2]],look:[[-.9,2.3,-6.8],[0,2.35,-6.8]],fov:[50,47],c:{ry:P-.4,aL:.3,aR:1.0}},
+ {id:'l8',...B,cam:[[1.2,3.2,3.8],[-.7,2.4,2.0]],look:[[.1,2.2,-5],[.1,2.2,-5]],c:({k})=>({ry:mix(P-.5,.45,sm(.35,.55,k)),aL:.2,aR:.2+.7*sm(.6,.9,k)}),f({t,pon}){brilla(pon,.30+.08*Math.sin((t-DUR)*2))}}]});
