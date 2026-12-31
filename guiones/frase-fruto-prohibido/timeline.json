@@ -1,0 +1,143 @@
+{
+ "DUR": 24.85,
+ "L": {
+  "l1": {
+   "at": 0.15,
+   "dur": 3.385
+  },
+  "l2": {
+   "at": 3.985,
+   "dur": 1.699
+  },
+  "l3": {
+   "at": 6.284,
+   "dur": 3.233
+  },
+  "l4": {
+   "at": 9.967,
+   "dur": 1.912
+  },
+  "l5": {
+   "at": 12.379,
+   "dur": 1.7
+  },
+  "l6": {
+   "at": 14.779,
+   "dur": 2.488
+  },
+  "l7": {
+   "at": 17.867,
+   "dur": 2.894
+  },
+  "l8": {
+   "at": 21.261,
+   "dur": 2.789
+  }
+ },
+ "subs": [
+  {
+   "a": 0.12,
+   "b": 2.418,
+   "lines": [
+    "El *fruto prohibido*",
+    "no era una *manzana*."
+   ]
+  },
+  {
+   "a": 2.418,
+   "b": 3.895,
+   "lines": [
+    "¿Entonces",
+    "*qué era*?"
+   ]
+  },
+  {
+   "a": 3.955,
+   "b": 6.164,
+   "lines": [
+    "La Biblia *nunca lo dice*."
+   ]
+  },
+  {
+   "a": 6.254,
+   "b": 8.449,
+   "lines": [
+    "Dios les dio",
+    "*los árboles* del huerto."
+   ]
+  },
+  {
+   "a": 8.449,
+   "b": 9.877,
+   "lines": [
+    "Todos, *menos uno*."
+   ]
+  },
+  {
+   "a": 9.937,
+   "b": 12.279,
+   "lines": [
+    "Y *justo ese*",
+    "fue el que miraron."
+   ]
+  },
+  {
+   "a": 12.349,
+   "b": 13.004,
+   "lines": [
+    "*Eva* comió,"
+   ]
+  },
+  {
+   "a": 13.004,
+   "b": 14.639,
+   "lines": [
+    "y le dio a *Adán*."
+   ]
+  },
+  {
+   "a": 14.749,
+   "b": 16.229,
+   "lines": [
+    "Se les *abrieron los ojos*,"
+   ]
+  },
+  {
+   "a": 16.229,
+   "b": 17.747,
+   "lines": [
+    "y *se escondieron*."
+   ]
+  },
+  {
+   "a": 17.837,
+   "b": 19.808,
+   "lines": [
+    "La *manzana* llegó",
+    "siglos después,"
+   ]
+  },
+  {
+   "a": 19.808,
+   "b": 21.161,
+   "lines": [
+    "en *los cuadros*."
+   ]
+  },
+  {
+   "a": 21.231,
+   "b": 22.313,
+   "lines": [
+    "¿Qué *te tienta más*,"
+   ]
+  },
+  {
+   "a": 22.313,
+   "b": 24.69,
+   "lines": [
+    "solo porque",
+    "*no puedes tenerlo*?"
+   ]
+  }
+ ]
+}
