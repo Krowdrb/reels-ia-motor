@@ -1,0 +1,157 @@
+{
+ "DUR": 30.17,
+ "L": {
+  "l1": {
+   "at": 0.15,
+   "dur": 3.214
+  },
+  "l2": {
+   "at": 3.814,
+   "dur": 3.534
+  },
+  "l3": {
+   "at": 7.798,
+   "dur": 2.505
+  },
+  "l4": {
+   "at": 10.803,
+   "dur": 3.256
+  },
+  "l5": {
+   "at": 14.559,
+   "dur": 2.12
+  },
+  "l6": {
+   "at": 17.229,
+   "dur": 3.222
+  },
+  "l7": {
+   "at": 21.151,
+   "dur": 3.214
+  },
+  "l8": {
+   "at": 24.865,
+   "dur": 2.083
+  },
+  "l9": {
+   "at": 27.348,
+   "dur": 2.019
+  }
+ },
+ "subs": [
+  {
+   "a": 0.12,
+   "b": 2.203,
+   "lines": [
+    "*Una semilla*",
+    "para mover *una montaña*."
+   ]
+  },
+  {
+   "a": 2.203,
+   "b": 3.724,
+   "lines": [
+    "¿De qué *tamaño* era?"
+   ]
+  },
+  {
+   "a": 3.784,
+   "b": 6.021,
+   "lines": [
+    "Los discípulos",
+    "no habían podido ayudar"
+   ]
+  },
+  {
+   "a": 6.021,
+   "b": 7.708,
+   "lines": [
+    "a un *muchacho enfermo*."
+   ]
+  },
+  {
+   "a": 7.768,
+   "b": 8.963,
+   "lines": [
+    "¿Por qué *no pudimos*?,"
+   ]
+  },
+  {
+   "a": 8.963,
+   "b": 10.703,
+   "lines": [
+    "le preguntaron a *Jesús*."
+   ]
+  },
+  {
+   "a": 10.773,
+   "b": 12.6,
+   "lines": [
+    "Él habló de un *grano",
+    "de mostaza*."
+   ]
+  },
+  {
+   "a": 12.6,
+   "b": 14.459,
+   "lines": [
+    "Casi *no se ve*",
+    "en la mano."
+   ]
+  },
+  {
+   "a": 14.529,
+   "b": 17.119,
+   "lines": [
+    "Con una fe",
+    "*así de pequeña*, dijo,"
+   ]
+  },
+  {
+   "a": 17.199,
+   "b": 19.719,
+   "lines": [
+    "le dirán a *este monte*:",
+    "pásate de aquí allá."
+   ]
+  },
+  {
+   "a": 19.719,
+   "b": 21.011,
+   "lines": [
+    "Y *se pasará*."
+   ]
+  },
+  {
+   "a": 21.121,
+   "b": 22.516,
+   "lines": [
+    "No pidió una fe *enorme*."
+   ]
+  },
+  {
+   "a": 22.516,
+   "b": 24.765,
+   "lines": [
+    "Pidió una fe",
+    "como *esa semilla*."
+   ]
+  },
+  {
+   "a": 24.835,
+   "b": 27.268,
+   "lines": [
+    "Está en *Mateo*",
+    "diecisiete, veinte."
+   ]
+  },
+  {
+   "a": 27.318,
+   "b": 30.007,
+   "lines": [
+    "¿Qué *montaña*",
+    "tienes hoy delante?"
+   ]
+  }
+ ]
+}
