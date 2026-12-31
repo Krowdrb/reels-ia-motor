@@ -1,0 +1,156 @@
+{
+ "DUR": 29.12,
+ "L": {
+  "l1": {
+   "at": 0.15,
+   "dur": 3.705
+  },
+  "l2": {
+   "at": 4.305,
+   "dur": 0.772
+  },
+  "l3": {
+   "at": 5.677,
+   "dur": 3.982
+  },
+  "l4": {
+   "at": 10.009,
+   "dur": 2.51
+  },
+  "l5": {
+   "at": 13.019,
+   "dur": 2.424
+  },
+  "l6": {
+   "at": 16.043,
+   "dur": 2.619
+  },
+  "l7": {
+   "at": 19.262,
+   "dur": 3.27
+  },
+  "l8": {
+   "at": 22.982,
+   "dur": 1.85
+  },
+  "l9": {
+   "at": 25.182,
+   "dur": 3.135
+  }
+ },
+ "subs": [
+  {
+   "a": 0.12,
+   "b": 1.135,
+   "lines": [
+    "Había *dos chivos*."
+   ]
+  },
+  {
+   "a": 1.135,
+   "b": 2.81,
+   "lines": [
+    "Uno se iba *vivo*",
+    "al desierto."
+   ]
+  },
+  {
+   "a": 2.81,
+   "b": 4.215,
+   "lines": [
+    "¿Qué *culpa* tenía?"
+   ]
+  },
+  {
+   "a": 4.275,
+   "b": 5.557,
+   "lines": [
+    "*Ninguna*."
+   ]
+  },
+  {
+   "a": 5.647,
+   "b": 7.391,
+   "lines": [
+    "Una vez al año,",
+    "el *sacerdote*"
+   ]
+  },
+  {
+   "a": 7.391,
+   "b": 9.939,
+   "lines": [
+    "ponía *las dos manos*",
+    "sobre *su cabeza*,"
+   ]
+  },
+  {
+   "a": 9.979,
+   "b": 12.919,
+   "lines": [
+    "y confesaba las faltas",
+    "de *todo el pueblo*."
+   ]
+  },
+  {
+   "a": 12.989,
+   "b": 15.923,
+   "lines": [
+    "Después lo llevaban *lejos*,",
+    "al desierto."
+   ]
+  },
+  {
+   "a": 16.013,
+   "b": 17.865,
+   "lines": [
+    "Se iba con la *culpa de todos*."
+   ]
+  },
+  {
+   "a": 17.865,
+   "b": 19.142,
+   "lines": [
+    "Y *no volvía*."
+   ]
+  },
+  {
+   "a": 19.232,
+   "b": 20.658,
+   "lines": [
+    "Por eso hoy",
+    "llamamos así"
+   ]
+  },
+  {
+   "a": 20.658,
+   "b": 22.892,
+   "lines": [
+    "al que *paga*",
+    "por lo que *no hizo*."
+   ]
+  },
+  {
+   "a": 22.952,
+   "b": 25.112,
+   "lines": [
+    "Está en *Levítico* dieciséis."
+   ]
+  },
+  {
+   "a": 25.152,
+   "b": 27.359,
+   "lines": [
+    "¿Te ha tocado ser",
+    "*el chivo expiatorio*?"
+   ]
+  },
+  {
+   "a": 27.359,
+   "b": 28.957,
+   "lines": [
+    "Escribe *sí* o *no*."
+   ]
+  }
+ ]
+}

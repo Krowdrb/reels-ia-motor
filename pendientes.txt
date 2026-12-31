@@ -6,6 +6,7 @@
 frase-lavarse-las-manos
 frase-fruto-prohibido
 frase-ojo-por-ojo
+frase-chivo-expiatorio
 cuantos-magos
 magos-otro-camino
 elias-doce-cantaros-3d
