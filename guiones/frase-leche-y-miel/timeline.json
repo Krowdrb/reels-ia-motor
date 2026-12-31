@@ -1,0 +1,142 @@
+{
+ "DUR": 28.82,
+ "L": {
+  "l1": {
+   "at": 0.15,
+   "dur": 4.566
+  },
+  "l2": {
+   "at": 5.166,
+   "dur": 2.425
+  },
+  "l3": {
+   "at": 8.041,
+   "dur": 2.374
+  },
+  "l4": {
+   "at": 11.065,
+   "dur": 2.958
+  },
+  "l5": {
+   "at": 14.573,
+   "dur": 2.574
+  },
+  "l6": {
+   "at": 17.547,
+   "dur": 2.083
+  },
+  "l7": {
+   "at": 20.13,
+   "dur": 3.448
+  },
+  "l8": {
+   "at": 24.128,
+   "dur": 1.753
+  },
+  "l9": {
+   "at": 26.281,
+   "dur": 1.743
+  }
+ },
+ "subs": [
+  {
+   "a": 0.12,
+   "b": 2.531,
+   "lines": [
+    "*Leche y miel* aparece",
+    "unas *veinte veces*"
+   ]
+  },
+  {
+   "a": 2.531,
+   "b": 3.353,
+   "lines": [
+    "en la Biblia."
+   ]
+  },
+  {
+   "a": 3.353,
+   "b": 5.076,
+   "lines": [
+    "¿Eran *ríos de verdad*?"
+   ]
+  },
+  {
+   "a": 5.136,
+   "b": 7.951,
+   "lines": [
+    "*Moisés* cuidaba ovejas",
+    "en el desierto."
+   ]
+  },
+  {
+   "a": 8.011,
+   "b": 9.435,
+   "lines": [
+    "Vio una *zarza* que ardía,"
+   ]
+  },
+  {
+   "a": 9.435,
+   "b": 10.935,
+   "lines": [
+    "y *no se quemaba*."
+   ]
+  },
+  {
+   "a": 11.035,
+   "b": 14.463,
+   "lines": [
+    "Desde ahí, *Dios* le habló",
+    "de una tierra *buena y ancha*."
+   ]
+  },
+  {
+   "a": 14.543,
+   "b": 17.467,
+   "lines": [
+    "*Leche*, porque había pasto",
+    "para los rebaños."
+   ]
+  },
+  {
+   "a": 17.517,
+   "b": 20.03,
+   "lines": [
+    "*Miel*, porque había",
+    "flores y frutos."
+   ]
+  },
+  {
+   "a": 20.1,
+   "b": 20.9,
+   "lines": [
+    "No eran ríos."
+   ]
+  },
+  {
+   "a": 20.9,
+   "b": 24.018,
+   "lines": [
+    "Era una forma de decir:",
+    "*aquí no falta nada*."
+   ]
+  },
+  {
+   "a": 24.098,
+   "b": 26.201,
+   "lines": [
+    "Está en *Éxodo*",
+    "tres, ocho."
+   ]
+  },
+  {
+   "a": 26.251,
+   "b": 28.664,
+   "lines": [
+    "¿Cuál es *tu tierra",
+    "prometida*?"
+   ]
+  }
+ ]
+}
