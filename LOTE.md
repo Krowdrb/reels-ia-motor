@@ -1,5 +1,22 @@
 # Lote 21 dic 2026 – 12 ene 2027 (un reel por día)
 
+Estado al 2026-12-31: **dos videos al día desde el 1 ene** (decisión del dueño): la historia a las 10:00 y una frase de la Biblia en estilo cubos a las 18:00 (el 4 ene al revés, porque David ya está a las 18:00). Las 12 frases están preparadas; el dueño las renderiza en la laptop. Guiones aprobados por él el 31 dic.
+
+| Día | Hora | Frase (cubos) | Estado |
+|---|---|---|---|
+| 1 ene | 18:00 | frase-lavarse-las-manos | preparado, falta render |
+| 2 ene | 18:00 | frase-fruto-prohibido | preparado, falta render |
+| 3 ene | 18:00 | frase-ojo-por-ojo | preparado, falta render |
+| 4 ene | 10:00 | frase-chivo-expiatorio | preparado, falta render |
+| 5 ene | 18:00 | frase-mover-montanas | preparado, falta render |
+| 6 ene | 18:00 | frase-lobos-piel-oveja | preparado, falta render |
+| 7 ene | 18:00 | frase-sudor-de-tu-frente | preparado, falta render |
+| 8 ene | 18:00 | frase-leche-y-miel | preparado, falta render |
+| 9 ene | 18:00 | frase-nada-nuevo-bajo-el-sol | preparado, falta render |
+| 10 ene | 18:00 | frase-cordero-al-matadero | preparado, falta render |
+| 11 ene | 18:00 | frase-cosechar-lo-que-se-siembra | preparado, falta render |
+| 12 ene | 18:00 | frase-gota-en-el-oceano | preparado, falta render |
+
 Estado al 2026-12-30 10:15: el dueño renderizó 4 películas (16–25 min cada una) y pausó. Revisadas y programadas del 1 al 4 ene; el agua de Naamán ya sale bien. **Faltan por renderizar 8, del 5 al 12 ene.** Metricool ignora isAiGenerated en Facebook.
 
 Estado al 2026-12-30 08:16: lote de preparación terminado. No llegó ningún render nuevo, así que no se programó nada. Programado hasta el 31 dic. **Sin video del 1 al 12 ene (12 películas listas, falta render en la laptop).**

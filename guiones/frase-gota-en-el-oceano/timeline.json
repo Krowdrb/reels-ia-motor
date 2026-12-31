@@ -1,0 +1,144 @@
+{
+ "DUR": 29.37,
+ "L": {
+  "l1": {
+   "at": 0.15,
+   "dur": 4.0
+  },
+  "l2": {
+   "at": 4.6,
+   "dur": 3.982
+  },
+  "l3": {
+   "at": 9.032,
+   "dur": 2.552
+  },
+  "l4": {
+   "at": 12.034,
+   "dur": 2.872
+  },
+  "l5": {
+   "at": 15.556,
+   "dur": 1.753
+  },
+  "l6": {
+   "at": 17.809,
+   "dur": 2.211
+  },
+  "l7": {
+   "at": 20.47,
+   "dur": 2.894
+  },
+  "l8": {
+   "at": 23.964,
+   "dur": 2.04
+  },
+  "l9": {
+   "at": 26.404,
+   "dur": 2.169
+  }
+ },
+ "subs": [
+  {
+   "a": 0.12,
+   "b": 2.412,
+   "lines": [
+    "*Una gota en el océano*",
+    "no está en la Biblia."
+   ]
+  },
+  {
+   "a": 2.412,
+   "b": 4.51,
+   "lines": [
+    "Pero hay *otra gota*.",
+    "¿Dónde caía?"
+   ]
+  },
+  {
+   "a": 4.57,
+   "b": 7.31,
+   "lines": [
+    "El pueblo de *Israel*",
+    "estaba lejos de su casa,"
+   ]
+  },
+  {
+   "a": 7.31,
+   "b": 8.942,
+   "lines": [
+    "y se sentía *pequeño*."
+   ]
+  },
+  {
+   "a": 9.002,
+   "b": 11.944,
+   "lines": [
+    "Entonces",
+    "el profeta *Isaías* escribió:"
+   ]
+  },
+  {
+   "a": 12.004,
+   "b": 13.739,
+   "lines": [
+    "las *naciones* son",
+    "como la *gota*"
+   ]
+  },
+  {
+   "a": 13.739,
+   "b": 15.426,
+   "lines": [
+    "que cae de *un cubo*."
+   ]
+  },
+  {
+   "a": 15.526,
+   "b": 17.709,
+   "lines": [
+    "Como *polvo*",
+    "en una balanza."
+   ]
+  },
+  {
+   "a": 17.779,
+   "b": 20.38,
+   "lines": [
+    "No decía que *tú*",
+    "fueras poca cosa."
+   ]
+  },
+  {
+   "a": 20.44,
+   "b": 22.04,
+   "lines": [
+    "Decía que lo que *te asusta*"
+   ]
+  },
+  {
+   "a": 22.04,
+   "b": 23.844,
+   "lines": [
+    "es pequeño",
+    "para *Dios*."
+   ]
+  },
+  {
+   "a": 23.934,
+   "b": 26.324,
+   "lines": [
+    "Está en *Isaías*",
+    "cuarenta, quince."
+   ]
+  },
+  {
+   "a": 26.374,
+   "b": 29.213,
+   "lines": [
+    "¿Qué *gota*",
+    "te parece hoy *un océano*?"
+   ]
+  }
+ ]
+}

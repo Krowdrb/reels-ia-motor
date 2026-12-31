@@ -72,3 +72,9 @@ Películas de referencia: `nacimiento-de-jesus-3d` (noche, interior, gloria), `m
 
 ## Revisión en la nube (sin tarjeta gráfica, solo fotogramas)
 `LEMO_ANGLE=swiftshader node core/render/still.mjs films/SLUG 0 3.6 6.5 … --size 1080x1920 --out films/SLUG/out` y lo mismo con `films/SLUG/cover 0`. Siempre a 1080x1920. Mira el cuadro 0, uno por plano, los dos lados de cada corte y el último. El MP4 final solo se hace en la laptop.
+
+## Estilo cubos (31 dic 2026, serie «Frases de la Biblia»)
+Kit `src/cubos.js`, encima de `kit3d.js`: `pelicula({titulo,ref,planos,suelo})` lleva reloj, luz, cámara y Clawd. `a:{l:-1|1,d:mín}` coloca a Clawd solo, entero y por encima de los subtítulos. Piezas: `gente`, `gentio`, `bicho`, `caballo`, `arbol`, `palma`, `casa`, `columna`, `tienda`, `agua`, `fuego`, `desierto`, `prado`, `cerros`, `nubes`.
+Los datos de cada película (guion, música, portada, descripción) y las escenas están en `herramientas/frases/pelis/SLUG.py` y `.js`; `fin.sh`, `hoja.sh`, `cierre.sh` y `guarda.sh` (cópialos a `~/fab`) arman, revisan y guardan.
+- Diseños propios: nada de nombres, logos, personajes ni texturas de videojuegos.
+- Lo que se apaga o se mueve dentro de un plano (`visible`, `scale`, brazos) se vuelve a poner en los demás planos que lo usan; `repetible.mjs` lo detecta.
