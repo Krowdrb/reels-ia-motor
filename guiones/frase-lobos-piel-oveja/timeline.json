@@ -1,0 +1,135 @@
+{
+ "DUR": 26.68,
+ "L": {
+  "l1": {
+   "at": 0.15,
+   "dur": 2.83
+  },
+  "l2": {
+   "at": 3.48,
+   "dur": 2.017
+  },
+  "l3": {
+   "at": 5.947,
+   "dur": 2.659
+  },
+  "l4": {
+   "at": 9.006,
+   "dur": 2.395
+  },
+  "l5": {
+   "at": 12.101,
+   "dur": 2.168
+  },
+  "l6": {
+   "at": 14.769,
+   "dur": 2.142
+  },
+  "l7": {
+   "at": 17.511,
+   "dur": 2.254
+  },
+  "l8": {
+   "at": 20.215,
+   "dur": 3.662
+  },
+  "l9": {
+   "at": 24.327,
+   "dur": 1.552
+  }
+ },
+ "subs": [
+  {
+   "a": 0.12,
+   "b": 2.243,
+   "lines": [
+    "Una de estas",
+    "*diez ovejas* es *un lobo*."
+   ]
+  },
+  {
+   "a": 2.243,
+   "b": 3.38,
+   "lines": [
+    "¿Sabes *cuál*?"
+   ]
+  },
+  {
+   "a": 3.45,
+   "b": 5.857,
+   "lines": [
+    "Por fuera,",
+    "todas parecen *iguales*."
+   ]
+  },
+  {
+   "a": 5.917,
+   "b": 8.926,
+   "lines": [
+    "*Jesús* lo advirtió:",
+    "vienen vestidos de *ovejas*,"
+   ]
+  },
+  {
+   "a": 8.976,
+   "b": 11.961,
+   "lines": [
+    "pero por dentro",
+    "son *lobos hambrientos*."
+   ]
+  },
+  {
+   "a": 12.071,
+   "b": 13.335,
+   "lines": [
+    "¿Y cómo se descubren?"
+   ]
+  },
+  {
+   "a": 13.335,
+   "b": 14.669,
+   "lines": [
+    "*No* por la piel."
+   ]
+  },
+  {
+   "a": 14.739,
+   "b": 17.391,
+   "lines": [
+    "*Por sus frutos*",
+    "los van a conocer."
+   ]
+  },
+  {
+   "a": 17.481,
+   "b": 20.125,
+   "lines": [
+    "Un árbol *bueno*",
+    "no da frutos *malos*."
+   ]
+  },
+  {
+   "a": 20.185,
+   "b": 22.108,
+   "lines": [
+    "Hablaba de",
+    "los *falsos profetas*."
+   ]
+  },
+  {
+   "a": 22.108,
+   "b": 24.237,
+   "lines": [
+    "Está en *Mateo* siete, quince."
+   ]
+  },
+  {
+   "a": 24.297,
+   "b": 26.519,
+   "lines": [
+    "¿Ya encontraste",
+    "*al lobo*?"
+   ]
+  }
+ ]
+}
