@@ -1,0 +1,68 @@
+[
+ {
+  "id": "l1",
+  "text": "Nada nuevo bajo el sol tiene más de dos mil años. ¿Quién estaba tan cansado?",
+  "voice": "ef_dora",
+  "speed": 0.95,
+  "lang": "es-419",
+  "rate": "-12%"
+ },
+ {
+  "id": "l2",
+  "text": "Un hombre que lo había probado todo.",
+  "voice": "ef_dora",
+  "speed": 0.95,
+  "lang": "es-419"
+ },
+ {
+  "id": "l3",
+  "text": "En la Biblia lo llaman el Predicador.",
+  "voice": "ef_dora",
+  "speed": 0.95,
+  "lang": "es-419"
+ },
+ {
+  "id": "l4",
+  "text": "Miró el sol: sale, se pone, y vuelve a salir.",
+  "voice": "ef_dora",
+  "speed": 0.95,
+  "lang": "es-419"
+ },
+ {
+  "id": "l5",
+  "text": "Miró los ríos: corren al mar, y el mar nunca se llena.",
+  "voice": "ef_dora",
+  "speed": 0.95,
+  "lang": "es-419"
+ },
+ {
+  "id": "l6",
+  "text": "Y escribió: lo que fue, eso mismo será.",
+  "voice": "ef_dora",
+  "speed": 0.95,
+  "lang": "es-419",
+  "rate": "-26%"
+ },
+ {
+  "id": "l7",
+  "text": "No hay nada nuevo debajo del sol.",
+  "voice": "ef_dora",
+  "speed": 0.95,
+  "lang": "es-419",
+  "rate": "-26%"
+ },
+ {
+  "id": "l8",
+  "text": "Está en Eclesiastés uno, nueve.",
+  "voice": "ef_dora",
+  "speed": 0.95,
+  "lang": "es-419"
+ },
+ {
+  "id": "l9",
+  "text": "¿Qué se repite siempre en tu vida?",
+  "voice": "ef_dora",
+  "speed": 0.95,
+  "lang": "es-419"
+ }
+]

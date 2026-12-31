@@ -1,0 +1,129 @@
+{
+ "DUR": 27.96,
+ "L": {
+  "l1": {
+   "at": 0.15,
+   "dur": 4.451
+  },
+  "l2": {
+   "at": 5.051,
+   "dur": 2.083
+  },
+  "l3": {
+   "at": 7.584,
+   "dur": 2.214
+  },
+  "l4": {
+   "at": 10.298,
+   "dur": 2.716
+  },
+  "l5": {
+   "at": 13.514,
+   "dur": 2.976
+  },
+  "l6": {
+   "at": 17.14,
+   "dur": 2.488
+  },
+  "l7": {
+   "at": 20.078,
+   "dur": 2.106
+  },
+  "l8": {
+   "at": 22.784,
+   "dur": 1.998
+  },
+  "l9": {
+   "at": 25.182,
+   "dur": 1.978
+  }
+ },
+ "subs": [
+  {
+   "a": 0.12,
+   "b": 3.027,
+   "lines": [
+    "*Nada nuevo bajo el sol*",
+    "tiene más de *dos mil años*."
+   ]
+  },
+  {
+   "a": 3.027,
+   "b": 4.961,
+   "lines": [
+    "¿Quién estaba",
+    "*tan cansado*?"
+   ]
+  },
+  {
+   "a": 5.021,
+   "b": 7.494,
+   "lines": [
+    "Un hombre que",
+    "lo había *probado todo*."
+   ]
+  },
+  {
+   "a": 7.554,
+   "b": 10.198,
+   "lines": [
+    "En la Biblia",
+    "lo llaman *el Predicador*."
+   ]
+  },
+  {
+   "a": 10.268,
+   "b": 13.414,
+   "lines": [
+    "Miró *el sol*: sale, se pone,",
+    "y vuelve a salir."
+   ]
+  },
+  {
+   "a": 13.484,
+   "b": 15.112,
+   "lines": [
+    "Miró *los ríos*: corren al mar,"
+   ]
+  },
+  {
+   "a": 15.112,
+   "b": 17.01,
+   "lines": [
+    "y el mar *nunca se llena*."
+   ]
+  },
+  {
+   "a": 17.11,
+   "b": 19.988,
+   "lines": [
+    "Y escribió: *lo que fue*,",
+    "eso mismo *será*."
+   ]
+  },
+  {
+   "a": 20.048,
+   "b": 22.664,
+   "lines": [
+    "No hay *nada nuevo*",
+    "debajo del sol."
+   ]
+  },
+  {
+   "a": 22.754,
+   "b": 25.102,
+   "lines": [
+    "Está en *Eclesiastés*",
+    "uno, nueve."
+   ]
+  },
+  {
+   "a": 25.152,
+   "b": 27.8,
+   "lines": [
+    "¿Qué se repite *siempre*",
+    "en tu vida?"
+   ]
+  }
+ ]
+}
