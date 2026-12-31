@@ -20,4 +20,5 @@ frase-nada-nuevo-bajo-el-sol
 bautismo-de-jesus
 frase-cordero-al-matadero
 zaqueo-cuatro-veces
+frase-cosechar-lo-que-se-siembra
 jonas-tres-dias
