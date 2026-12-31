@@ -5,6 +5,7 @@
 # y luego se actualiza el post que ya está programado en Metricool (no se crea otro).
 frase-lavarse-las-manos
 frase-fruto-prohibido
+frase-ojo-por-ojo
 cuantos-magos
 magos-otro-camino
 elias-doce-cantaros-3d
