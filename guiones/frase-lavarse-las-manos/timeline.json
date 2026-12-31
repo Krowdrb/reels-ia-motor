@@ -1,0 +1,164 @@
+{
+ "DUR": 30.8,
+ "L": {
+  "l1": {
+   "at": 0.15,
+   "dur": 4.238
+  },
+  "l2": {
+   "at": 4.838,
+   "dur": 1.724
+  },
+  "l3": {
+   "at": 6.912,
+   "dur": 3.148
+  },
+  "l4": {
+   "at": 10.56,
+   "dur": 2.586
+  },
+  "l5": {
+   "at": 13.596,
+   "dur": 3.491
+  },
+  "l6": {
+   "at": 17.787,
+   "dur": 2.044
+  },
+  "l7": {
+   "at": 20.431,
+   "dur": 3.406
+  },
+  "l8": {
+   "at": 24.337,
+   "dur": 2.531
+  },
+  "l9": {
+   "at": 27.268,
+   "dur": 2.83
+  }
+ },
+ "subs": [
+  {
+   "a": 0.12,
+   "b": 1.947,
+   "lines": [
+    "Un gobernador",
+    "se lavó *las manos*"
+   ]
+  },
+  {
+   "a": 1.947,
+   "b": 3.006,
+   "lines": [
+    "hace *dos mil años*."
+   ]
+  },
+  {
+   "a": 3.006,
+   "b": 4.748,
+   "lines": [
+    "¿Por qué",
+    "*lo repites tú*?"
+   ]
+  },
+  {
+   "a": 4.808,
+   "b": 6.842,
+   "lines": [
+    "Se llamaba",
+    "*Poncio Pilato*."
+   ]
+  },
+  {
+   "a": 6.882,
+   "b": 8.163,
+   "lines": [
+    "Tenía delante a *Jesús*,"
+   ]
+  },
+  {
+   "a": 8.163,
+   "b": 10.46,
+   "lines": [
+    "y no encontraba en él",
+    "*nada malo*."
+   ]
+  },
+  {
+   "a": 10.53,
+   "b": 13.506,
+   "lines": [
+    "Pero la multitud",
+    "gritaba *cada vez más*."
+   ]
+  },
+  {
+   "a": 13.566,
+   "b": 14.791,
+   "lines": [
+    "Entonces pidió *agua*,"
+   ]
+  },
+  {
+   "a": 14.791,
+   "b": 17.647,
+   "lines": [
+    "y se lavó las manos",
+    "*delante de todos*."
+   ]
+  },
+  {
+   "a": 17.757,
+   "b": 18.971,
+   "lines": [
+    "*Soy inocente*, dijo."
+   ]
+  },
+  {
+   "a": 18.971,
+   "b": 20.311,
+   "lines": [
+    "Y *lo entregó*."
+   ]
+  },
+  {
+   "a": 20.401,
+   "b": 21.92,
+   "lines": [
+    "El agua limpió *sus manos*."
+   ]
+  },
+  {
+   "a": 21.92,
+   "b": 24.237,
+   "lines": [
+    "La decisión",
+    "siguió siendo *suya*."
+   ]
+  },
+  {
+   "a": 24.307,
+   "b": 27.188,
+   "lines": [
+    "Está en *Mateo*",
+    "veintisiete, veinticuatro."
+   ]
+  },
+  {
+   "a": 27.238,
+   "b": 29.143,
+   "lines": [
+    "¿Alguna vez",
+    "te lavaste *las manos*?"
+   ]
+  },
+  {
+   "a": 29.143,
+   "b": 30.658,
+   "lines": [
+    "Escribe *sí* o *no*."
+   ]
+  }
+ ]
+}
