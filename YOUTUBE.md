@@ -9,8 +9,8 @@ Solo al completarse, quitar youtube del post de Metricool si lo tiene (caná, da
 
 | Fecha | Video | vidIQ postId | Estado |
 |---|---|---|---|
-| 3 ene 10:00 | cana-seis-tinajas | 13755260-c50f-4857-99f4-0b71b44389dd | enviado |
-| 3 ene 18:00 | frase-ojo-por-ojo | 4e0cd0a8-f26f-483e-abb4-f705e863bb25 | enviado |
+| 3 ene 10:00 | cana-seis-tinajas | 13755260-c50f-4857-99f4-0b71b44389dd | subido, sale solo (SGDd_SUgyEs) |
+| 3 ene 18:00 | frase-ojo-por-ojo | 4e0cd0a8-f26f-483e-abb4-f705e863bb25 | subido, sale solo (EJBhlfj8IL0) |
 | 4 ene 10:00 | frase-chivo-expiatorio | | pendiente |
 | 4 ene 18:00 | david-siete-hermanos | | pendiente |
 | 5 ene 10:00 | cuantos-magos | | pendiente |
