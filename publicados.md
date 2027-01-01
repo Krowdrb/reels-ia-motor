@@ -71,3 +71,4 @@
 | 2027-01-01 | frase-lavarse-las-manos | Biblia: datos (frases) | Mateo 27:24 | clawd-3d cubos | render en laptop | facebook, tiktok, youtube | programado 1 ene 2027 18:00 Bogotá |
 | 2027-01-01 | frase-fruto-prohibido | Biblia: datos (frases) | Génesis 3 | clawd-3d cubos | render en laptop | facebook, tiktok, youtube | programado 2 ene 2027 18:00 Bogotá |
 | 2027-01-01 | ebenezer-hasta-aqui | AVISO: el 31 dic salió en Facebook y TikTok, pero YouTube falló: Metricool Free permite por ahora 4 videos de YouTube al mes |
+| 2027-01-01 | frase-ojo-por-ojo | Biblia: datos (frases) | Éxodo 21:23–25 · Mateo 5:38–39 | clawd-3d cubos | render en la nube | facebook, tiktok (Metricool) + youtube (vidIQ) | programado 3 ene 2027 18:00 Bogotá |
