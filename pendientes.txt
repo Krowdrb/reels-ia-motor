@@ -4,7 +4,6 @@
 # «rehacer» = el MP4 ya existe pero hay una versión mejorada: se vuelve a renderizar y se reemplaza,
 # y luego se actualiza el post que ya está programado en Metricool (no se crea otro).
 frase-nada-nuevo-bajo-el-sol
-frase-cordero-al-matadero
 zaqueo-cuatro-veces
 frase-cosechar-lo-que-se-siembra
 jonas-tres-dias
