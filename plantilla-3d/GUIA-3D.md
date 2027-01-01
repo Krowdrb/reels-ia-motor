@@ -78,3 +78,5 @@ Kit `src/cubos.js`, encima de `kit3d.js`: `pelicula({titulo,ref,planos,suelo})` 
 Los datos de cada película (guion, música, portada, descripción) y las escenas están en `herramientas/frases/pelis/SLUG.py` y `.js`; `fin.sh`, `hoja.sh`, `cierre.sh` y `guarda.sh` (cópialos a `~/fab`) arman, revisan y guardan.
 - Diseños propios: nada de nombres, logos, personajes ni texturas de videojuegos.
 - Lo que se apaga o se mueve dentro de un plano (`visible`, `scale`, brazos) se vuelve a poner en los demás planos que lo usan; `repetible.mjs` lo detecta.
+
+**Ojo con los muebles (1 ene 2027):** el sitio automático de Clawd no sabe dónde hay mesas ni carros. En los planos con mesa, pon `c:{x,z}` a mano y mira el plano al empezar y al acabar: en tres películas Clawd quedaba metido en la mesa.
