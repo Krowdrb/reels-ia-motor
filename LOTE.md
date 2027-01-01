@@ -12,7 +12,7 @@ Estado al 2026-12-31: **dos videos al día desde el 1 ene** (decisión del dueñ
 | 6 ene | 18:00 | frase-lobos-piel-oveja | programado en Metricool |
 | 7 ene | 18:00 | frase-sudor-de-tu-frente | programado en Metricool |
 | 8 ene | 18:00 | frase-leche-y-miel | programado en Metricool |
-| 9 ene | 18:00 | frase-nada-nuevo-bajo-el-sol | preparado, falta render |
+| 9 ene | 18:00 | frase-nada-nuevo-bajo-el-sol | programado en Metricool |
 | 10 ene | 18:00 | frase-cordero-al-matadero | programado en Metricool |
 | 11 ene | 18:00 | frase-cosechar-lo-que-se-siembra | programado en Metricool |
 | 12 ene | 18:00 | frase-gota-en-el-oceano | programado en Metricool |

@@ -88,3 +88,4 @@
 | 2027-01-01 | frase-cosechar-lo-que-se-siembra | Biblia: datos (frases) | Gálatas 6:7–9 | clawd-3d cubos | render en la nube | facebook, tiktok (Metricool) + youtube (vidIQ) | programado 11 ene 2027 18:00 Bogotá |
 | 2027-01-01 | jonas-tres-dias | Biblia | Jonás 1–3 | clawd-3d | render en la nube | facebook, tiktok (Metricool) + youtube (vidIQ) | programado 12 ene 2027 10:00 Bogotá |
 | 2027-01-01 | frase-gota-en-el-oceano | Biblia: datos (frases) | Isaías 40:12–15, 27–31 | clawd-3d cubos | render en la nube | facebook, tiktok (Metricool) + youtube (vidIQ) | programado 12 ene 2027 18:00 Bogotá |
+| 2027-01-01 | frase-nada-nuevo-bajo-el-sol | Biblia: datos (frases) | Eclesiastés 1:4–9 | clawd-3d cubos | render en la nube | facebook, tiktok (Metricool) + youtube (vidIQ) | programado 9 ene 2027 18:00 Bogotá |
