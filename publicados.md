@@ -77,3 +77,4 @@
 | 2027-01-01 | frase-mover-montanas | Biblia: datos (frases) | Mateo 17:14–20 | clawd-3d cubos | render en la nube | facebook, tiktok (Metricool) + youtube (vidIQ) | programado 5 ene 2027 18:00 Bogotá |
 | 2027-01-01 | magos-otro-camino | Biblia | Mateo 2:3–12 | clawd-3d | render en la nube | facebook, tiktok (Metricool) + youtube (vidIQ) | programado 6 ene 2027 10:00 Bogotá |
 | 2027-01-01 | frase-lobos-piel-oveja | Biblia: datos (frases) | Mateo 7:15–20 | clawd-3d cubos | render en la nube | facebook, tiktok (Metricool) + youtube (vidIQ) | programado 6 ene 2027 18:00 Bogotá |
+| 2027-01-01 | elias-doce-cantaros-3d | Biblia | 1 Reyes 18:20–39 | clawd-3d | render en la nube | facebook, tiktok (Metricool) + youtube (vidIQ) | programado 7 ene 2027 10:00 Bogotá |
