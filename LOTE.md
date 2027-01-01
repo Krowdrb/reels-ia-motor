@@ -64,7 +64,7 @@ Estado al 2026-12-21 17:30 Bogotá: 5 de 23 días programados (21–25 dic); Jos
 | 6 ene | magos-otro-camino (3D) | — | programado en Metricool |
 | 7 ene | elias-doce-cantaros-3d (3D) | — | programado en Metricool |
 | 8 ene | josue-sol-detente (3D) | — | programado en Metricool |
-| 9 ene | moises-tres-vidas (3D) | — | preparado, falta render |
+| 9 ene | moises-tres-vidas (3D) | — | programado en Metricool |
 | 10 ene | bautismo-de-jesus (3D, fecha fija) | — | preparado, falta render |
 | 11 ene | zaqueo-cuatro-veces (3D) | — | preparado, falta render |
 | 12 ene | jonas-tres-dias (3D) | — | preparado, falta render |
