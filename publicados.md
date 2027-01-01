@@ -86,3 +86,4 @@
 | 2027-01-01 | frase-cordero-al-matadero | Biblia: datos (frases) | Isaías 53:7 · Hechos 8:26–35 | clawd-3d cubos | render en la nube | facebook, tiktok (Metricool) + youtube (vidIQ) | programado 10 ene 2027 18:00 Bogotá |
 | 2027-01-01 | zaqueo-cuatro-veces | Biblia | Lucas 19:1–10 | clawd-3d | render en la nube | facebook, tiktok (Metricool) + youtube (vidIQ) | programado 11 ene 2027 10:00 Bogotá |
 | 2027-01-01 | frase-cosechar-lo-que-se-siembra | Biblia: datos (frases) | Gálatas 6:7–9 | clawd-3d cubos | render en la nube | facebook, tiktok (Metricool) + youtube (vidIQ) | programado 11 ene 2027 18:00 Bogotá |
+| 2027-01-01 | jonas-tres-dias | Biblia | Jonás 1–3 | clawd-3d | render en la nube | facebook, tiktok (Metricool) + youtube (vidIQ) | programado 12 ene 2027 10:00 Bogotá |

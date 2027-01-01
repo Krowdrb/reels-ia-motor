@@ -67,7 +67,7 @@ Estado al 2026-12-21 17:30 Bogotá: 5 de 23 días programados (21–25 dic); Jos
 | 9 ene | moises-tres-vidas (3D) | — | programado en Metricool |
 | 10 ene | bautismo-de-jesus (3D, fecha fija) | — | programado en Metricool |
 | 11 ene | zaqueo-cuatro-veces (3D) | — | programado en Metricool |
-| 12 ene | jonas-tres-dias (3D) | — | preparado, falta render |
+| 12 ene | jonas-tres-dias (3D) | — | programado en Metricool |
 
 Si un día pasa sin video, su película pasa al siguiente día libre; nacimiento-de-jesus se queda en el 24.
 
