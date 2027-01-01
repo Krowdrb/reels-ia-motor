@@ -80,3 +80,4 @@
 | 2027-01-01 | elias-doce-cantaros-3d | Biblia | 1 Reyes 18:20–39 | clawd-3d | render en la nube | facebook, tiktok (Metricool) + youtube (vidIQ) | programado 7 ene 2027 10:00 Bogotá |
 | 2027-01-01 | frase-sudor-de-tu-frente | Biblia: datos (frases) | Génesis 2:15 y 3:17–19 | clawd-3d cubos | render en la nube | facebook, tiktok (Metricool) + youtube (vidIQ) | programado 7 ene 2027 18:00 Bogotá |
 | 2027-01-01 | josue-sol-detente | Biblia | Josué 10:6–14 | clawd-3d | render en la nube | facebook, tiktok (Metricool) + youtube (vidIQ) | programado 8 ene 2027 10:00 Bogotá |
+| 2027-01-01 | frase-leche-y-miel | Biblia: datos (frases) | Éxodo 3:1–8 | clawd-3d cubos | render en la nube | facebook, tiktok (Metricool) + youtube (vidIQ) | programado 8 ene 2027 18:00 Bogotá |
