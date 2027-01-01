@@ -14,7 +14,7 @@ Estado al 2026-12-31: **dos videos al día desde el 1 ene** (decisión del dueñ
 | 8 ene | 18:00 | frase-leche-y-miel | programado en Metricool |
 | 9 ene | 18:00 | frase-nada-nuevo-bajo-el-sol | preparado, falta render |
 | 10 ene | 18:00 | frase-cordero-al-matadero | programado en Metricool |
-| 11 ene | 18:00 | frase-cosechar-lo-que-se-siembra | preparado, falta render |
+| 11 ene | 18:00 | frase-cosechar-lo-que-se-siembra | programado en Metricool |
 | 12 ene | 18:00 | frase-gota-en-el-oceano | preparado, falta render |
 
 Estado al 2026-12-30 10:15: el dueño renderizó 4 películas (16–25 min cada una) y pausó. Revisadas y programadas del 1 al 4 ene; el agua de Naamán ya sale bien. **Faltan por renderizar 8, del 5 al 12 ene.** Metricool ignora isAiGenerated en Facebook.
