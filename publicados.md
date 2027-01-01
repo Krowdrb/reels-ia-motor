@@ -70,7 +70,7 @@
 | 2026-12-30 | david-siete-hermanos | Biblia: historias | 1 Samuel 16:1–13 | clawd-3d | render en laptop | facebook, tiktok, youtube | programado 4 ene 2027 18:00 Bogotá |
 | 2027-01-01 | frase-lavarse-las-manos | Biblia: datos (frases) | Mateo 27:24 | clawd-3d cubos | render en laptop | facebook, tiktok, youtube | programado 1 ene 2027 18:00 Bogotá |
 | 2027-01-01 | frase-fruto-prohibido | Biblia: datos (frases) | Génesis 3 | clawd-3d cubos | render en laptop | facebook, tiktok, youtube | programado 2 ene 2027 18:00 Bogotá |
-| 2027-01-01 | ebenezer-hasta-aqui | AVISO: el 31 dic salió en Facebook y TikTok, pero YouTube falló: Metricool Free permite por ahora 4 videos de YouTube al mes |
+| 2027-01-01 | ebenezer-hasta-aqui | AVISO: Metricool marcó error en YouTube (límite de 4 al mes), pero el video SÍ está en el canal desde el 31 dic (ogKOW1sF9Gk, lo subió Claude Duet a pedido del dueño). Igual el del 30 dic (Ubpt3XHw16A). La copia 5g1aztxXjKU quedó en privado. Antes de subir a YouTube, mirar siempre el canal |
 | 2027-01-01 | frase-ojo-por-ojo | Biblia: datos (frases) | Éxodo 21:23–25 · Mateo 5:38–39 | clawd-3d cubos | render en la nube | facebook, tiktok (Metricool) + youtube (vidIQ) | programado 3 ene 2027 18:00 Bogotá |
 | 2027-01-01 | frase-chivo-expiatorio | Biblia: datos (frases) | Levítico 16:7–10, 20–22 | clawd-3d cubos | render en la nube | facebook, tiktok (Metricool) + youtube (vidIQ) | programado 4 ene 2027 10:00 Bogotá |
 | 2027-01-01 | cuantos-magos | Biblia | Mateo 2:1–12 | clawd-3d | render en la nube | facebook, tiktok (Metricool) + youtube (vidIQ) | programado 5 ene 2027 10:00 Bogotá |
