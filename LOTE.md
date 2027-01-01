@@ -8,7 +8,7 @@ Estado al 2026-12-31: **dos videos al día desde el 1 ene** (decisión del dueñ
 | 2 ene | 18:00 | frase-fruto-prohibido | programado en Metricool |
 | 3 ene | 18:00 | frase-ojo-por-ojo | programado en Metricool |
 | 4 ene | 10:00 | frase-chivo-expiatorio | programado en Metricool |
-| 5 ene | 18:00 | frase-mover-montanas | preparado, falta render |
+| 5 ene | 18:00 | frase-mover-montanas | programado en Metricool |
 | 6 ene | 18:00 | frase-lobos-piel-oveja | preparado, falta render |
 | 7 ene | 18:00 | frase-sudor-de-tu-frente | preparado, falta render |
 | 8 ene | 18:00 | frase-leche-y-miel | preparado, falta render |

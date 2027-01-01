@@ -74,3 +74,4 @@
 | 2027-01-01 | frase-ojo-por-ojo | Biblia: datos (frases) | Éxodo 21:23–25 · Mateo 5:38–39 | clawd-3d cubos | render en la nube | facebook, tiktok (Metricool) + youtube (vidIQ) | programado 3 ene 2027 18:00 Bogotá |
 | 2027-01-01 | frase-chivo-expiatorio | Biblia: datos (frases) | Levítico 16:7–10, 20–22 | clawd-3d cubos | render en la nube | facebook, tiktok (Metricool) + youtube (vidIQ) | programado 4 ene 2027 10:00 Bogotá |
 | 2027-01-01 | cuantos-magos | Biblia | Mateo 2:1–12 | clawd-3d | render en la nube | facebook, tiktok (Metricool) + youtube (vidIQ) | programado 5 ene 2027 10:00 Bogotá |
+| 2027-01-01 | frase-mover-montanas | Biblia: datos (frases) | Mateo 17:14–20 | clawd-3d cubos | render en la nube | facebook, tiktok (Metricool) + youtube (vidIQ) | programado 5 ene 2027 18:00 Bogotá |
