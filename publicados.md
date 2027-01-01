@@ -68,3 +68,6 @@
 | 2026-12-30 | horno-de-fuego-cuatro | Biblia: historias | Daniel 3 | clawd-3d | render en laptop | facebook, tiktok, youtube | programado 2 ene 2027 10:00 Bogotá |
 | 2026-12-30 | cana-seis-tinajas | Biblia: datos | Juan 2:1–11 | clawd-3d | render en laptop | facebook, tiktok, youtube | programado 3 ene 2027 10:00 Bogotá |
 | 2026-12-30 | david-siete-hermanos | Biblia: historias | 1 Samuel 16:1–13 | clawd-3d | render en laptop | facebook, tiktok, youtube | programado 4 ene 2027 18:00 Bogotá |
+| 2027-01-01 | frase-lavarse-las-manos | Biblia: datos (frases) | Mateo 27:24 | clawd-3d cubos | render en laptop | facebook, tiktok, youtube | programado 1 ene 2027 18:00 Bogotá |
+| 2027-01-01 | frase-fruto-prohibido | Biblia: datos (frases) | Génesis 3 | clawd-3d cubos | render en laptop | facebook, tiktok, youtube | programado 2 ene 2027 18:00 Bogotá |
+| 2027-01-01 | ebenezer-hasta-aqui | AVISO: el 31 dic salió en Facebook y TikTok, pero YouTube falló: Metricool Free permite por ahora 4 videos de YouTube al mes |

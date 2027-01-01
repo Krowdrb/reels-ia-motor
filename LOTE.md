@@ -4,8 +4,8 @@ Estado al 2026-12-31: **dos videos al día desde el 1 ene** (decisión del dueñ
 
 | Día | Hora | Frase (cubos) | Estado |
 |---|---|---|---|
-| 1 ene | 18:00 | frase-lavarse-las-manos | preparado, falta render |
-| 2 ene | 18:00 | frase-fruto-prohibido | preparado, falta render |
+| 1 ene | 18:00 | frase-lavarse-las-manos | programado en Metricool |
+| 2 ene | 18:00 | frase-fruto-prohibido | programado en Metricool |
 | 3 ene | 18:00 | frase-ojo-por-ojo | preparado, falta render |
 | 4 ene | 10:00 | frase-chivo-expiatorio | preparado, falta render |
 | 5 ene | 18:00 | frase-mover-montanas | preparado, falta render |
