@@ -60,7 +60,7 @@ Estado al 2026-12-21 17:30 Bogotá: 5 de 23 días programados (21–25 dic); Jos
 | 2 ene | horno-de-fuego-cuatro (3D) | 10:00 | programado en Metricool |
 | 3 ene | cana-seis-tinajas (3D) | 10:00 | programado en Metricool |
 | 4 ene | david-siete-hermanos (3D) | 18:00 | programado en Metricool |
-| 5 ene | cuantos-magos (3D) | — | preparado, falta render |
+| 5 ene | cuantos-magos (3D) | — | programado en Metricool |
 | 6 ene | magos-otro-camino (3D) | — | preparado, falta render |
 | 7 ene | elias-doce-cantaros-3d (3D) | — | preparado, falta render |
 | 8 ene | josue-sol-detente (3D) | — | preparado, falta render |
