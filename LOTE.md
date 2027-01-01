@@ -9,7 +9,7 @@ Estado al 2026-12-31: **dos videos al día desde el 1 ene** (decisión del dueñ
 | 3 ene | 18:00 | frase-ojo-por-ojo | programado en Metricool |
 | 4 ene | 10:00 | frase-chivo-expiatorio | programado en Metricool |
 | 5 ene | 18:00 | frase-mover-montanas | programado en Metricool |
-| 6 ene | 18:00 | frase-lobos-piel-oveja | preparado, falta render |
+| 6 ene | 18:00 | frase-lobos-piel-oveja | programado en Metricool |
 | 7 ene | 18:00 | frase-sudor-de-tu-frente | preparado, falta render |
 | 8 ene | 18:00 | frase-leche-y-miel | preparado, falta render |
 | 9 ene | 18:00 | frase-nada-nuevo-bajo-el-sol | preparado, falta render |
