@@ -11,9 +11,9 @@ Solo al completarse, quitar youtube del post de Metricool si lo tiene (caná, da
 |---|---|---|---|
 | 3 ene 10:00 | cana-seis-tinajas | 13755260-c50f-4857-99f4-0b71b44389dd | subido, sale solo (SGDd_SUgyEs) |
 | 3 ene 18:00 | frase-ojo-por-ojo | 4e0cd0a8-f26f-483e-abb4-f705e863bb25 | subido, sale solo (EJBhlfj8IL0) |
-| 4 ene 10:00 | frase-chivo-expiatorio | cf04df67-e8c2-447a-a997-b1d4e2cb50d6 | enviado 2 ene, sin confirmar (YouTube limita) |
-| 4 ene 18:00 | david-siete-hermanos | bda7eebc-3166-4e2f-a7d6-c749086b755c | enviado 2 ene, sin confirmar (YouTube limita) |
-| 5 ene 10:00 | cuantos-magos | 6f2116b7-4979-4ffb-a878-8f8b7ca47e26 | enviado 2 ene, sin confirmar (YouTube limita) |
+| 4 ene 10:00 | frase-chivo-expiatorio | cf04df67-e8c2-447a-a997-b1d4e2cb50d6 | subido, sale solo (TJ-nf8XzIDY) |
+| 4 ene 18:00 | david-siete-hermanos | bda7eebc-3166-4e2f-a7d6-c749086b755c | subido, sale solo (YuNgVcpFHOo) |
+| 5 ene 10:00 | cuantos-magos | 6f2116b7-4979-4ffb-a878-8f8b7ca47e26 | subido, sale solo (44A4HgR2Cpk) |
 | 5 ene 18:00 | frase-mover-montanas | | pendiente |
 | 6 ene 10:00 | magos-otro-camino | | pendiente |
 | 6 ene 18:00 | frase-lobos-piel-oveja | | pendiente |
